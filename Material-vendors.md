@@ -7,7 +7,7 @@ This is an overview of our material vendors. We can order for you, just [let us 
 
 ### Metal
 * [Astrup](https://astrup.no/) - aluminium and more
-* [Norsk stål(https://norskstaal.no/) - steel
+* [Norsk stål](https://norskstaal.no/) - steel
 
 ### Plastic
 * [Vink](https://vink.no/) - PMMA *(Acrylic)* and exotic plastics like POM, PA, PP etc.
@@ -22,6 +22,9 @@ This is an overview of our material vendors. We can order for you, just [let us 
 
 ### PCB blanks
 * [Robot shop](https://www.robotshop.com/en/4-6-fr1-copper-clad-single-sided-10pk.html) - PCB planks are used for CNC milling your own circuit boards
+
+### Exotic laser cutting and engraving materials
+* [Alvøen](https://www.alvoen.no/skiltemner-og-plater) - sticker foil, thin PMMA, veneer, 3mm black MDF, metal foto plates and more
 
 ### Paper
 * link missing
