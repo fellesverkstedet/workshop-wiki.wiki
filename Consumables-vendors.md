@@ -1,7 +1,7 @@
 These are our suppliers for consumables
 
 ### Milling bits
-* [VHF](https://www.vhf.de/) - high quality German milling bits for allround use. [oslo based reseller at bitraf](https://thomaswinther.no/contact) 
+* [VHF](https://www.vhf.de/) - high quality German milling bits for allround use, [oslo based reseller at bitraf](https://thomaswinther.no/contact) 
 * [Pinderud](http://www.pinderud.no/) - mostly woodworking bits, walking distance from Fellesverkstedet
 * [Gustavsen](https://www.gustavsenas.no/produkter/trefresing/fresest%C3%A5l/gravering) - Norwegian supplier of decent quality bits
 * [CNC cutting tools - AliExpress](https://www.aliexpress.com/store/817257?spm=2114.10010108.0.0.52693404kELIXB) - cheap large tools for 3D milling foam
