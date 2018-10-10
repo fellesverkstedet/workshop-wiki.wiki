@@ -7,3 +7,6 @@ Recommended suppliers for machines
 
 # Woodworking
 * [Falkenberg](https://falkenberg.no/)
+
+# Forklift
+* [Jungheinrich](https://www.jungheinrich.no/vaare-produkter/brukte-gaffeltrucker/)
