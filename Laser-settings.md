@@ -15,3 +15,5 @@ Cut: Speed 6 Power 100
 Engrave (infill): Speed 100 Power 40\
 Cut: Speed 40 Power 100
 
+# Book binding paper
+Cut: Speed 9 Power 100
