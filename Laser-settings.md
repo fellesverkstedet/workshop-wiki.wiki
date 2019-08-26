@@ -2,10 +2,9 @@ The following settings have been tested for the GCC Spirit LS at Fellesverkstede
 
 # Acrylic
 ### 4 mm
-Engrave (vector): Speed  Power \
 Cut: Speed 1 Power 100
 ### 8 mm
-Cut: Speed Power
+Cut: Speed 0.4 Power 100 PPI 1400
 
 # Veneer
 ### 1 mm 
