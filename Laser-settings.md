@@ -19,6 +19,6 @@ Cut: Speed 40 Power 100
 Cut: Speed 9 Power 100
 
 # Oak
-Engrave: Speed 50 Power 50
+Engrave: Speed 50 Power 50\
 Or depending on expected result, see image below
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/IMG_20190828_102633.jpg)
