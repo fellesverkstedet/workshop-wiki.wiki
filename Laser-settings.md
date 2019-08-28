@@ -18,6 +18,9 @@ Cut: Speed 40 Power 100
 # Book binding paper
 Cut: Speed 9 Power 100
 
+# Metal laser marking (Doesn't work on aluminium)
+Engrave: Speed 15 Power 100
+
 # Oak
 Engrave: Speed 50 Power 50\
 Or depending on expected result, see image below
