@@ -22,3 +22,4 @@ Cut: Speed 9 Power 100
 Engrave: Speed 50 Power 50\
 Or depending on expected result, see image below
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/IMG_20190828_102633.jpg)
+_Test showing different results with different speeds for engraving on Oak_
