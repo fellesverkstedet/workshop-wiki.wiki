@@ -17,3 +17,7 @@ Cut: Speed 40 Power 100
 
 # Book binding paper
 Cut: Speed 9 Power 100
+
+# Oak
+Engrave: Speed 50 Power 50
+Or depending on expected result, see image below
