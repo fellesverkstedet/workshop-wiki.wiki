@@ -6,15 +6,6 @@ Cut: Speed 1 Power 100
 ### 8 mm
 Cut: Speed 0.4 Power 100 PPI 1400
 
-# Veneer
-### 1 mm 
-Engrave (vector): Speed 50 Power 100\
-Cut: Speed 6 Power 100
-
-# Sticker foil
-Engrave (infill): Speed 100 Power 40\
-Cut: Speed 40 Power 100
-
 # Book binding paper
 Cut: Speed 9 Power 100
 
@@ -26,3 +17,12 @@ Engrave: Speed 50 Power 50\
 Or depending on expected result, see image below
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/IMG_20190828_102633.jpg)
 _Test showing different results with different speeds for engraving on Oak_
+
+# Sticker foil
+Engrave (infill): Speed 100 Power 40\
+Cut: Speed 40 Power 100
+
+# Veneer
+### 1 mm 
+Engrave (vector): Speed 50 Power 100\
+Cut: Speed 6 Power 100
