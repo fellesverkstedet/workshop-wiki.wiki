@@ -9,6 +9,9 @@ Cut: Speed 0.4 Power 100 PPI 1400
 # Book binding paper
 Cut: Speed 9 Power 100
 
+# Leather
+Engrave: Speed 100 Power 40
+
 # Metal laser marking (Doesn't work on aluminium)
 Engrave: Speed 15 Power 100
 
