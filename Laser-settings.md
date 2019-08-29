@@ -1,4 +1,4 @@
-The following settings have been tested for the GCC Spirit LS at Fellesverkstedet.
+The following settings have been tested for the GCC Spirit LS at Fellesverkstedet. In case these settings don't work, it could be necessary to go over the laser and do some [general maintenance (link to wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-Maintenance).
 
 # Acrylic
 ### 4 mm
@@ -11,6 +11,10 @@ Cut: Speed 9 Power 100
 
 # Leather
 Engrave: Speed 100 Power 40
+Or depending on expected result, see image below
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Example%20settings/IMG_20190829_102434.jpg)
+_Test showing different results with different speeds for engraving on Leather_
+
 
 # Metal laser marking (Doesn't work on aluminium)
 Engrave: Speed 15 Power 100
@@ -18,7 +22,8 @@ Engrave: Speed 15 Power 100
 # Oak
 Engrave: Speed 50 Power 50\
 Or depending on expected result, see image below
-![](Images for wiki/Laser/Example settings/IMG_20190829_102434.jpg)
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Example%20settings/IMG_20190828_102633.jpg)
+
 _Test showing different results with different speeds for engraving on Oak_
 
 # Sticker foil
