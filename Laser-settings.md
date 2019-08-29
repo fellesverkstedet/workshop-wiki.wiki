@@ -18,7 +18,7 @@ Engrave: Speed 15 Power 100
 # Oak
 Engrave: Speed 50 Power 50\
 Or depending on expected result, see image below
-![](https://github.com/fellesverkstedet/felles-wiki/blob/master/IMG_20190828_102633.jpg)
+![](Images for wiki/Laser/Example settings/IMG_20190829_102434.jpg)
 _Test showing different results with different speeds for engraving on Oak_
 
 # Sticker foil
