@@ -2,7 +2,8 @@ This page explains how to go over the laser for a round of general cleaning & ma
 
 # Tools
 Cotton swabs, wipes and cleaning fluid can be found in the cabinet at the bottom of the machine (behind the 2 doors).\
-<img src="https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Maintenance/IMG_20190829_104200.jpg" width="300">
+<img src="https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Maintenance/IMG_20190829_104200.jpg" width="400">
+<img src="https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Maintenance/IMG_20190829_125811.jpg" width="225">
 <!---Add in another picture with all necessary tools (cleaning fluid, cotton swabs, cleaning fluid)--->
 
 # Clean the lens
@@ -17,8 +18,10 @@ Screw the cover back onto the laser head.
 
 # Clean the mirrors
 Put a drop of lens cleaner on a cotton bud and wipe the mirror above the lens, on the left of the x-axis and the glass in the top corner.\
-<img src="https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Maintenance/IMG_20190829_103928.jpg" width="300">\
-<!---Add in another picture showing the other mirror and glass in the top left corner of the machine--->
+<img src="https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Maintenance/IMG_20190829_103928.jpg" width="300">
+<img src="https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Maintenance/IMG_20190829_125708.jpg" width="300">\
+<img src="https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Maintenance/IMG_20190829_125724.jpg" width="300">\
+
 
 # Clean the glides
 Take baby wipes.
