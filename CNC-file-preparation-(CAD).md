@@ -29,4 +29,5 @@ This step is not necessary but will make things easier when setting up the job l
 
 # 3D
 For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have, you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file.
-If possible, try to avoid undercuts.
+Since we only have 3-axis machines at Fellesverkstedet, it's best to avoid undercuts. Undercuts are cavities that the milling bit cannot reach, as shown in the image below.
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190829%20Undercuts.jpg)
