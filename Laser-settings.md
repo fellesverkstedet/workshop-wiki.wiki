@@ -26,7 +26,7 @@ Or depending on expected result, see image below
 
 _Test showing different results with different speeds for engraving on Oak_
 
-# Poppelveneer
+# Poplar plywood (Poppel finer)
 Cut: Speed 2.1 Power 100
 
 # Sticker foil
