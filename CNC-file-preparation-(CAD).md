@@ -10,14 +10,18 @@ The important part about 2D cutting is that you will need to have a vector file 
 Dxf files can usually be exported from 2D vector-based software like illustrator, inkscape, etc or using most 3D CAD-software like Rhino3D, Onshape, Fusion 360, etc. (if you use Affinity designer it's also possible to export as .svg)\
 
 
-Note: importing a non-vectorised image into a vector-based software and exporting that image straight to a dxf does not result into a correct vector file. 
+
+Note: importing a non-vectorised image into a vector-based software and exporting that image straight to a dxf does not result into a correct vector file. There are however ways to automatically convert images to line drawings in Inkscape or Illustrator. Search for "Image Tracing" + the software you will use to get guides on how to do this.
 
 ### Precision & units
+Prepare your drawings in mm, as this is the unit system we will use later VCarve. The shopbot has a precision of 0.05 mm so if you have pieces that slot into each other you'll need to be precise with drawing. Joints can be drawn without tolerance as we can add that later in Vcarve. 
 
 ### Layout pieces to be cut
-To lay out the pieces for cutting you first draw a square with the dimensions of your material. Then position the pieces that will be cut inside the material. Leave enough space from the edges of the material as you will need space to screw the material onto the machine later. 25 mm from the edge is safe when using a 6 mm diameter bit.
+To lay out the pieces for cutting, you first draw a shape with the dimensions of your material. (Most common full sheet size is 2440 by 1220 mm). 
+Then  position the pieces that will be cut inside the material. Leave enough space from the edges of the material as you will need space to screw the material onto the machine later. 22 mm from the edge is safe when using a 6 mm diameter bit.
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190904%20file%20prep.jpg)
 
-Leave also enough space between the pieces as the diameter of the bit needs to pass in between them. Having 15 mm between the pieces is safe for a 6 mm diameter bit.
+In case you have multiple pieces to cut, leave enough space between the parts as the diameter of the bit needs to pass in between them. Having 15 mm between the pieces is safe for a 6 mm diameter bit.
 
 Note: both these distances can be pushed to a certain extent but require more attention when preparing the files in the CAM-software and during the milling process.
 
@@ -25,6 +29,7 @@ Note: both these distances can be pushed to a certain extent but require more at
 ### Bonus: Layers
 This step is not necessary but will make things easier when setting up the job later in Vcarve. Put the curves that have different operations onto different layers with their own colors.
 
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190904%20file%20prep%20no%20expanation%20colours.jpg)
 
 
 # 3D
