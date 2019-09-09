@@ -1,9 +1,11 @@
 # 3D Printer Maintenance
 
 In comparison to most office printers, 3D printers requires a bit more maintenance and effort.
-To ensure a good printing result and to avoid machine failure, it is recommended to do the following tasks every time before you start printing.
+In the Fellesverkstedet three [Original Prusa i3 MK3](https://www.prusa3d.com/mk3-360-viewer/) are available. 
+To ensure a good printing result and to avoid machine failure, it is necessary to do some preparation and maintenance.
 
-It requires <5 minutes and is worth the effort.
+##Simple Preparation and Maintenance
+These tasks should be done every time before printing. It requires <5 minutes and is worth the effort, to ensure a good printing result.
 
 ### 1. Ensure that the carrier plate sits properly on the printing table. It must be even and align with the marks on the printer.
 	
@@ -42,12 +44,19 @@ Known Issues: Rubbing the carrier with isopropyl alcohol did not remove all stai
 ### 4. Let the 3D printer preheat
 
 >**Why?** 
-> To start printing, the printer head must reach a specific temperature to melt up the filament. When the 3D printer gets the chance to warm up for a while in advance, all the parts can reach the target operating temperature, and your print will have better quality.
+> To start printing, the extruder and the Heatbed must have a specific temperature. When the 3D printer warms up in advance, all the parts can reach the target operating temperature, and your print will have better quality.
 
 >**How?**
->Turn the 3D Printer on and press the menu button. Select Preheat and press ok. Wait until the printer has reached target temperatures.
+>Turn the 3D Printer on and press the menu button. Select Preheat -> k. Wait until the printer has reached target temperatures.
 
-### 5. Calibrate Z-Axis
+### 5. Clean Nozzle
+>**Why?**
+>During warmup of the extuder, some Filament is pushed out. It can stick to the nozzle and cause clogging.
+
+>**How?**
+>Grab a piece of cardboard or wood and 
+
+### 6. Calibrate Z-Axis
 
 >**Why?**
 >The first extruded Polymer Layer is the base of your print and should have the correct thickness. To achieve this, the Nozzle of the Printer head has to be at the right altitude over the carrier plate.
