@@ -1,6 +1,15 @@
 The following settings have been tested for the GCC Spirit LS at Fellesverkstedet. In case these settings don't work, it could be necessary to go over the laser and do some [general maintenance (link to wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-Maintenance).
 
+To edit the settings go into the Printing Menu (Ctrl+P) and Click Setup -> Preferences -> Pen
+
+Red Color is Used to cut, black color is used for engraving 
+
 # Acrylic
+
+### 3 mm
+Cut: Speed 0.7 Power 100
+Engrave Speed 50 Power 50
+
 ### 4 mm
 Cut: Speed 1 Power 100
 ### 8 mm
