@@ -1,25 +1,19 @@
-# 3D Printer Maintenance
-
-In comparison to most office printers, 3D printers requires a bit more maintenance and effort.
-In the Fellesverkstedet three [Original Prusa i3 MK3](https://www.prusa3d.com/mk3-360-viewer/) are available. 
-To ensure a good printing result and to avoid machine failure, it is necessary to do some preparation and maintenance.
-
-##Simple Preparation and Maintenance
+## Simple 3D Printer Preparation and Maintenance
 These tasks should be done every time before printing. It requires <5 minutes and is worth the effort, to ensure a good printing result.
 
-### 1. Ensure that the carrier plate sits properly on the printing table. It must be even and align with the marks on the printer.
+### 1. Ensure that the Heatbed Sheet plate sits properly on the printing table. It must be even and align with the marks on the printer.
 	
 > **Why?** 
-> The carrier plate is kept in place by magnets in the printing table. Dust and other particles can accumulate between printing table and carrier plate, causing a wavy/uneven surface, which prohibits proper printing.
+> The Heatbed Sheet is kept in place by magnets. Dust and other particles can accumulate between Heatbed and Heatbed Sheet, causing a wavy/uneven surface, which prohibits proper printing.
 
 > **How to fix?**
-> Lift the carrier plate at the front edge, grab both side edges and remove the carrier. Clean the rubber-coated Printing table with a soft paper towel or a brush.
+> Remove the carrier plate at the front edge, by placing both thumbs on the white marks and lifting the corners of the heatbed sheet with the remaining fingers. You can then pull it up. Clean the rubber-coated table with a soft paper towel or a brush.
 	
 
-### 2. Ensure that the carrier plate is clean and free of fat. 
+### 2. Ensure that the Heatbed Sheet is clean and free of dust and fat. 
 	
 > **Why?**
-> The first layer of the extruded polymer can only stick properly when the surface is very even and sticky enough.
+> The first layer of the extruded polymer can only stick properly to the heatbed sheet when its surface is free of dust and fat. Residues from previous prints can cause clogging of the extruder nozzle or failures during printing.
 	
 > **How to fix?** 
 > Rub the carrier properly with a paper towel, soaked with Isopropyl-Alcohol or Rød Sprit.	
