@@ -57,3 +57,13 @@ Known Issues: Rubbing the carrier with isopropyl alcohol did not remove all stai
 
 >**How?**
 >Press the Menu Button of the Printer, scroll to calibration, press again and select z-Axis calibration. The Printer will move to 9 positions and recalibrate his z-Axis coordinates.
+
+
+# Updating the Printer Firmware
+
+1. Download the latest Firmware from [Prusa Website](https://www.prusa3d.com/drivers/) and extract the archive to a destination of your choice.
+2. Connect Prusa Printer to a computer using a USB type B cable (printers connection is on the top of the black control box)
+3. Open the the "Device Manager" (Windows) and identify to which COM-Port the printer is connected to
+4. Start Prusa Slice Software and Click on Configuration -> Flash Firmware
+5. Select the Firmware image (.hex) you have just downloaded and the right COM port
+6. Click "Flash!" and wait until flashing is done.
