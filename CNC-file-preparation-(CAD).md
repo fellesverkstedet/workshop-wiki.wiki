@@ -1,20 +1,20 @@
 This page is still a Work-In-Progress. Explanatory images and examples will be added in the future.
 
-Here we will explain how to prepare your digital files for cutting using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine.
+Here we will explain how to prepare your digital files for cutting using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine. Below we'll talk about the CAD part of preparation.
 
-The first thing to consider is whether you will be cutting a 2D file or a 3D file. In general 2D files have quicker production and preparation time in comparison to 3D files. 2D files are often used for cutting out shapes or for engraving text or a logo. 3D files are mostly used for making 3D shapes like sculptures, molds or landscapes.
+The first thing to consider is whether you will be cutting a 2D file or a 3D file. In general 2D files have quicker production and preparation time in comparison to 3D files. 2D files are often used for cutting out shapes or for engraving text or a logo. 3D files are mostly used for making 3D shapes like sculptures, molds or landscapes for architecture models.
 
 # 2D
 The important part about 2D cutting is that you will need to have a vector file as a .dxf that we can import into v-carve.
 ### Filetypes & software
-Dxf files can usually be exported from 2D vector-based software like illustrator, inkscape, etc or using most 3D CAD-software like Rhino3D, Onshape, Fusion 360, etc. (if you use Affinity designer it's also possible to export as .svg)\
+Dxf files can usually be exported from 2D vector-based software like illustrator, inkscape, etc or using most 3D CAD-software like Rhino3D, Onshape, Fusion 360, Autocad etc. (if you use Affinity designer it's also possible to export as .svg)\
 
 
 
 Note: importing a non-vectorised image into a vector-based software and exporting that image straight to a dxf does not result into a correct vector file. There are however ways to automatically convert images to line drawings in Inkscape or Illustrator. Search for "Image Tracing" + the software you will use to get guides on how to do this.
 
 ### Precision & units
-Prepare your drawings in mm, as this is the unit system we will use later VCarve. The shopbot has a precision of 0.05 mm so if you have pieces that slot into each other you'll need to be precise with drawing. Joints can be drawn without tolerance as we can add that later in Vcarve. 
+Prepare your drawings in mm, as this is the unit system we will use later VCarve (CAM). The shopbot has a precision of 0.05 mm so if you have pieces that slot into each other you'll need to be precise with drawing. Joints can be drawn without tolerance as we can add that later in Vcarve. 
 
 ### Layout pieces to be cut
 To lay out the pieces for cutting, you first draw a shape with the dimensions of your material. (Most common full sheet size is 2440 by 1220 mm). 
@@ -22,6 +22,8 @@ Then  position the pieces that will be cut inside the material. Leave enough spa
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190904%20file%20prep.jpg)
 
 In case you have multiple pieces to cut, leave enough space between the parts as the diameter of the bit needs to pass in between them. Having 15 mm between the pieces is safe for a 6 mm diameter bit.
+
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/CNC%20file%20prep%20multiobj.jpg)
 
 Note: both these distances can be pushed to a certain extent but require more attention when preparing the files in the CAM-software and during the milling process.
 
