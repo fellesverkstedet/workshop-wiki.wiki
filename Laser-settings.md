@@ -2,7 +2,7 @@ The following settings have been tested for the GCC Spirit LS at Fellesverkstede
 
 To edit the settings go into the Printing Menu (Ctrl+P) and Click Setup -> Preferences -> Pen
 
-Red Color is used to cut, black color is used for engraving 
+Red Color is used to cut, black color is used for engraving. For more detailed information about laser cutter preparation go to [Laser file preparation (link to wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-file-preparation).
 
 # Acrylic
 
