@@ -2,6 +2,9 @@
 
 Currently we have three 3D printers at the Fellesverkstedet, all of them are [original Prusa i3 MK3](https://www.prusa3d.com/original-prusa-i3-mk3/).The difference between the MK3 and MK3S model lies primarily in an improved design of the extruder in the MK3S series.
 
+
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/prusai3mk3.webp)
+
 `=> Add Some more details about Prusa`
 
 ## Getting started
