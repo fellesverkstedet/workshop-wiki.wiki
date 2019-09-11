@@ -1,3 +1,20 @@
-At Fellesverkstedet we have access to 2 x 3-axis cnc machines (Shopbot Alpha PRS) with a bed size of 2440 mm x 1220 mm. The machines are very versatile: It can cut micromillimeter precise objects in 3D. 
-UNDER CONSTRUCTION
+At Fellesverkstedet we have access to 2 cnc machines (Shopbot Alpha PRS) with a bed size of 2440 mm x 1220 mm. The machines are very versatile: Do you need to make something with micro millimetre precision, carve out a complex 3D shape, or do you need 100 of the same thing. On our 3-axis bots you can produce almost anything.
+
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/cncgantry.webp)
+
+
+What you'll need to produce your project is drawings that we can turn into the code which runs the machine. The filetypes will depend on what you are trying to produce but mostly we work with .dxf for 2D cutting and .stl for 3D cutting. [Read more about how to prepare your drawings on this page (wiki link)](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
+
+
+There's not many materials this machine cannot cut but there a few. 
+For machining prices check our website for the latest prices: [Fellesverkstedet pricing](https://www.fellesverkstedet.no/pricing)
+
+
+UNDER CONSTRUCTION
+
+
+Read more about working with the shopbot on the following pages:
+- [How to prepare your files before coming to Fellesverkstedet](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
+
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/DSC06804.webp)
+
