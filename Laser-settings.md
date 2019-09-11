@@ -36,7 +36,9 @@ Or depending on expected result, see image below
 _Test showing different results with different speeds for engraving on Oak_
 
 # Poplar plywood (Poppel finer)
+4 mm
 Cut: Speed 2.1 Power 100
+Engrave: Speed 75 Power 100
 
 # Sticker foil
 Engrave (infill): Speed 100 Power 40\
