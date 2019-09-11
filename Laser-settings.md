@@ -11,7 +11,7 @@ Cut: Speed 0.7 Power 100
 Engrave Speed 50 Power 50
 
 ### 4 mm
-Cut: Speed 1 Power 100
+Cut: Speed 0.6 Power 100
 ### 8 mm
 Cut: Speed 0.4 Power 100 PPI 1400
 
