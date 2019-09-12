@@ -40,6 +40,11 @@ _Test showing different results with different speeds for engraving on Oak_
 Cut: Speed 2.1 Power 100
 Engrave: Speed 75 Power 100
 
+# Birch plywood (Bjerk kryssfiner)
+3 mm
+Cut: Speed 1.5 Power 100
+Engrave: Speed 75 Power 100
+
 # Sticker foil
 Engrave (infill): Speed 100 Power 40\
 Cut: Speed 40 Power 100
