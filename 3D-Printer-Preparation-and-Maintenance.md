@@ -8,6 +8,7 @@ These tasks should be done every time before printing. It requires <5 minutes an
 
 > **How to fix?**
 > Remove the Heatbed Sheet, by placing both thumbs on the white marks and lifting the corners of the heatbed sheet with the remaining fingers. You can then pull it up and take it to the side of the printer. Clean the rubber-coated carrier plate with a soft paper towel or brush.
+![RemoveHeatbedSheetStep1](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/3DPrinter/RemoveSheet1.jpg)![RemoveHeatbedSheetStep2](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/3DPrinter/Remove%20Sheet%202.jpg)
 
 	
 
@@ -42,6 +43,7 @@ These tasks should be done every time before printing. It requires <5 minutes an
 
 >**How?**
 >Grab a piece of cardboard or wood and remove any polymer sticking to the printer nozzle and extruder head
+![Close View Nozzle](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/3DPrinter/CleanNozzle.jpg)
 
 # Updating the Printer Firmware
 
