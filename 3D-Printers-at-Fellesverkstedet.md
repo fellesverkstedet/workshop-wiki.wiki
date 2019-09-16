@@ -21,4 +21,4 @@ To get started with 3D printing is quite easy:
 
 # Hurray!
 
-Remember that a 3D printer is a production machine, that requires maintenance and can experience failures of different kinds. Therfore please be careful with the equipment, read further instructions on [our wiki]((https://github.com/fellesverkstedet/felles-wiki/wiki/3D-Printer-Preparation-and-Maintenance)) or [the prusa website.](https://help.prusa3d.com/)
+Remember that a 3D printer is a production machine, that requires maintenance and can experience failures of different kinds. Therfore please be careful with the equipment, read further instructions on [our wiki](https://github.com/fellesverkstedet/felles-wiki/wiki/3D-Printer-Preparation-and-Maintenance) or [the prusa website.](https://help.prusa3d.com/)
