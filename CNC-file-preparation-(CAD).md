@@ -2,10 +2,13 @@ This page is still a Work-In-Progress. Explanatory images and examples will be a
 
 Here we will explain how to prepare your digital files for cutting using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine. Below we'll talk about the CAD part of preparation.
 
-The first thing to consider is whether you will be cutting a 2D file or a 3D file. In general 2D files have quicker production and preparation time in comparison to 3D files. 2D files are often used for cutting out shapes or for engraving text or a logo. 3D files are mostly used for making 3D shapes like sculptures, molds or landscapes for architecture models.
+The first thing to consider is whether you will be cutting a 2D file or a 3D file. In general 2D files have quicker production and preparation time in CAD in comparison to 3D files (though there are exceptions). 2D files are often used for cutting out pieces out of flat plates or for engraving text or a logo. 3D files are mostly used for making 3D shapes like sculptures, molds or landscapes for architecture models.
+
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%202D%20vs%203D.jpg)
+_comparison of 3D vs 2D cutting. In this case it obviously makes more sense to do 2D cutting_
 
 # 2D
-The important part about 2D cutting is that you will need to have a vector file as a .dxf that we can import into v-carve.
+The important part about 2D cutting is that you will NOT need a 3D file. Instead you will need to have a vector file as a .dxf that we can import into v-carve.
 ### Filetypes & software
 Dxf files can usually be exported from 2D vector-based software like illustrator, inkscape, etc or using most 3D CAD-software like Rhino3D, Onshape, Fusion 360, Autocad etc. (if you use Affinity designer it's also possible to export as .svg)\
 
