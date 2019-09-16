@@ -1,10 +1,12 @@
 # 3D Printers at Fellesverkstedet
 
-Currently we have three 3D printers at the Fellesverkstedet, all of them are [original Prusa i3 MK3](https://www.prusa3d.com/original-prusa-i3-mk3/).The difference between the MK3 and MK3S model lies primarily in an improved design of the extruder in the MK3S series.
+Currently we have three 3D printers at the Fellesverkstedet, all of them are [original Prusa i3 MK3](https://www.prusa3d.com/original-prusa-i3-mk3/). The difference between the MK3 and MK3S model lies primarily in an improved design of the extruder in the MK3S series.
 
 
-![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/prusai3mk3.webp)
+![OfficialPrusaImage](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/prusai3mk3.webp)
 
+The following picture names some of the basic elements of the 3D printer. Make yourself familiar with the machine before using.
+![OverviewPrusaMK3](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/3DPrinter/Overview.jpg)
 `=> Add Some more details about Prusa`
 
 ## Getting started
