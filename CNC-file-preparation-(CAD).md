@@ -5,7 +5,7 @@ Here we will explain how to prepare your digital files for cutting using the Sho
 The first thing to consider is whether you will be cutting a 2D file or a 3D file. In general 2D files have quicker production and preparation time in CAD in comparison to 3D files (though there are exceptions). 2D files are often used for cutting out pieces out of flat plates or for engraving text or a logo. 3D files are mostly used for making 3D shapes like sculptures, molds or landscapes for architecture models.
 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%202D%20vs%203D.jpg)
-_comparison of 3D vs 2D cutting. In this case it obviously makes more sense to do 2D cutting_
+_comparison of 3D vs 2D cutting. The red lines show the way the machine will run. In this case it obviously makes more sense to do 2D cutting_
 
 # 2D
 The important part about 2D cutting is that you will NOT need a 3D file. Instead you will need to have a vector file as a .dxf that we can import into v-carve.
