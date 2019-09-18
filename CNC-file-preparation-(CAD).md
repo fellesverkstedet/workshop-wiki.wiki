@@ -24,7 +24,7 @@ Prepare your drawings in mm, as this is the unit system we will use later in VCa
 
 For cutting through materials the shopbot uses a milling bit. The diameter will greatly depend on the material and thickness you are trying to cut and an important thing to be aware of is that inside corners will get round off to the radius of the milling bit. This is something the milling machine does automatically, so no need to add this to your drawings, just something to be aware of.
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190904%20file%20prep%202d%20round%20off.jpg)
-However, if you would like to engrave something with precise corners, it is possible to use a v-bit in combination with the V-carve engraving toolpath in Vcarve. The V-bit will then move up in the corners to match the sharpness of the 
+However, if you would like to engrave something with precise corners, it is possible to use a v-bit in combination with the V-carve engraving toolpath in Vcarve. The V-bit will then move up in the corners to the tip of the bit.
 
 ### Layout pieces to be cut
 To lay out the pieces for cutting, you first draw a shape with the dimensions of your material. (Most common full sheet size is 2440 by 1220 mm). 
