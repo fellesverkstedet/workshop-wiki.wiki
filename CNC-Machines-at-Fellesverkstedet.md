@@ -6,11 +6,11 @@ At Fellesverkstedet we have access to 2 cnc machines (Shopbot Alpha PRS) with a 
 What you'll need to produce your project is drawings that we can turn into the code which runs the machine. The filetypes will depend on what you are trying to produce but mostly we work with .dxf for 2D cutting and .stl for 3D cutting. [Read more about how to prepare your drawings on this page (wiki link)](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
 
 
-There's not many materials this machine cannot cut but there a few. 
+Materials this machine most commonly cut are wood (mdf/hdf, plywood, solid wood, ...), plastics (acrylic, POM, Corian, ...), foam (isopor, PUR, expanded pvc, ...), soft metals (aluminium, brass, copper, ...), etc. We don't have any experience with cutting stone or glass.
+Get in touch with us if you'd like us to order materials for you.
 For machining prices check our website for the latest prices: [Fellesverkstedet pricing](https://www.fellesverkstedet.no/pricing)
 
 
-UNDER CONSTRUCTION
 
 
 Read more about working with the shopbot on the following pages:
