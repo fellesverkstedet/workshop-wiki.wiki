@@ -1,0 +1,48 @@
+# Before file preparation
+### "What thickness and size can you mill at Fellesverkstedet?"
+
+The machine has a bed size of 2440 mm x 1220 mm. The max depth for milling is 70 mm, but if you have a project with this thickness, make sure to check with us since how well this works largely depends on your material and project.
+
+### "How should I prepare my files?"
+
+For 2D cutting, preferably as a .dxf (or Rhino-file), for 3D as a .stl. More information can be found on this page: [CNC file preparation (wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
+
+### "Which materials can you cut with the CNC?"
+
+Materials the cnc-machine at Fellesverkstedet most commonly cut are wood (mdf/hdf, plywood, solid wood, ...), plastics (acrylic, POM, Corian, ...), foam (isopor, PUR, expanded pvc, ...) and soft metals (aluminium, brass, copper, ...). However, there are also ways to cut soft steel, carbon, or use a drag-knife to cut fabrics or paper, though these require more experimentation.
+
+### "How much does it cost?"
+
+How much the final price will be largely depends on your project and there's no way we give a price in advance. However, at fellesverkstedet you only pay the price the machine is actually milling. We don't ask for payment on the one-to-one guidance you get, which makes it very accessible to get started with the machine. For the latest prices check out our website at [https://www.fellesverkstedet.no/pricing](https://www.fellesverkstedet.no/pricing)
+
+### "When can I use the machine?"
+
+Get in touch with us and then we can book you into the calendar, in case the machine is not available. Make sure you have your drawings ready as much as possible before coming.[https://www.fellesverkstedet.no/contact](https://www.fellesverkstedet.no/contact)
+
+### "I'm not interested in/ I don't have the time for milling the files myself. Do you do this?"
+
+We don't produce for you, however we can direct you to the right people that can do the work for you.
+
+### "I'm not interested in/ I don't have the time for making the drawings myself. Do you do this?"
+
+We don't prepare drawings for you, however we direct you to the right people that can do the drawing for you.
+
+# During/After milling
+### "The machine is cutting too deep/not deep enough"
+- Make sure you tightened the milling bit
+- Check your settings (cutting depth and thickness of material in Vcarve)
+- Check the thickness of your material
+- Check if the material is bend or not screwed down properly in the affected areas.
+
+### "The milling bit broke, how come?"
+- Check if any pieces came loose and accidentaly bumped into the milling bit
+- Check the settings (pass depth, cutting depth, speeds & feeds) and adjust accordingly
+- Check if the milling bit was sticking out too much (for some materials this can cause vibrations breaking the bit)
+
+### "My parts don't fit together the way they were supposed to?"
+- Check if your drawings are correct
+- Check the settings you used for calculating the toolpaths (check the diameter of the bit and in case you used tolerance, check if the tolerance is correct)
+- Check if the milling bit you put in the machine corresponds to the diameter you used for creating the toolpaths.
+- Check if the pieces accidently moved during milling
+
+
