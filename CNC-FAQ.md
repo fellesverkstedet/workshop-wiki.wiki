@@ -9,7 +9,10 @@ For 2D cutting, preferably as a .dxf (or Rhino-file), for 3D as a .stl. More inf
 
 ### "Which materials can you cut with the CNC?"
 
-Materials the cnc-machine at Fellesverkstedet most commonly cut are wood (mdf/hdf, plywood, solid wood, ...), plastics (acrylic, POM, Corian, ...), foam (isopor, PUR, expanded pvc, ...) and soft metals (aluminium, brass, copper, ...). However, there are also ways to cut soft steel, carbon, or use a drag-knife to cut fabrics or paper, though these require more experimentation.
+Materials the cnc-machine at Fellesverkstedet most commonly cut are wood (mdf/hdf, plywood, solid wood, ...), plastics (acrylic, POM, Corian, ...), foam (isopor, PUR, expanded pvc, ...) and soft metals (aluminium, brass, copper, ...). However, there are also ways to cut soft steel, carbon, or use a drag-knife to cut fabrics or paper, though these might require more experimentation.
+
+### "Can Fellesverkstedet order materials?"
+Sure, get in touch with us! We have over 200 suppliers, through whom we can source almost anything. Give us a little notice and your materials will be waiting for you when you arrive! We also have a wide selection of leftovers that are available to use, and of course, if you want to bring your own materials, that's fine as well!
 
 ### "How much does it cost?"
 
