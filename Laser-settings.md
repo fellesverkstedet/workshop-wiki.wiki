@@ -24,6 +24,7 @@ Cut: Speed 9 Power 100
 
 # Leather
 Engrave: Speed 100 Power 40
+Cut: Speed 100 Power 7
 Or depending on expected result, see image below
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Example%20settings/IMG_20190829_102434.jpg)
 _Test showing different results with different speeds for engraving on Leather_
