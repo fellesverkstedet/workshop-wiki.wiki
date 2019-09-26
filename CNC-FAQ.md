@@ -50,5 +50,5 @@ We don't prepare drawings for you, however we can direct you to the right people
 - Check if the pieces accidently moved during milling
 
 ### "The milled sides of my parts look bad"
-- Check if the direction of cutting is correct
+- Check if the direction of cutting is correct (conventional for wood, climb for metal & plastics)
 - Use a new bit instead
