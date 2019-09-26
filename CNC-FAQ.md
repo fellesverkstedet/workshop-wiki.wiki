@@ -28,7 +28,7 @@ We don't produce for you, however we can direct you to the right people that can
 
 ### "I'm not interested in/ I don't have the time for making the drawings myself. Do you do this?"
 
-We don't prepare drawings for you, however we direct you to the right people that can do the drawing for you.
+We don't prepare drawings for you, however we can direct you to the right people that can do the drawing for you.
 
 # During/After milling
 ### "The machine is cutting too deep/not deep enough"
