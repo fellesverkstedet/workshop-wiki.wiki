@@ -5,3 +5,9 @@ This is a [Fellesverkstedet](https://www.fellesverkstedet.no/) how to use guide.
 We also have sections on how Fellesverkstedet is organized and funded, our vendors, how to maintain our equipment and what to think about if you want to create an open workspace. 
 
 Please feel free to help expand and improve this wiki. All you need for editing is to make a [github account](https://github.com/join?source=login).
+
+
+##  Info about different machines at fellesverkstedet
+[Laser cutter](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-cutter-at-Fellesverkstedet)\
+[CNC Milling Machine](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-Machines-at-Fellesverkstedet)\
+[3D printer](https://github.com/fellesverkstedet/felles-wiki/wiki/3D-Printers-at-Fellesverkstedet)
