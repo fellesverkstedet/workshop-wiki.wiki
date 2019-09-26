@@ -7,7 +7,7 @@ We also have sections on how Fellesverkstedet is organized and funded, our vendo
 Please feel free to help expand and improve this wiki. All you need for editing is to make a [github account](https://github.com/join?source=login).
 
 
-##  Info about different machines at fellesverkstedet
+##  Info about different machines at Fellesverkstedet
 [Laser cutter](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-cutter-at-Fellesverkstedet)\
 [CNC Milling Machine](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-Machines-at-Fellesverkstedet)\
 [3D printer](https://github.com/fellesverkstedet/felles-wiki/wiki/3D-Printers-at-Fellesverkstedet)
