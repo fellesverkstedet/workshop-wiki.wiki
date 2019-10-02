@@ -35,7 +35,7 @@ _Test showing different results with different speeds for engraving on Leather_
 Engrave: Speed 15 Power 100
 
 # MDF
-3 mm
+### 3 mm
 Cut: Speed 1.3 Power 100
 Engrave:
 
