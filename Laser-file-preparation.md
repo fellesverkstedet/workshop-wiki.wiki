@@ -36,7 +36,7 @@ Make sure the dimensions of your file are 640 x 460 mm. (If you're at Fellesverk
 After preparing your file and making sure you have the correct RGB values and stroke thickness (not for engraving) you are ready to send your job to the laser cutter. If it's the first time you are cutting this material or this thickness it's always a good idea to first make a testcut using a small square.
 
 
-To send the file to the laser you go to File -> Print (or Ctrl+P) and the print menu will pop up. In this menu click Setup -> Preferences -> Pen. Here you will be able to change the power and speed of Red and Black according to the material and thickness you want to cut. (For suggestions on which settings to use check this page: [Laser settings (wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-settings))
+To send the file to the laser you go to File -> Print (or Ctrl+P) and the print menu will pop up. In this menu click Setup -> Preferences -> Pen. Here you will be able to change the power and speed of Red and Black according to the material and thickness you want to cut. (For suggestions on which settings to use check this page: [Laser settings (wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-settings)
 
 
 This page is still under construction... :(
