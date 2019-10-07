@@ -15,6 +15,7 @@ The laser cutter is setup as a printer in the computer, which means we can prepa
 
 ### Cutting
 For parts that you would like to cut out, you will need a vector drawing. There are ways to automatically convert bitmap images into vector files but it will greatly depend on the contrast of the image and might require some manual tweaking of the settings: Search on Google for "Trace image" + the name of the software you work with (Illustrator or inkscape for example) 
+
 Give parts to be cut a red color and make sure the RGB value is set correctly to Red = 255, Green = 0, Blue = 0. Also make sure the stroke width is set to 0.01.
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Screenshot%202019-09-09%2015.14.05.png)
 
@@ -29,4 +30,13 @@ Engraving can be done with both a vector file or a bitmap. For vector files you 
 ---
 
 ## "Printing" your design
-After preparing your file and making sure... This page is still under construction :(
+### From Illustrator:
+Make sure the dimensions of your file are 640 x 460 mm. (If you're at Fellesverkstedet you can also just make a new file and copy paste your drawing into that new file).
+
+After preparing your file and making sure you have the correct RGB values and stroke thickness (not for engraving) you are ready to send your job to the laser cutter. If it's the first time you are cutting this material or this thickness it's always a good idea to first make a testcut using a small square.
+
+
+To send the file to the laser you go to File -> Print (or Ctrl+P) and the print menu will pop up. In this menu click Setup -> Preferences -> Pen. Here you will be able to change the power and speed of Red and Black according to the material and thickness you want to cut. (For suggestions on which settings to use check this page: [Laser settings (wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-settings))
+
+
+This page is still under construction... :(
