@@ -51,12 +51,12 @@ _Test showing different results with different speeds for engraving on Oak_
 Cut: Speed 2.1 Power 100
 Engrave: Speed 75 Power 100
 
-# Birch plywood (Bjerk kryssfiner)
+# Birch plywood *(Bjerk kryssfiner)*
 3 mm
 Cut: Speed 1.5 Power 100
 Engrave: Speed 75 Power 100
 
-# Sticker foil
+# Sticker foil *(rowmark lights)*
 Engrave (infill): Speed 100 Power 40\
 Cut: Speed 30 Power 100
 
@@ -64,3 +64,7 @@ Cut: Speed 30 Power 100
 ### 1 mm 
 Engrave (vector): Speed 50 Power 100\
 Cut: Speed 6 Power 100
+
+# Rubber for stamps *(orange)*
+Engrave: Speed 10 Power 100
+On the "Options" tab set to stamp mode and DPI to 1500. On the "Pen" tab enable air assist
