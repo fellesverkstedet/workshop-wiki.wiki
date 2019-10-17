@@ -43,6 +43,7 @@ This step is not necessary but will make things easier when setting up the job l
 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190904%20file%20prep%20no%20expanation%20colours.jpg)
 
+The next step is importing your vectors into VCarve and setting up the toolpaths that will run the cnc-machine. This step you can do at Fellesverkstedet, or try to prepare at home: Ask Fellesverkstedet for the makerspace license of Vcarve. With this license you will be able to prepare all toolpaths but you won't be able to export. This final step you'll need to do using the master license of vcarve at Fellesverkstedet.
 
 # 3D
 For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have, you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file. Make sure to not have too big files that are hard to import (>500 MB)
