@@ -7,8 +7,8 @@ Red Color is used to cut, black color is used for engraving. For more detailed i
 # Acrylic
 
 ### 3 mm
-Cut: Speed 0.7 Power 100
-Engrave: Speed 50 Power 50
+Cut: Speed 1 Power 100
+Engrave: Speed 80 Power 100
 
 ### 4 mm
 Cut: Speed 0.6 Power 100
@@ -66,5 +66,5 @@ Engrave (vector): Speed 50 Power 100\
 Cut: Speed 6 Power 100
 
 # Rubber for stamps *(orange)*
-Engrave: Speed 10 Power 100\
+Engrave: Speed 30 Power 100\
 On the "Options" tab set to stamp mode and DPI to 1500. On the "Pen" tab enable air assist
