@@ -38,17 +38,18 @@ We don't prepare drawings for you, however we can direct you to the right people
 - Check if the material is bend or not screwed down properly in the affected areas.
 
 ### "The milling bit broke, how come?"
-- Check if any pieces came loose and accidentaly bumped into the milling bit
+- Check if any pieces came loose and accidentally bumped into the milling bit
 - Check the settings (pass depth, cutting depth, speeds & feeds) and adjust accordingly
 - Check if the milling bit was sticking out too much (for some materials this can cause vibrations breaking the bit)
 - Check if you perhaps accidentally milled a screw
 
 ### "My parts don't fit together the way they were supposed to?"
 - Check if your drawings are correct
-- Check the settings you used for calculating the toolpaths (check the diameter of the bit and in case you used tolerance, make sure the tolerance and the milling direction you used is correct)
-- Check if the milling bit you put in the machine corresponds to the diameter you used for creating the toolpaths.
-- Check if the pieces accidently moved during milling
+- Check the settings you used for calculating the tool-paths (check the diameter of the bit and in case you used tolerance, make sure the tolerance and the milling direction you used is correct)
+- Check if the milling bit you put in the machine corresponds to the diameter you used for creating the tool-paths.
+- Check if the pieces accidentally moved during milling
 
 ### "The milled sides of my parts look bad"
 - Check if the direction of cutting is correct (conventional for wood, climb for metal & plastics)
+- Check if the milling bit is not sticking out unnecessarily long
 - Use a new bit instead
