@@ -1,38 +1,38 @@
 # Before file preparation
-### "What thickness and size can you mill at Fellesverkstedet?"
+### "What size and thickness can you mill at Fellesverkstedet?"
 
-The machine has a bed size of 2440 mm x 1220 mm. The max depth for milling is 70 mm, but if you have a project with this thickness, make sure to check with us since how well this works largely depends on your material and project.
+The machine has a bed size of **2440 mm x 1220 mm**. The max depth for milling is **60 mm**, but if you have a project with this thickness, make sure to check with us since how well this works largely depends on your material and project.
 
 ### "Which materials can you cut with the CNC?"
 
-Materials the cnc-machine at Fellesverkstedet most commonly cut are wood (mdf/hdf, plywood, solid wood, ...), plastics (acrylic, POM, Corian, ...), foam (isopor, PUR, expanded pvc, ...) and soft metals (aluminium, brass, copper, ...). However, there are also ways to cut soft steel, carbon, or use a drag-knife to cut fabrics or paper, though these might require more experimentation.
+Materials the cnc-machine at Fellesverkstedet most commonly cut are **wood** (mdf/hdf, plywood, solid wood, ...), **plastics** (acrylic, POM, Corian, ...), **foam** (isopor, PUR, expanded pvc, ...) and **soft metals** (aluminium, brass, copper, ...). However, there are also ways to cut soft steel, carbon, or use a drag-knife to cut fabrics or paper, though these might require more experimentation.
 
 ### "Can Fellesverkstedet order materials?"
-Sure, get in touch with us! We have over 200 suppliers, through whom we can source almost anything. Give us a notice and your materials will be waiting for you when you arrive! We also have a wide selection of leftovers that are available to use, and of course, if you want to bring your own materials, that's fine as well! Do note that we add a small compensation per sheet you've brought yourself.
+**Sure**, get in touch with us! We have over 200 suppliers, through whom we can source almost anything. Give us a notice and your materials will be waiting for you when you arrive! We also have a wide selection of leftovers that are available to use, and of course, if you want to bring your own materials, that's fine as well! Do note that we add a small compensation per sheet you've brought yourself.
 
 ### "How much does it cost?"
 
-How much the final price will be largely depends on your project and there's no way we give a price in advance. However, at Fellesverkstedet you only pay the price the machine is actually milling. We don't ask you to pat for the one-to-one guidance you get, which makes it very accessible to get started with the machine. For the latest prices check out our website at [https://www.fellesverkstedet.no/pricing](https://www.fellesverkstedet.no/pricing)
+How much the final price will be largely depends on your project and there's no way we give a price in advance. However, at Fellesverkstedet **you only pay the price the machine is actually milling**. We don't ask you to pat for the one-to-one guidance you get, which makes it very accessible to get started with the machine. For the latest prices check out our website at [https://www.fellesverkstedet.no/pricing](https://www.fellesverkstedet.no/pricing)
 
 ### "How precise can the machine cut?"
 
-The machine has a precision of 0.05 mm, but there are other factors that can influence that precision: The milling bit you are using, the material you're cutting, the way you set up your tool-paths and the speed & direction of cutting.
+The machine has a precision of **0.05 mm**, but there are other factors that can influence that precision: The milling bit you are using, the material you're cutting, the way you set up your tool-paths and the speed & direction of cutting.
 
 ### "When can I use the machine?"
 
-Get in touch with us and then we can book you into the calendar, in case the machine is not available. Make sure you have your drawings ready as much as possible before coming.[https://www.fellesverkstedet.no/contact](https://www.fellesverkstedet.no/contact)
+**Get in touch** with us and then we can book you into the calendar, in case the machine is not available. Make sure you have your drawings ready as much as possible before coming.[https://www.fellesverkstedet.no/contact](https://www.fellesverkstedet.no/contact)
 
 ### "How should I prepare my files?"
 
-For 2D cutting, preferably as a .dxf (or Rhino-file), for 3D as a .stl. More information can be found on this page: [CNC file preparation (wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
+For 2D cutting, preferably as a **.dxf** (or Rhino-file), for 3D as a **.stl**. More information can be found on this page: [CNC file preparation (wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
 
 ### "I'm not interested in/ I don't have the time for milling the files myself. Do you do this?"
 
-We don't produce for you, however we can direct you to the right people that can do the work for you.
+**We don't produce for you**, however we can direct you to the right people that can do the work for you.
 
 ### "I'm not interested in/ I don't have the time for making the drawings myself. Do you do this?"
 
-We don't prepare drawings for you, however we can direct you to the right people that can do the drawing for you.
+**We don't prepare drawings for you**, however we can direct you to the right people that can do the drawing for you.
 
 # During/After milling
 ### "The machine is cutting too deep/not deep enough"
