@@ -63,8 +63,8 @@ Cut: Speed 30 Power 100
 # Veneer
 ### 1 mm 
 Engrave (vector):
-*light: Power 50 Speed 100
-*medium: Power 100 Speed 100
+* light: Power 50 Speed 100
+* medium: Power 100 Speed 100
 
 Cut: Speed 6 Power 100
 
