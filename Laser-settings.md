@@ -48,7 +48,7 @@ _Test showing different results with different speeds for engraving on Oak_
 
 # Poplar plywood (Poppel finer)
 4 mm
-Cut: Speed 2.1 Power 100
+Cut: Speed 1.5 Power 100
 Engrave: Speed 75 Power 100
 
 # Birch plywood *(Bjerk kryssfiner)*
@@ -62,7 +62,10 @@ Cut: Speed 30 Power 100
 
 # Veneer
 ### 1 mm 
-Engrave (vector): Speed 50 Power 100\
+Engrave (vector):
+*light: Power 50 Speed 100
+*medium: Power 100 Speed 100
+
 Cut: Speed 6 Power 100
 
 # Rubber for stamps *(orange)*
