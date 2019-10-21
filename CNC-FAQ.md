@@ -14,6 +14,10 @@ Sure, get in touch with us! We have over 200 suppliers, through whom we can sour
 
 How much the final price will be largely depends on your project and there's no way we give a price in advance. However, at Fellesverkstedet you only pay the price the machine is actually milling. We don't ask you to pat for the one-to-one guidance you get, which makes it very accessible to get started with the machine. For the latest prices check out our website at [https://www.fellesverkstedet.no/pricing](https://www.fellesverkstedet.no/pricing)
 
+### "How precise can the machine cut?"
+
+The machine has a precision of 0.05 mm, but there are other factors that can influence that precision: The milling bit you are using, the material you're cutting, the way you set up your tool-paths and the speed & direction of cutting.
+
 ### "When can I use the machine?"
 
 Get in touch with us and then we can book you into the calendar, in case the machine is not available. Make sure you have your drawings ready as much as possible before coming.[https://www.fellesverkstedet.no/contact](https://www.fellesverkstedet.no/contact)
