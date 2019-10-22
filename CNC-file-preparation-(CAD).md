@@ -45,7 +45,7 @@ This step is not necessary but will make things easier when setting up the job l
 
 ### Vcarve
 The next step is importing your vectors into VCarve and setting up the toolpaths that will run the cnc-machine. This step you can do at Fellesverkstedet, or try to prepare at home by downloading VCarve (PC only): The makerspace license that's connected to the master license at fellesverkstedet is 22965-DCBF2-A242E-5E47B-46AAF-40E3B-21D3C. With this license you will be able to prepare all toolpaths on your own laptop but you won't be able to export. This final step you'll need to do using the master license of VCarve at Fellesverkstedet.
-Download the free trial edition of VCarve Pro (we have 9.5) and activate it with the code above.
+Download the free trial edition of VCarve Pro and activate it with the code above.
 
 # 3D
 For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have, you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file. Make sure to not have too big files that are hard to import (>500 MB)
