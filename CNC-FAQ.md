@@ -55,8 +55,9 @@ For 2D cutting, preferably as a **.dxf** (or Rhino-file), for 3D as a **.stl**. 
 
 ### "The milled sides of my parts look bad"
 - Check if the direction of cutting is correct (conventional for wood, climb for metal & plastics)
+- Check the feeds & speed-settings you used for calculating the tool-paths
 - Check if the milling bit is not sticking out unnecessarily long
-- Use a new bit instead
+- Consider using a new milling bit
 
 ### "I get an error when trying to move/start the machine"
 - Check if the emergency stop is in its release position
