@@ -48,7 +48,7 @@ The next step is importing your vectors into VCarve and setting up the toolpaths
 Download the free trial edition of VCarve Pro and activate it with the code above.
 
 # 3D
-For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have, you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file. Make sure to not have too big files that are hard to import (>500 MB)
+For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have OR bigger than the max thickness we can mill (6 cm), you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file. Make sure to not have too big files that are hard to import (>500 MB)
 
 Since we only have 3-axis machines at Fellesverkstedet, it's best to avoid undercuts. Undercuts are cavities that the milling bit cannot reach, as shown in the image below.
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190829%20Undercuts.jpg)
