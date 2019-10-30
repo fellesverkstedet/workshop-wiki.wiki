@@ -15,3 +15,5 @@ More info regarding the laser can be found on the following pages:
 - [Which settings (speed/power) to use on different materials](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-settings)
 
 - [How to do general maintenance on the machine to get the best cutting results](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-Maintenance)
+
+The offical manual is available [here](http://laserprona.com/wp-content/themes/laserprona/files/Spirit-Series-User-Manual.pdf)
