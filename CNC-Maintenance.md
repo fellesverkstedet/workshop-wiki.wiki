@@ -13,7 +13,7 @@ If this value is **bigger than -1.7**, you'll need to unscrew the zero plate on 
 - Run the planing file, which will first automatically calibrate the X, Y and Z axis. You can find this in: Dropbox < Fellesverkstedet < Maintenance < Surfacing sacrificial layer < Surfacing - 19mm dovetail bit - 1mm deep - autohome.sbp
 - When Shopbot asks if your material thickness is 0.001 mm, press ok and start the job.
 - The machine will plane the sacrificial layer 1 mm deep in 2 steps: first 0.8 mm deep and then 0.2 mm extra to compensate for thermal expansion happening during the first layer.
-- After the machine is done planing you go back to the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts and **add ** 1 to the value inside "&Zplatecorrection". So -1.7 would become -0.7, -3 would become -2, etc...
+- After the machine is done planing you go back to the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts and **add** 1 to the value inside "&Zplatecorrection". So -1.7 would become -0.7, -3 would become -2, etc...
 - Congratulations, you're done. Now get back to milling!
 
 # Smear grease on the gears of the Shopbot
