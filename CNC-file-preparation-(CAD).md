@@ -1,6 +1,7 @@
-This page is still a Work-In-Progress. Explanatory images and examples will be added in the future.
+This page is still a work-In-Progress. If you have any feedback or suggestions on things that need more or better explanations, please let us know by filing an issue here on Github or send us an e-mail! Your input makes this wiki better! :-)
 
-Here we will explain how to prepare your digital files for cutting using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine. Below we'll talk about the CAD part of preparation. 
+-------------------------------
+On this page we explain how to prepare your digital files for cutting by using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine. Below we'll talk about the CAD part of preparation. 
 
 _(Note: Fusion 360 is both CAD and CAM-software in 1 package but you're more on your own in terms of preparing the CAM-file, since we don't have much experience at Fellesverkstedet in using Fusion 360)_
 
@@ -9,7 +10,7 @@ The first thing to consider is whether you will be cutting a 2D file or a 3D fil
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%202D%20vs%203D2.jpg)
 _comparison of 3D vs 2D cutting. The red lines show the way the machine will run. In this case it obviously makes more sense to do 2D cutting_
 
-# 2D
+# Preparing 2D files
 The important part about 2D cutting is that you need to have a vector file as a .dxf that we can import into v-carve. You will NOT need a 3D file, but in certain cases it is possible to retrieve 2D vector file information out of 3D models. Also make sure your file doesn't get crazy large (>50MB) or Vcarve might have issues dealing with them.
 
 ### Filetypes & software
@@ -47,10 +48,10 @@ This step is not necessary but will make things easier when setting up the job l
 The next step is importing your vectors into VCarve and setting up the toolpaths that will run the cnc-machine. This step you can do at Fellesverkstedet, or try to prepare at home by downloading VCarve (PC only): The makerspace license that's connected to the master license at fellesverkstedet is 22965-DCBF2-A242E-5E47B-46AAF-40E3B-21D3C. With this license you will be able to prepare all toolpaths on your own laptop but you won't be able to export. This final step you'll need to do using the master license of VCarve at Fellesverkstedet.
 Download the free trial edition of VCarve Pro and activate it with the code above.
 
-# 3D
+# Preparing 3D-files
 For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have OR bigger than the max thickness we can mill (6 cm), you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file. Make sure to not have too big files that are hard to import (>500 MB)
 
-Since we only have 3-axis machines at Fellesverkstedet, it's best to avoid undercuts. Undercuts are cavities that the milling bit cannot reach, as shown in the image below.
+Since we only have 3-axis machines at Fellesverkstedet, you'll want to avoid undercuts. Undercuts are cavities that the milling bit cannot reach because of the limit of the axes, as shown in the image below.
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190829%20Undercuts.jpg)
 
 However, there are ways to split up your 3D model into separate parts which can then be milled and afterwards glued together as shown in the image below.
