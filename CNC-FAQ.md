@@ -8,7 +8,7 @@ The machine has a bed size of **2440 mm x 1220 mm**. The max depth for milling i
 Materials the cnc-machine at Fellesverkstedet most commonly cut are **wood** (mdf/hdf, plywood, solid wood, ...), **plastics** (acrylic, POM, Corian, ...), **foam** (isopor, PUR, expanded pvc, ...) and **soft metals** (aluminium, brass, copper, ...). However, there are also ways to cut soft steel, carbon, or use a drag-knife to cut fabrics or paper, though these might require more experimentation.
 
 ### "Can Fellesverkstedet order materials?"
-**Sure**, get in touch with us! We have over a lot of suppliers, through whom we can source almost anything. Give us a notice and your materials will be waiting for you when you arrive! We also have a wide selection of leftovers that are available to use, and of course, if you want to bring your own materials, that's fine as well! Do note that we add a small compensation per sheet you've brought yourself.
+**Sure**, get in touch with us! We have a lot of suppliers, through whom we can source almost anything. Give us a notice and your materials will be waiting for you when you arrive! We also have a wide selection of leftovers that are available to use, and of course, if you want to bring your own materials, that's fine as well! Do note that we add a small compensation per sheet you've brought yourself.
 
 ### "How much does it cost?"
 
