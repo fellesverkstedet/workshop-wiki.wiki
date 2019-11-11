@@ -13,7 +13,7 @@ Materials the cnc-machine at Fellesverkstedet most commonly cut are **wood** (md
 ### "How much does it cost?"
 
 How much the final price will be largely depends on your project and there's no way we give a price in advance. However, at Fellesverkstedet **you only pay the price the machine is actually milling**. We don't ask you to pay for the one-to-one guidance you get, which makes it very accessible to get started with the machine. For the latest prices check out our website at [https://www.fellesverkstedet.no/pricing](https://www.fellesverkstedet.no/pricing). 
-Do note that depending on your project you might need to buy a milling bit. We have some free bits in stock that have been donated by previous users, but it's not certain we have the perfect tool (and still with a sharp blade) in stock. Prices of milling bits vary according to size, type and amount of cutting blades.
+Do note that depending on your project you might need to buy **milling bits**. We have some free bits in stock that have been donated by previous users, but it's not certain we have the perfect tool (and still with a sharp blade) in stock. Prices of milling bits vary according to size, type and amount of cutting blades.
 
 ### "How precise can the machine cut?"
 
