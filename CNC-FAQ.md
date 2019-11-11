@@ -27,11 +27,11 @@ The machine has a precision of **0.05 mm**, but there are other factors that can
 
 For 2D cutting, preferably as a **.dxf** (or Rhino-file), for 3D as a **.stl**. More information can be found on this page: [CNC file preparation (wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
 
-### "I'm not interested in/ I don't have the time for milling the files myself. Do you do this?"
+### "I'm not interested in/ I don't have the time for milling the files myself. Can we pay you to do this?"
 
 **We don't produce for you**, however we can direct you to the right people that can do the work for you.
 
-### "I'm not interested in/ I don't have the time for making the drawings myself. Do you do this?"
+### "I'm not interested in/ I don't have the time for making the drawings myself. Can we pay you to do this?"
 
 **We don't prepare drawings for you**, however we can direct you to the right people that can do the drawing for you.
 
