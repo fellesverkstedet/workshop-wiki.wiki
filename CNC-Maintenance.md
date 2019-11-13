@@ -17,7 +17,8 @@ If this value is **bigger than -1.7**, you'll need to unscrew the zero plate on 
 - Congratulations, you're done. Now get back to milling!
 
 # Smear grease on the gears of the Shopbot
-Take the multi-purpose lithium grease (Laying in the back of the left shopbotroom - November 2019) and a small scrap piece to spread it on the axes (X+Y). Scoop tiny bits of grease and apply it to the axis, about 5 cm apart. Make sure to also move the bridge so you have access to apply the grease to all parts of the axes. You get bonus karma points for removing the overflow of grease after running the machine for a while, so it's less easy to get grease on your clothes when screwing down pieces.
+Take the multi-purpose lithium grease (Laying in the back of the left shopbotroom - November 2019) and a small scrap piece to spread it on the axes (X+Y). Scoop tiny bits of grease and apply it to the axis, about 5 cm apart. Make sure to also move the bridge so you have access to apply the grease to all parts of the axes. You get bonus karma points for removing the overflow of grease after running the machine for a while, which makes sure it's less easy to get grease on your clothes when f.e. screwing down pieces.
+
 For the z-axis, the instructions still need to be written down.
 
 # Squaring the machine before running higher precision jobs
