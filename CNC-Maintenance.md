@@ -17,8 +17,12 @@ If this value is **bigger than -1.7**, you'll need to unscrew the zero plate on 
 - Congratulations, you're done. Now get back to milling!
 
 # Smear grease on the gears of the Shopbot
-Take the multi-purpose lithium grease and a small scrap piece to spread it on the axes. Scoop tiny bits of grease and apply it to the axis, about 5 cm apart. Make sure to also move the bridge so you apply the grease to all parts of the axes.
-These instructions still need to be written down.
+Take the multi-purpose lithium grease (Laying in the back of the left shopbotroom - November 2019) and a small scrap piece to spread it on the axes (X+Y). Scoop tiny bits of grease and apply it to the axis, about 5 cm apart. Make sure to also move the bridge so you have access to apply the grease to all parts of the axes. You get bonus karma points for removing the overflow of grease after running the machine for a while, so it's less easy to get grease on your clothes when screwing down pieces.
+For the z-axis, the instructions still need to be written down.
 
 # Squaring the machine before running higher precision jobs
-These instructions still need to be written down.
+With the current setup (Nov 2019), the machine turns completely off when you either open the window or open the door. From earlier tests and jobs we've run, we've experienced you get a difference in squareness depending on where the machines get turned on (up to a millimeter difference). This can cause issues for projects, as the different jobs being run (pockets/drills/cuts) might end up in a different position. **To make sure you repeat the best squareness of the machine it's strongly advised to pull back the machine to the physical end stops on the front of the machine, every time the machine has been turned off and on again.** Take the following steps for doing this:
+- Close the window and door to the machine room and make sure to press the reset button for starting the machine.
+- Press first "C" and then "Change tool" so that the machine automatically moves into the tool change position which is in the front of the machine.
+- When the machine stopped moving, **open the window again and pull the bridge slowly** closer to the front until you cannot move it closer. When done pulling, close the window again and remember to press the reset button.
+- Now you're good to **start milling**. Remember to do this step every time you turn off the machine by opening the door or window.
