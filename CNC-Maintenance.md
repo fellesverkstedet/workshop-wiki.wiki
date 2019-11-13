@@ -17,6 +17,7 @@ If this value is **bigger than -1.7**, you'll need to unscrew the zero plate on 
 - Congratulations, you're done. Now get back to milling!
 
 # Smear grease on the gears of the Shopbot
+Take the multi-purpose lithium grease and a small scrap piece to spread it on the axes. Scoop tiny bits of grease and apply it to the axis, about 5 cm apart. Make sure to also move the bridge so you apply the grease to all parts of the axes.
 These instructions still need to be written down.
 
 # Squaring the machine before running higher precision jobs
