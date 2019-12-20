@@ -27,3 +27,17 @@ With the current setup (Nov 2019), the machine turns completely off when you eit
 - Press first "C" and then "Change tool" so that the machine automatically moves into the tool change position which is in the front of the machine.
 - When the machine stopped moving, **open the window again and pull the bridge slowly** closer to the front until you cannot move it closer. When done pulling, close the window again and remember to press the reset button.
 - Now you're good to **start milling**. Remember to do this step every time you turn off the machine by opening the door or window.
+
+# Changing spindle RPM
+
+The retrofitted 400V VFDs on the Fellesverkstedet shopbots currently does not have digital spindle control. Any spindle speed set in v-carve or other cam software will be ignored. The VFDs are currently manually set to 18000 RPM. To change the RPM:
+* Enter the shopbot room and get someone to press the safety reset button once you have closed the door behind you
+* Press and hold the "Navigate key" on the VFD controll panel for 2 seconds (the top middle button)
+* Browse to parameter "P-02" with arrow up/down
+* Press the "Navigate key" key to select the parameter
+* Use the arrow keys to reduce the RPM setting
+* Press the "Navigate key" to confirm new settings
+* Press and hold the "Navigate key" for 2 seconds to leave the menu
+* When the project is done, don't forget to set the RPM back to our default 18000!
+
+More info on programming the VFDs can be found in the Invertek Optidrive E3 manual at in the Fellesverkstedet machine manual library. Digital spindle speed control is planned to be introduced in connection with upgrading the machine control electronics (probably to GRBL).
