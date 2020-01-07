@@ -1,13 +1,13 @@
 This page explains how to go over the different steps for maintaining and using the Shopbot at Fellesverkstedet for keeping the machine in good condition and getting the best milling results. Some of these steps need to be taken care of more often than others.
 
-# Planing sacrificial layer (flattening the bed)
+# Planing sacrificial layer (flattening the bed) (ca. 70 minutes)
 Since we made an auto-homing plate there's a few steps to go over and make sure that we define the distance correctly between the zeroing plate and the top of the sacrificial layer. On our current setup (November 2019) the following steps will guide you through the planing process:
 
 - First step is to **check if there's enough clearance** to take away 1 mm on the top, and still have enough distance between the top of the Zeroing plate and the top of the sacrificial layer, after it's milled. To do this, go to: This PC < OS(C:) < SbParts < XYandZero_Zzero_below_material.sbp
 Open this file and check the value of parameter "&Zplatecorrection". (Check [this image](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Planing%20height%20check.jpg) for reference.)
 
-If this value is **smaller than -1.7**, you're safe to take off 1 mm. (Remember: after taking off 1 mm you will need to change this value to -0.7, and since we usually mill down to -0.5 mm in the sacrifial layer, you'll have 0.2 clearance for the sake of being safe)
-If this value is **bigger than -1.7**, you'll need to unscrew the zero plate on the side and move it downwards. Explanations for this has not been written yet, but it's important to do this, otherwise users might end up unwillingly milling into the aluminium zero plate.
+If this value is **smaller than -1.7, you're safe to take off 1 mm**. (Remember: after taking off 1 mm you will need to change this value to -0.7, and since we usually mill down to -0.5 mm in the sacrifial layer, you'll have 0.2 clearance for the sake of being safe)
+If this value is **bigger than -1.7, you'll need to lower the zero plate** on the side. Explanations for this can be found below here, under "Moving the Zero plate down". Make sure you do this before continuing the following steps, otherwise users might end up unwillingly milling into the aluminium zero plate.
 - Put the dovetail **milling bit into the spindle** (Or if this bit is not available, take a different big bit but make sure you generate a new planing toolpath that matches the specifications of the bit you chose and that it cuts down 1 mm deep)
 - Make sure the **window and door is closed**, and you pressed the reset button to turn on the machine.
 - **Run the planing file**, which will first automatically calibrate the X, Y and Z axis. You can find this in: Dropbox < Fellesverkstedet < Maintenance < Surfacing sacrificial layer < Surfacing - 19mm dovetail bit - 1mm deep - autohome.sbp
@@ -15,6 +15,13 @@ If this value is **bigger than -1.7**, you'll need to unscrew the zero plate on 
 - The machine will plane the sacrificial layer 1 mm deep in 2 steps: first 0.8 mm deep and then 0.2 mm extra to compensate for thermal expansion happening during the first layer.
 - **IMPORTANT: After the machine is done planing** you go back to the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts and **add 1 to the value inside "&Zplatecorrection"**. So -1.7 would become -0.7, -3 would become -2, etc... Now save the file with the updated parameter.
 - Congratulations, you're done. Now get back to milling!
+
+# Moving the Zero plate down (ca. 15 minutes)
+- On the side of the aluminium zeroing plate you will find 2 **Torx T20 screws that will need to be loosened**. Once you loosened these the height of the aluminium plate can be re-positioned. 
+- **Lower the aluminium plate**. It's recommended to **use a flat piece of acrylic** or something with a consistent & measurable thickness to help align it parallel to the sacrificial layer. The easiest is to first screw in 1 screw, align it parallel to the sacrificial layer and then put in the second screw.
+- **IMPORTANT: After you fixed the aluminium plate to a lower height** you go to the computer and open the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts. Here, you need to **change the value of &Zplatecorrection to the new depth** according to the sacrificial layer. If you used a flat piece to help align it parallel you can measure the thickness of that piece and enter that value. (Remember to use "-" if your aluminium plate is below the sacrificial layer) and 
+- Now **save the file** with the updated parameter and you are ready to run the plane the sacrificial layer, as described above here.
+
 
 # Smear grease on the gears of the Shopbot
 Take the multi-purpose lithium grease (Laying in the back of the left shopbotroom - November 2019) and a small scrap piece to spread it on the axes (X+Y). Scoop tiny bits of grease and apply it to the axis, about 5 cm apart. Make sure to also move the bridge so you have access to apply the grease to all parts of the axes. You get bonus karma points for removing the overflow of grease after running the machine for a while, which makes sure it's less easy to get grease on your clothes when f.e. screwing down pieces.
