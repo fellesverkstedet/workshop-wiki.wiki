@@ -1,4 +1,4 @@
-The following settings have been tested for the GCC Spirit LS at Fellesverkstedet. In case these settings don't work, it could be necessary to go over the laser and do some [general maintenance (link to wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-Maintenance). Nonetheless it's best to first do a test cut to double check.
+The following settings have been tested for the GCC Spirit LS at Fellesverkstedet. In case these settings don't work, it could be necessary to go over the laser and do some [general maintenance (link to wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-Maintenance). Nonetheless it's best to first **do a test cut to double check.**
 
 To edit the settings go into the Printing Menu (Ctrl+P) and Click Setup -> Preferences -> Pen
 
