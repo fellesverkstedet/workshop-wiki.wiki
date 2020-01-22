@@ -42,6 +42,12 @@ For 2D cutting, preferably as a **.dxf** (or Rhino-file), for 3D as a **.stl**. 
 - Check the thickness of your material
 - Check if the material is bend or not screwed down properly in the affected areas.
 
+### "The machine is cutting in the wrong position"
+- Make sure that your piece is positioned correct according to the origin point (in vcarve this mistake often happens when opening a dxf instead of importing the dxf after creating a new file with the correct job setup)
+
+### "The machine only cuts in 1 direction"
+- Check and make sure the back of the dust extraction is not hitting part of the material that's sticking out
+
 ### "The milling bit broke, how come?"
 - Check if any pieces came loose and accidentally bumped into the milling bit
 - Check the settings (pass depth, cutting depth, speeds & feeds) and adjust accordingly
@@ -50,7 +56,7 @@ For 2D cutting, preferably as a **.dxf** (or Rhino-file), for 3D as a **.stl**. 
 
 ### "My parts don't fit together the way they were supposed to?"
 - Check if your drawings are correct
-- Check the settings you used for calculating the tool-paths (check the diameter of the bit and in case you used tolerance, make sure the tolerance and the milling direction you used is correct)
+- Check the settings you used for calculating the tool-paths (check the diameter of the bit and, in case you used tolerance, make sure the tolerance and the milling direction you used is correct)
 - Check if the milling bit you put in the machine corresponds to the diameter you used for creating the tool-paths.
 - Check if the pieces accidentally moved during milling
 
