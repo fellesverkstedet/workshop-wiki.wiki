@@ -16,7 +16,7 @@ If this value is **bigger than -1.7, you'll need to lower the zero plate** on th
 - **IMPORTANT: After the machine is done planing** you go back to the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts and **add 1 to the value inside "&Zplatecorrection"**. So -1.7 would become -0.7, -3 would become -2, etc... Now save the file with the updated parameter.
 - Congratulations, you're done. Now get back to milling!
 
-# Moving the Zero plate down (ca. 15 minutes)
+# Moving the Zero plate down (ca. 10 minutes)
 - On the side of the aluminium zeroing plate you will find 2 **Torx T20 screws that will need to be loosened**. Once you loosened these the height of the aluminium plate can be re-positioned. 
 - **Lower the aluminium plate**. It's recommended to **use a flat piece of acrylic** or something with a consistent & measurable thickness to help align it parallel to the sacrificial layer. The easiest is to first screw in 1 screw, align it parallel to the sacrificial layer and then put in the second screw.
 - **IMPORTANT: After you fixed the aluminium plate to a lower height** you go to the computer and open the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts. Here, you need to **change the value of &Zplatecorrection to the new depth** according to the sacrificial layer. If you used a flat piece to help align it parallel you can measure the thickness of that piece and enter that value (Remember to use "-" if your aluminium plate is below the sacrificial layer). If you didn't use a flat piece you can measure using calipers the distance between the top of the aluminium plate and the top of the sacrificial layer.
