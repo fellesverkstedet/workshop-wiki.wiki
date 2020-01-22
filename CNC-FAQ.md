@@ -62,11 +62,11 @@ For 2D cutting, preferably as a **.dxf** (or Rhino-file), for 3D as a **.stl**. 
 
 ### "The milled sides of my parts look bad"
 - Check if the direction of cutting is correct (conventional for wood, climb for metal & plastics)
-- Check the feeds & speed-settings you used for calculating the tool-paths
+- Check the feeds & speeds-settings you used for calculating the tool-paths
 - Check if the milling bit is not sticking out unnecessarily long
 - Consider using a new milling bit
 
 ### "I get an error when trying to move/start the machine"
 - Check if the emergency stop is in its release position
 - Check if you pressed the "reset" button when starting the machine
-- Check if the machine is positioned outside of its cutting limits. (= too far to the left, right, front, back or up)  If so, turn off the machine and move the spindle back into the cutting area manually.
+- Check if the machine is positioned outside of its cutting limits. (= too far to the left, right, front, back or up)  If so, turn off the machine by opening the door and move the spindle back into the cutting area manually.
