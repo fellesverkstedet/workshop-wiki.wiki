@@ -42,7 +42,7 @@ For 2D cutting, preferably as a **.dxf** (or Rhino-file), for 3D as a **.stl**. 
 - Check the thickness of your material
 - Check if the material is bend or not screwed down properly in the affected areas.
 
-### "The machine is cutting in the wrong position"
+### "The machine is cutting in the wrong position or tries to move in a wrong direction off of the machine"
 - Make sure that your piece is positioned correct according to the origin point (in vcarve this mistake often happens when opening a dxf instead of importing the dxf after creating a new file with the correct job setup)
 
 ### "The machine only cuts in 1 direction"
