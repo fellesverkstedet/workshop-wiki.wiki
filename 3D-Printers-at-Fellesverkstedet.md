@@ -1,6 +1,6 @@
 # 3D Printers at Fellesverkstedet
 
-Currently we have three 3D printers at the Fellesverkstedet, all of them are [original Prusa i3 MK3](https://www.prusa3d.com/original-prusa-i3-mk3/). The difference between the MK3 and MK3S model lies primarily in an improved design of the extruder in the MK3S series.
+Currently we have three 3D printers at the Fellesverkstedet, all of them are [original Prusa i3 MK3](https://www.prusa3d.com/original-prusa-i3-mk3/). The difference between the MK3 and MK3S model lies primarily in an improved design of the extruder in the MK3S series. Unfortunately we cannot have 3D-printers run over night as they are a potential fire hazard. Prints are therefore limited to the opening hours at Fellesverkstedet (Monday-Friday 09:00-17:00)
 
 
 ![OfficialPrusaImage](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/prusai3mk3.webp)
