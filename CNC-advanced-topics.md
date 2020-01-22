@@ -6,6 +6,10 @@ Work-In-Progress
 
 # Types of milling bits
 ### Flat bit
+
+- Upcut
+- Downcut
+- Compressionbit
 ### Ballnose
 ### Vbit
 ### Other
