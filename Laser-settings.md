@@ -13,7 +13,7 @@ Engrave: Speed 80 Power 100
 ### 4 mm
 Cut: Speed 0.6 Power 100
 ### 8 mm
-Cut: Speed 0.4 Power 100 PPI 1400
+Cut: Speed 0.3 Power 100 PPI 1400
 
 ### Mirror 3 mm
 Cut: Speed 1.1 Power 100
