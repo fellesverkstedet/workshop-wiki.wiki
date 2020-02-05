@@ -3,7 +3,7 @@ This page explains how to go over the different steps for maintaining and using 
 # Planing sacrificial layer (flattening the bed) (ca. 70 minutes)
 Since we made an auto-homing plate there's a few steps to go over and make sure that we define the distance correctly between the zeroing plate and the top of the sacrificial layer. On our current setup (November 2019) the following steps will guide you through the planing process:
 
-- First step is to **check if there's enough clearance** to take away 1 mm on the top, and still have enough distance between the top of the Zeroing plate and the top of the sacrificial layer, after it's milled. To do this, go to: This PC < OS(C:) < SbParts < XYandZero_Zzero_below_material.sbp
+- First step is to **check if there's enough clearance** to take away 1 mm on the top, and still have enough distance between the top of the Zeroing plate and the top of the sacrificial layer, after it's milled. To do this, go on the pc that controls the shopbot to: This PC < OS(C:) < SbParts < XYandZero_Zzero_below_material.sbp
 Open this file and check the value of parameter "&Zplatecorrection". (Check [this image](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Planing%20height%20check.jpg) for reference.)
 
 If this value is **smaller than -1.7, you're safe to take off 1 mm**. (Remember: after taking off 1 mm you will need to change this value to -0.7, and since we usually mill down to -0.5 mm in the sacrifial layer, you'll have 0.2 clearance for the sake of being safe)
