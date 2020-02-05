@@ -68,6 +68,10 @@ Engrave (vector):
 
 Cut: Speed 6 Power 100
 
+# Cotton/Polyester hybrid felt
+Engrave: Speed 100 Power 100
+Cut: Speed 30 Power 100
+
 # Rubber for stamps *(orange)*
 Engrave: Speed 30 Power 100\
 On the "Options" tab set to stamp mode and DPI to 1500. On the "Pen" tab enable air assist
