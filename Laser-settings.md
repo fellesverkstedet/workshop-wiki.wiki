@@ -70,7 +70,7 @@ Cut: Speed 6 Power 100
 
 # Cotton/Polyester hybrid felt
 Engrave: Speed 100 Power 100
-Cut: Speed 30 Power 100
+Cut: Speed 11 Power 100
 
 # Rubber for stamps *(orange)*
 Engrave: Speed 30 Power 100\
