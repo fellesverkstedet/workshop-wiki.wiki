@@ -4,7 +4,8 @@ The laser at Fellesverkstedet has a cutting area of 640 mm by 460 mm so make sur
 There are 2 ways to use the laser: 1 is to have the laser follow our vector lines and thus cutting into or though the material. The other is to have the laser engrave the drawing.
 By engraving, the laser will rapidly move from left to right while going down line by line, similar to how a normal ink printer works.
 
-[![This video shows both processes: First the laser engraves the image (video is sped up) and then it cuts through the material using a vector curve](https://www.youtube.com/watch?v=aPML_O3L6s4/0.jpg)](https://www.youtube.com/watch?v=aPML_O3L6s4/0.jpg)
+[![This video shows both processes: First the laser engraves the image (video is sped up) and then it cuts through the material using a vector curve]
+<iframe width="560" height="315" src="https://www.youtube.com/embed/aPML_O3L6s4?controls=0&amp;start=18" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 Engraving obviously takes way more time than cutting so this is something to be considered when preparing you design.
 
