@@ -16,7 +16,7 @@ The laser cutter is setup as a printer in the computer, which means we can prepa
 ### Cutting
 For parts that you would like to cut out, you will need a vector drawing. There are ways to automatically convert bitmap images into vector files but it will greatly depend on the contrast of the image and might require some manual tweaking of the settings: Search on Google for "Trace image" + the name of the software you work with (Illustrator or inkscape for example) 
 
-Give parts to be cut a red color and make sure the RGB value is set correctly to Red = 255, Green = 0, Blue = 0. Also make sure the stroke width is set to 0.01.
+Give parts to be cut a red color and make sure the RGB value is set correctly to Red = 255, Green = 0, Blue = 0. Also make sure the stroke width is set to 0.01 (pt or mm).
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Screenshot%202019-09-09%2015.14.05.png)
 
 ### Engraving
