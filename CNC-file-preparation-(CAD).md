@@ -34,7 +34,7 @@ Then  position the pieces that will be cut inside the material. Leave enough spa
 
 In case you have multiple pieces to cut, leave enough space between the parts as the diameter of the bit needs to pass in between them. Having 25 mm between the pieces is safe for a 6 mm diameter bit, since then we can place holes for screwing in the material.
 
-![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/CNC%20file%20prep%20multiobj2.jpg)
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/CNC%20file%20prep%20multiobj3.jpg)
 
 Note: both these distances can be pushed to a certain extent but require more attention when preparing the files in the CAM-software and during the milling process.
 
