@@ -32,7 +32,7 @@ To lay out the pieces for cutting, you first draw a shape with the dimensions of
 Then  position the pieces that will be cut inside the material. Leave enough space from the edges of the material as you will need space to screw the material onto the machine later. 25 mm from the edge is safe when using a 6 mm diameter bit.
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190904%20file%20prep.jpg)
 
-In case you have multiple pieces to cut, leave enough space between the parts as the diameter of the bit needs to pass in between them. Having 25 mm between the pieces is safe for a 6 mm diameter bit, since then we can place holes for screwing in he material.
+In case you have multiple pieces to cut, leave enough space between the parts as the diameter of the bit needs to pass in between them. Having 25 mm between the pieces is safe for a 6 mm diameter bit, since then we can place holes for screwing in the material.
 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/CNC%20file%20prep%20multiobj2.jpg)
 
