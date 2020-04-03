@@ -7,11 +7,12 @@ Since we made an auto-homing plate there's a few steps to go over and make sure 
 Open this file and check the value of parameter "&Zplatecorrection". (Check [this image](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Planing%20height%20check.jpg) for reference.)
 
 If this value is **lower than -1.7 (eg. -1.8), you're safe to take off 1 mm**. (Remember: after taking off 1 mm you will need to change this value to -0.7, and since we usually mill down to -0.5 mm in the sacrifial layer, you'll have 0.2 clearance for the sake of being safe)
-If this value is **higher than -1.7 (eg. -1.6), you'll need to lower the zero plate** on the side. Explanations for this can be found below here, under "Moving the Zero plate down". Make sure you do this before continuing the following steps, otherwise users might end up unwillingly milling into the aluminium zero plate.
+If this value is **higher than -1.7 (eg. -1.6), you'll need to lower the zero plate** on the side. Explanations for this can be found below here, under "Moving the Zero plate down". Make sure you **do this before continuing the following steps**, otherwise users might end up unwillingly milling into the aluminium zero plate.
 - Put the dovetail **milling bit into the spindle** (Or if this bit is not available, take a different big bit but make sure you generate a new planing toolpath that matches the specifications of the bit you chose and that it cuts down 1 mm deep)
 - Make sure the **window and door is closed**, and you pressed the reset button to turn on the machine.
+- Run the **spindle warm-up routine**
 - **Run the planing file**, which will first automatically calibrate the X, Y and Z axis. You can find this in: Dropbox < Fellesverkstedet < Maintenance < Surfacing sacrificial layer < Surfacing - 19mm dovetail bit - 1mm deep - autohome.sbp
-- When Shopbot asks if your material thickness is 0.001 mm, **press ok and start the job**.
+- When Shopbot asks if your material thickness is 0.00 mm, **press ok and start the job**.
 - The machine will plane the sacrificial layer 1 mm deep in 2 steps: first 0.8 mm deep and then 0.2 mm extra to compensate for thermal expansion happening during the first layer.
 - **IMPORTANT: After the machine is done planing** you go back to the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts and **add 1 to the value inside "&Zplatecorrection"**. So -1.7 would become -0.7, -3 would become -2, etc... Now save the file with the updated parameter.
 - Congratulations, you're done. Now get back to milling!
@@ -24,7 +25,7 @@ If this value is **higher than -1.7 (eg. -1.6), you'll need to lower the zero pl
 
 
 # Smear grease on the gears of the Shopbot
-**Take the multi-purpose lithium grease** (Laying in the drawer saying "Død fresestål" in the milling bit station by the shopbots - January 2020) and a small scrap piece to spread it on the axes (X+Y). **Scoop tiny bits of grease and apply it to the axis, about 5 cm apart**. Make sure to also move the bridge so you have access to **apply the grease to all parts of the axes**. You get bonus karma points for **removing the overflow of grease** after running the machine for a while, which makes sure it's less easy to get grease on your clothes when f.e. screwing down pieces.
+**Take the multi-purpose lithium grease** (Laying in the lowest drawer of the red TengTools cabinet - April 2020) and a small scrap piece to spread it on the axes (X+Y). **Scoop tiny bits of grease and apply it to the axis, about 5 cm apart**. Make sure to also move the bridge so you have access to **apply the grease to all parts of the axes**. You get bonus karma points for **removing the overflow of grease** after running the machine for a while, which makes sure it's less easy to get grease on your clothes when f.e. screwing down pieces.
 
 For the z-axis, the instructions still need to be written down.
 
