@@ -1,21 +1,26 @@
 This page is still a work-In-Progress. If you have any feedback or suggestions on things that need more or better explanations, please let us know by filing an issue here on Github or send us an e-mail! Your input makes this wiki better! :-)
 
 -------------------------------
-On this page we explain how to prepare your digital files for cutting by using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine. Below we'll talk about the CAD part of preparation. 
+On this page we explain how to prepare your digital files for cutting by using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine (CAD stands for Computer Aided Design and CAM stands for Computer Aided Manufacturing). Below we'll talk about the CAD part of preparation. 
 
-_(Note: Fusion 360 is both CAD and CAM-software in 1 package but you're more on your own in terms of preparing the CAM-file, since we don't have much experience at Fellesverkstedet in using Fusion 360)_
+_(Note: The software Fusion 360 is both CAD and CAM-software in 1 package but currently you're more on your own in terms of preparing the CAM-file, since we don't have much experience at Fellesverkstedet in using Fusion 360)_
 
-The first thing to consider is whether you will be cutting a 2D file or a 3D file. In general 2D files have quicker production and preparation time in CAD in comparison to 3D files (though there are exceptions). 2D files are often used for cutting out pieces out of flat plates that can be assembled afterwards or for engraving text or a logo, or both. 3D files are mostly used for making 3D shapes like sculptures, molds or landscapes for architecture models.
+The first thing to consider is whether you will be cutting a 2D file or a 3D file. In general 2D files have quicker production and preparation time in CAD in comparison to 3D files (although there are exceptions). 2D files are often used for cutting out pieces out of flat plates that can be assembled afterwards or for engraving text or a logo, or both. 3D files are mostly used for making 3D shapes like sculptures, molds or landscapes for architecture models.
 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%202D%20vs%203D2.jpg)
 _comparison of 3D vs 2D cutting. The red lines show the way the machine will run. In this case it obviously makes more sense to do 2D cutting_
 
+Go to:
+
+[Prepare 2D-files](#Preparing2Dfiles)
+
+[Prepare 3D-files](#Preparing3D-files)
+
 # Preparing 2D files
-The important part about 2D cutting is that you need to have a vector file as a .dxf that we can import into v-carve. You will NOT need a 3D file, but in certain cases it is possible to retrieve 2D vector file information out of 3D models. Also make sure your file doesn't get crazy large (>50MB) or Vcarve might have issues dealing with them.
+The important part about 2D cutting is that you need to have a **vector file** as a **.dxf** (.svg works as well) that we can import into v-carve. You **DON'T need a 3D file**, but in certain cases it is possible to retrieve 2D vector file information out of 3D models. Also make sure your file doesn't get crazy large (>50MB) or the CAM-software might have issues dealing with them.
 
 ### Filetypes & software
 Dxf files can usually be exported from 2D vector-based software like illustrator, inkscape, etc or using most 3D CAD-software like Rhino3D, Onshape, Fusion 360, Autocad etc. (if you use Affinity designer it's also possible to export as .svg)
-
 
 
 Note: importing a non-vectorised image into a vector-based software and exporting that image straight to a dxf does not result into a correct vector file. There are however ways to automatically convert images to line drawings in Inkscape or Illustrator. Search for "Image Tracing" + the software you will use to get guides on how to do this.
