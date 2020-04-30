@@ -8,7 +8,7 @@ Work-In-Progress
 ### Flat bit
 
 - **Upcut**: Multi-purpose tool which removes chips very well from the slots being milled, so higher speeds can be achieved. The thread of the bit goes upward while rotating. Great for plastics, woodwork en metals. Does cause tear-out on the top side of plywood, as it pulls up the wood fibers.
-- **Downcut**: Thread of the bit goes downward while rotating so it pushes the chips downwards. This can cause tear out on the bottom side of the plywood, if there are gaps below the material or slots in the [sacrificial layer](###Sacrificiallayer). Mainly used for woodwork.
+- **Downcut**: Thread of the bit goes downward while rotating so it pushes the chips downwards. This can cause tear out on the bottom side of the plywood, if there are gaps below the material or slots in the sacrificial layer. Mainly used for woodwork.
 - **Compressionbit**:
 ### Ballnose
 ### Vbit
