@@ -1,4 +1,4 @@
-At Fellesverkstedet we have access to 2 cnc machines (Shopbot Alpha PRS) with a bed size of 2440 mm x 1220 mm and it's possible to mill to a thickness of 70 mm depth. The machines are very versatile: Do you need to make something with micro millimetre precision, carve out a complex 3D shape, or do you need 100 of the same thing. On our 3-axis bots you can produce almost anything.
+At Fellesverkstedet we have access to 2 cnc machines (Shopbot Alpha PRS) with a bed size of **2440 mm x 1220 mm** and it's possible to mill to a thickness of 60 mm depth. The machines are very versatile: Do you need to make something with micro millimetre precision, carve out a complex 3D shape, or do you need 100 of the same thing. On our **3-axis** bots you can produce almost anything.
 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/cncgantry.webp)
 
