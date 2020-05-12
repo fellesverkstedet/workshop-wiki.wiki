@@ -64,13 +64,14 @@ For 2D cutting, preferably as a **.dxf** (or Rhino-file), for 3D as a **.stl**. 
 ### "The milled sides of my parts look bad"
 - Check if the direction of cutting is correct (conventional for wood, climb for metal & plastics)
 - Check the feeds & speeds-settings you used for calculating the tool-paths
-- Check if the milling bit is not sticking out unnecessarily long
-- Consider using a new milling bit
+- Check if the milling bit is not sticking out unnecessarily long, causing more deflection
+- Consider using a new and sharp milling bit
 
 ### "I get an error when trying to move/start the machine"
+- Check if the door and window to the shopbot room are closed.
 - Check if the emergency stop is in its release position
 - Check if you pressed the "reset" button when starting the machine
 - Check if the machine is positioned outside of its cutting limits. (= too far to the left, right, front, back or up)  If so, turn off the machine by opening the door and move the spindle back into the cutting area manually.
 
 ### "The machine is moving very slowly in corners and circles or has weird acceleration and stopping speeds"
-- This might mean the ramping values got messed up, often caused by a crash with the machine or in the shopbot software. This can be fixed by going in the Shopbot software to Utilities<Reset Default Settings. The software will ask 2 times whether you want to do this. Confirm 2 times and then select the file according to the machine you are trying to fix (left or right). Warning: This will mess up the coordinates of the machine so you might want to zero in X and Y direction (by going to Cuts<Home X and Y axes using proximity switches (or shortcut C3)) before using the machine.
+- This might mean the ramping values got messed up, often caused by a crash with the machine or crash in the shopbot software. This can be fixed by going in the Shopbot software to Utilities<Reset Default Settings. The software will ask 2 times whether you want to do this. Confirm 2 times and then select the file according to the machine you are trying to fix (left or right). Warning: This will mess up the coordinates of the machine so you might want to zero in X and Y direction (by going to Cuts<Home X and Y axes using proximity switches (or shortcut C3)) before using the machine.
