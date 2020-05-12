@@ -3,7 +3,7 @@ At Fellesverkstedet we have access to 2 cnc machines (Shopbot Alpha PRS) with a 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/cncgantry.webp)
 
 
-What you'll need to produce your project is drawings that we can turn into the code which runs the machine. The filetypes will depend on what you are trying to produce but mostly we work with .dxf for 2D cutting and .stl for 3D cutting. [Read more about how to prepare your drawings on this page (wiki link)](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
+What you'll need to produce your project is drawings that we can turn into the code which runs the machine. The filetype will depend on what you are trying to produce but mostly we work with .dxf for 2D cutting and .stl for 3D cutting. [Read more about how to prepare your drawings on this page (wiki link)](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
 
 
 Materials this machine most commonly cut are wood (mdf/hdf, plywood, solid wood, ...), plastics (acrylic, POM, Corian, ...), foam (isopor, PUR, expanded pvc, ...), soft metals (aluminium, brass, copper, ...), etc. We don't have any experience with cutting stone or glass.
@@ -16,7 +16,7 @@ For machining prices check our website for the latest prices: [Fellesverkstedet 
 - Machine time
 - Assembly / finishing time (assembly hall space?)
 - Extra sacrificial layer? (Some 3D-milling cases)
-- Other machines to use?
+- Other workshops/machines to use?
 
 Read more about working with the shopbot on the following pages:
 - [How to prepare your files before coming to Fellesverkstedet](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
