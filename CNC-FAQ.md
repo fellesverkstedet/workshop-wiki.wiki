@@ -73,5 +73,8 @@ For 2D cutting, preferably as a **.dxf** (or Rhino-file), for 3D as a **.stl**. 
 - Check if you pressed the "reset" button when starting the machine
 - Check if the machine is positioned outside of its cutting limits. (= too far to the left, right, front, back or up)  If so, turn off the machine by opening the door and move the spindle back into the cutting area manually.
 
+### "I get an error when trying to run a file"
+- Check if there are any weird symbols ( , & ! ? ) in your file name and remove them
+
 ### "The machine is moving very slowly in corners and circles or has weird acceleration and stopping speeds"
 - This might mean the ramping values got messed up, often caused by a crash with the machine or crash in the shopbot software. This can be fixed by going in the Shopbot software to Utilities<Reset Default Settings. The software will ask 2 times whether you want to do this. Confirm 2 times and then select the file according to the machine you are trying to fix (left or right). Warning: This will mess up the coordinates of the machine so you might want to zero in X and Y direction (by going to Cuts<Home X and Y axes using proximity switches (or shortcut C3)) before using the machine.
