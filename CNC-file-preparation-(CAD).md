@@ -1,7 +1,7 @@
 This page is still a work-In-Progress. If you have any feedback or suggestions on things that need more or better explanations, please let us know by filing an issue here on Github or send us an e-mail! Your input makes this wiki better! :-)
 
 -------------------------------
-On this page we explain how to prepare your digital files for cutting by using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine (CAD stands for Computer Aided Design and CAM stands for Computer Aided Manufacturing). Below we'll talk about the CAD part of preparation. 
+On this page we explain how to prepare your digital files for cutting by using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine (CAD stands for **C**omputer **A**ided **D**esign and CAM stands for **C**omputer **A**ided **M**anufacturing). Below we'll talk about the CAD part of preparation. 
 
 _(Note: The software Fusion 360 is both CAD and CAM-software in 1 package but currently you're more on your own in terms of preparing the CAM-file, since we don't have much experience at Fellesverkstedet in using Fusion 360)_
 
@@ -10,11 +10,9 @@ The first thing to consider is whether you will be cutting a 2D file or a 3D fil
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%202D%20vs%203D2.jpg)
 _comparison of 3D vs 2D cutting. The red lines show the way the machine will run. In this case it obviously makes more sense to do 2D cutting_
 
-Go to:
-
-[Prepare 2D-files](#Preparing2Dfiles)
-
-[Prepare 3D-files](#Preparing3D-files)
+Go to:   
+[Prepare 2D-files](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-2d-files)   
+[Prepare 3D-files](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-3d-files)
 
 # Preparing 2D files
 The important part about 2D cutting is that you need to have a **vector file** as a **.dxf** (.svg works as well) that we can import into v-carve. You **DON'T need a 3D file**, but in certain cases it is possible to retrieve 2D vector file information out of 3D models. Also make sure your file doesn't get crazy large (>50MB) or the CAM-software might have issues dealing with them.
@@ -43,6 +41,8 @@ In case you have multiple pieces to cut, leave enough space between the parts as
 
 Note: both these distances can be pushed to a certain extent but require more attention when preparing the files in the CAM-software and during the milling process.
 
+### Hold down circles
+Before milling into the material you'll need to make sure that the material is fixed to the machine. We do this by screwing down the sheet onto the [sacrifial layer](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#sacrificial-layer). It's important to not hit those screws when milling and the solution for that is to use the machine to mark where to put the screws by drilling into the material. If you draw circles with a diameter of 25 mm around your parts, you can use these to drill in the center of that circle and mark the position of the screw (this also explains why we have 25 mm as a suggestion of space to keep between the pieces as written above here). More explanatory images on this topic will follow.
 
 ### Bonus: Layers
 This step is not necessary but will make things easier when setting up the job later in Vcarve. Put the curves that have different operations onto different layers with their own colors.
