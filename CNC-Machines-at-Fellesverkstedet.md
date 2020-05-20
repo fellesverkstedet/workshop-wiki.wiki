@@ -10,7 +10,7 @@ Materials this machine most commonly cut are wood (mdf/hdf, plywood, solid wood,
 Get in touch with us if you'd like us to order materials for you.
 For machining prices check our website for the latest prices: [Fellesverkstedet pricing](https://www.fellesverkstedet.no/pricing)
 
-# Costs to consider @ Fellesverkstedet:
+# Costs to consider at Fellesverkstedet:
 - Milling bit(s)
 - Material(s)
 - Machine time
