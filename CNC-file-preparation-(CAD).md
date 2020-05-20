@@ -3,17 +3,31 @@ This page is still a work-In-Progress. If you have any feedback or suggestions o
 -------------------------------
 On this page we explain how to prepare your digital files for cutting by using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine (CAD stands for **C**omputer **A**ided **D**esign and CAM stands for **C**omputer **A**ided **M**anufacturing). Below we'll talk about the CAD part of preparation. 
 
+Go to:  
+[**2D vs 3D**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#2d-vs-3d) 
+ 
+[**Prepare 2D-files**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-2d-files) 
+-   [Filetypes & software](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#filetypes--software) 
+- [Precision, units & tool variables](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#precision-units--tool-variables)
+- [Lay out pieces to be cut](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#lay-out-pieces-to-be-cut)
+- [Hold down circles](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#hold-down-circles)
+- [Bonus: Layers](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#bonus-layers)
+- [Going from 3D to 2D](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#going-from-3d-to-2d)
+
+[**Prepare 3D-files**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-3d-files)  
+[**Vcarve**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
+
+
 _(Note: The software Fusion 360 is both CAD and CAM-software in 1 package but currently you're more on your own in terms of preparing the CAM-file, since we don't have much experience at Fellesverkstedet in using Fusion 360)_
+
+# 2D vs 3D
 
 The first thing to consider is whether you will be cutting a 2D file or a 3D file. In general 2D files have quicker production and preparation time in CAD in comparison to 3D files (although there are exceptions). 2D files are often used for cutting out pieces out of flat plates that can be assembled afterwards or for engraving text or a logo, or both. 3D files are mostly used for making 3D shapes like sculptures, molds or landscapes for architecture models.
 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%202D%20vs%203D2.jpg)
 _comparison of 3D vs 2D cutting. The red lines show the way the machine will run. In this case it obviously makes more sense to do 2D cutting_
 
-Go to:   
-[Prepare 2D-files](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-2d-files)   
-[Prepare 3D-files](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-3d-files)
-[Vcarve](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
+
 
 # Preparing 2D files
 The important part about 2D cutting is that you need to have a **vector file** as a **.dxf** (.svg works as well) that we can import into v-carve. You **DON'T need a 3D file**, but in certain cases it is possible to retrieve 2D vector file information out of 3D models. Also make sure your file doesn't get crazy large (>50MB) or the CAM-software might have issues dealing with them.
