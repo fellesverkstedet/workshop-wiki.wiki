@@ -13,6 +13,7 @@ _comparison of 3D vs 2D cutting. The red lines show the way the machine will run
 Go to:   
 [Prepare 2D-files](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-2d-files)   
 [Prepare 3D-files](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-3d-files)
+[Vcarve](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
 
 # Preparing 2D files
 The important part about 2D cutting is that you need to have a **vector file** as a **.dxf** (.svg works as well) that we can import into v-carve. You **DON'T need a 3D file**, but in certain cases it is possible to retrieve 2D vector file information out of 3D models. Also make sure your file doesn't get crazy large (>50MB) or the CAM-software might have issues dealing with them.
@@ -48,6 +49,11 @@ Before milling into the material you'll need to make sure that the material is f
 This step is not necessary but will make things easier when setting up the job later in Vcarve. Put the curves that have different operations onto different layers with their own colors.
 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190904%20file%20prep%20no%20expanation%20colours.jpg)
+
+### Going from 3D to 2D
+In a lot of cases when trying to make cabinets & furniture you'll want to create 3D objects out of flat sheets of material which you can assemble after cutting out. Often, but not always, the easiest way to do this is to actually draw the objects in 3D so you can double check if sizes and location of possible joinery is correct. Then you lay these pieces flat and convert them to 2D lines which can then be exported as .dxf. 
+![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%203D%20to%202D.jpg)
+It is however possible to skip the step of drawing things in 3D and just draw it straight in 2D, but by seeing how things are in 3D there's less room for errors. In either technique it's important to be very precise in you drawing: If you have joints that need to fit perfectly together, drawing 0.1 mm wrong can cause things to not fit together afterwards in some cases.
 
 ### Vcarve
 The next step is importing your vectors into VCarve and setting up the toolpaths that will run the cnc-machine. This step you can do at Fellesverkstedet, or try to prepare at home by downloading VCarve (PC only): The makerspace license that's connected to the master license at fellesverkstedet is 22965-DCBF2-A242E-5E47B-46AAF-40E3B-21D3C. With this license you will be able to prepare all toolpaths on your own laptop but you won't be able to export. This final step you'll need to do using the master license of VCarve at Fellesverkstedet.
