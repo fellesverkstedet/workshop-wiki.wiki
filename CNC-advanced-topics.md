@@ -15,6 +15,20 @@ Work-In-Progress
 ### Other
 
 # Tolerance & Tool deflection
+When you are cutting through the material at higher rotational speeds there's abviously forces in place on the milling bit. These forces makes the milling bit slightly deflect (= bend). How much deflection you get depends on quite a few factors: How long the milling bit sticks out, which material you are cutting, which diameter milling bit you are using and which material it is made out of, How sharp the bit is, how fast you are cutting, how deep you are cutting, which direction you are cutting and finally the stiffness of the machine. It's good practice to minimize tool deflection as much as possible as this will influence how precise you are milling and how long your milling bit will last.
+
+<!--INSERT IMAGE EXPLAINING THIS HERE-->
+
+
+# Milling direction
+Milling direction is the direction the milling bit is cutting around your part. It's either Conventional or Climb. The milling bit always spins clockwise (when looking from the top) so the choice of milling direction will influence the way the finish on the material looks and which tolerance (see [tolerance & tool deflection](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#tolerance--tool-deflection)) you are getting.  Which direction to choose mainly depends on which material you are cutting.
+<!--INSERT IMAGE EXPLAINING THIS HERE-->
+
+### Conventional
+Usually used on wood materials. The milling bit moves counterclockwise around the piece you are cutting (while it rotates clockwise). Therefore the milling bit will get deflected a bit more towards the piece you are cutting, so less tolerance is needed to get a perfect fit in comparison to climb milling.
+
+### Climb
+Usually used on plastics and metals. The milling bit moves clockwise around the piece you are cutting (while it rotates clockwise). Therefore the milling bit will get deflected a bit away from the piece you are cutting, so you'll need more tolerance to get a perfect fit in comparison to conventional milling.
 
 # CNC Joinery
 
