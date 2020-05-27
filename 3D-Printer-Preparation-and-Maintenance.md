@@ -47,7 +47,7 @@ These tasks should be done every time before printing. It requires <5 minutes an
 
 # Updating the Printer Firmware
 
-1. Download the latest Firmware from [Prusa Website](https://www.prusa3d.com/drivers/) and extract the archive to a destination of your choice.
+1. Download the latest Firmware for **Prusa i3 MK3** from [Prusa Website](https://www.prusa3d.com/drivers/) and extract the archive to a destination of your choice.
 2. Connect Prusa Printer to a computer using a USB type B cable (printers connection is on the top of the black control box, you can find cables in the drawer that says "prusa reservedeler"
 3. Turn on Prusa Printer using the switch on the right side of the device
 4. Open the the "Device Manager" (Windows) and identify to which COM-Port the printer is connected to
