@@ -2,7 +2,7 @@ UNDER CONSTRUCTION: Add perfect settings for different filaments on this page.
 
 ## PLA
 ### 3DNet PLA
-
+Use "Generic PLA".
 
 ## HTPLA 
 ### Proto pasta matte white
