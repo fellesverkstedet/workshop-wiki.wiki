@@ -7,11 +7,16 @@ Work-In-Progress
 # Types of milling bits
 ### Flat bit
 
-- **Upcut**: Multi-purpose tool which removes chips very well from the slots being milled, so higher speeds can be achieved. The thread of the bit goes upward while rotating. Great for plastics, woodwork en metals. Does cause tear-out on the top side of plywood, as it pulls up the wood fibers.
-- **Downcut**: Thread of the bit goes downward while rotating so it pushes the chips downwards. This can cause tear out on the bottom side of the plywood, if there are gaps below the material or slots in the sacrificial layer. Mainly used for woodwork.
+- **Upcut**: Multi-purpose tool which removes chips very well from the slots being milled, so higher speeds can be achieved. The thread of the bit goes upward while rotating. Great for plastics, woodwork en metals. Does cause tear-out on the top side of plywood, as it pulls up the wood fibers up.
+- **Downcut**: Thread of the bit goes downward while rotating so it pushes the chips downwards. This can cause tear out on the bottom side of the plywood, if there are gaps below the material or slots in the sacrificial layer. Mainly used for woodwork. Advantage of this bit is that when cutting mdf (>9) or plywood (>12) it pushes the dust downward causing it to pack around the pieces. This side-effect can be used to avoid using tabs, if the pieces are not too small.
+
 - **Compressionbit**: Combination of Up-cut and down-cut, which gives a clean edge on both sides.
+
 ### Ballnose
+Mostly used for 3D-milling. The tip of this milling bit is round off which makes it excellent for machining smooth surfaces as it can match the angle of the surface. Because of the geometry of the milling bit you might get a difference in finish, due to changing diameter influencing the speed at which the bit cuts in a particular spot. This is especially visible when milling Aluminium or Transparent plastics.
+
 ### Vbit
+Great for engraving or putting a chamfer on edges. Since it's conical shaped 
 ### Other
 
 # Tolerance & Tool deflection
