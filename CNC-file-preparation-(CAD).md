@@ -3,6 +3,8 @@ This page is still a work-In-Progress. If you have any feedback or suggestions o
 -------------------------------
 On this page we explain how to prepare your digital files for cutting by using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine (CAD stands for **C**omputer **A**ided **D**esign and CAM stands for **C**omputer **A**ided **M**anufacturing). Below we'll talk about the CAD part of preparation. 
 
+_(Note: The software Fusion 360 is both CAD and CAM-software in 1 package but currently you're more on your own in terms of preparing the CAM-file, since we don't have much experience at Fellesverkstedet in using Fusion 360)_
+
 Go to:  
 [**2D vs 3D**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#2d-vs-3d) 
  
@@ -18,7 +20,7 @@ Go to:
 [**Vcarve**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
 
 
-_(Note: The software Fusion 360 is both CAD and CAM-software in 1 package but currently you're more on your own in terms of preparing the CAM-file, since we don't have much experience at Fellesverkstedet in using Fusion 360)_
+
 
 # 2D vs 3D
 
