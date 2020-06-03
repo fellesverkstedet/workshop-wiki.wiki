@@ -2,7 +2,7 @@ UNDER CONSTRUCTION: Add perfect settings for different filaments on this page.
 
 ## PLA
 ### 3DNet PLA
-Use "Generic PLA".
+Use "Generic PLA". If you get too much oozing, try a lower temperature.
 
 ## HTPLA 
 ### Proto pasta matte white
