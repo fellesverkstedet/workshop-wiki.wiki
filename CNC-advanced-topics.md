@@ -50,8 +50,10 @@ Top layer of the machine which is used to screw material onto. Gets worn over ti
 
 # Issues & potential solutions from earlier projects
 ###OAK 30mm 8mm ømilling bit
+
 **Problem**: Long Thin piece came loose due to vibration and damaged corner of piece
 Solution
 
 ###PLYWOOD
+
 **Problem**: Material is bent and sticks up in different places. 
