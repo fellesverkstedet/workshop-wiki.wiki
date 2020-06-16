@@ -46,3 +46,12 @@ Usually used on plastics and metals. The milling bit moves clockwise around the 
 # Terminology
 ### Sacrificial layer
 Top layer of the machine which is used to screw material onto. Gets worn over time since you usually cut a tiny bit into this layer, hence the name sacrificial layer. This layer needs to be planed regularely to make sure you have a flat surface to attach the material to.
+
+
+# Issues & potential solutions from earlier projects
+###OAK 30mm 8mm ømilling bit
+**Problem**: Long Thin piece came loose due to vibration and damaged corner of piece
+Solution
+
+###PLYWOOD
+**Problem**: Material is bent and sticks up in different places. 
