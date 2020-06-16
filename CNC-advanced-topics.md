@@ -51,9 +51,12 @@ Top layer of the machine which is used to screw material onto. Gets worn over ti
 # Issues & potential solutions from earlier projects
 ### OAK 30mm 8mm ømilling bit
 
-**Problem**: Long Thin piece came loose due to vibration and damaged corner of piece
-**Solution**: 
+**Problem**: Long thin piece came loose due to vibration and damaged the corner of piece
+
+**Solution**: Use a thin last pass (1mm + depth into sacraficial layer) to make sure there's less forces on the pieces while it's coming loose. We also increase tab size and moved the starting point to a different position, again to reduce forces on the piece while it's coming loose.
 
 ### PLYWOOD
 
 **Problem**: Material is bent and sticks up in different places. 
+
+**Solution**: Increase the distance from the top of the material so that the bit travels higher. Do make sure your milling bit sticks out long enough or the collet will plunge into the material that's sticking up.
