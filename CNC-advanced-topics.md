@@ -59,4 +59,4 @@ Top layer of the machine which is used to screw material onto. Gets worn over ti
 
 **Problem**: Material is bent and sticks up in different places. 
 
-**Solution**: Increase the distance from the top of the material so that the bit travels higher. Do make sure your milling bit sticks out long enough or the collet will plunge into the material that's sticking up.
+**Solution**: Increase the distance from the top of the material so that the bit travels higher. (in Vcarve on the top right above toolpath operations "Page Setup" and then increase the value of clearance & plunge) Do make sure your milling bit sticks out long enough or the collet will plunge into the material that's sticking up.
