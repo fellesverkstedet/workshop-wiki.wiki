@@ -21,6 +21,6 @@ For machining prices check our website for the latest prices: [Fellesverkstedet 
 Read more about working with the shopbot on the following pages:
 - [How to prepare your files before coming to Fellesverkstedet](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-file-preparation-(CAD))
 - [Have questions about the machine? Check out our FAQ](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-FAQ)
-
+- Still want to know more about CNC-machining? Check out our [Advanced Topics](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics)
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/DSC06804.webp)
 
