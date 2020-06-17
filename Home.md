@@ -17,4 +17,4 @@ Please feel free to help expand and improve this wiki. All you need for editing 
 ### Woodworking
 
 ### Printing
-Screenprinting
+[Silketrykk](https://github.com/fellesverkstedet/workshop-wiki/wiki/Silketrykk)
