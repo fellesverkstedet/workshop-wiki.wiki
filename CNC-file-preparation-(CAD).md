@@ -85,3 +85,11 @@ However, there are ways to split up your 3D model into separate parts which can 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%20Split%20up%203D%20model.jpg)
 Depending on the shape or model you are trying to create, this can get quite complex, so if there's the opportunity, try to simplify what you are tying to do as much as possible.
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190911%203D%20split%20up%20complex.jpg)
+
+
+
+# Workflows for different CAD Software
+## Fusion 360 to Vcarve
+### 2D cutting
+In the Top plane, draw a sheet in the size of your material and position your separate pieces to be cut into this sheet, using [the guide lines described above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-%28CAD%29/_edit#lay-out-pieces-to-be-cut) If you don't know how to lay pieces flat, check out [this video](https://www.youtube.com/watch?v=ZYj37I88-4g) which explains the process.
+After you prepared the sheets which you will be cutting with the pieces positioned inside, create a new sketch in top view and project the faces that you will be cutting (so both pockets and cutouts) into this sketch. Now you can finish sketch and export the dxf by right-clicking on the sketch and pressing "Save as Dxf".
