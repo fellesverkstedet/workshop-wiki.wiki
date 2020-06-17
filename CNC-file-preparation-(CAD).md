@@ -36,7 +36,7 @@ _comparison of 3D vs 2D cutting. The red lines show the way the machine will run
 The important part about 2D cutting is that you need to have a **vector file** as a **.dxf** (.svg works as well) that we can import into v-carve. You **DON'T need a 3D file**, but in certain cases it is possible to retrieve 2D vector file information out of 3D models. Also make sure your file doesn't get crazy large (>50MB) or the CAM-software might have issues dealing with them.
 
 ### Filetypes & software
-Dxf files can usually be exported from 2D vector-based software like illustrator, inkscape, etc or using most 3D CAD-software like Rhino3D, Onshape, Fusion 360, Autocad etc. (if you use Affinity designer it's also possible to export as .svg)
+Dxf files can be exported from most 2D vector-based software like illustrator, inkscape, etc or using most 3D CAD-software like Rhino3D, Onshape, [Fusion 360](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#fusion-360-to-vcarve), Autocad etc. (if you use Affinity designer it's also possible to export as .svg)
 
 
 Note: importing a non-vectorised image into a vector-based software and exporting that image straight to a dxf does not result into a correct vector file. There are however ways to automatically convert images to line drawings in Inkscape or Illustrator. Search for "Image Tracing" + the software you will use to get guides on how to do this.
