@@ -17,9 +17,10 @@ Go to:
 - [Going from 3D to 2D](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#going-from-3d-to-2d)
 
 [**Prepare 3D-files**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-3d-files)  
+
 [**Vcarve**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
 
-
+[Fusion 360 to Vcarve](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#fusion-360-to-vcarve)
 
 
 # 2D vs 3D
