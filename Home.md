@@ -1,6 +1,6 @@
 # Welcome to the [Fellesverkstedet](https://www.fellesverkstedet.no/) wiki
 
-This is a [Fellesverkstedet](https://www.fellesverkstedet.no/) how to use guide.
+This is a [Fellesverkstedet](https://www.fellesverkstedet.no/) how to use guide explaining how different machines and workshops work.
 
 We also have sections on how Fellesverkstedet is organized and funded, our vendors, how to maintain our equipment and what to think about if you want to create an open workspace. 
 
