@@ -43,9 +43,17 @@ Usually used on plastics and metals. The milling bit moves clockwise around the 
 
 # Double sided milling
 
+# Tabs
+
+# Cutting order
+
 # Terminology
+### Milling bit
+The tool or "drill" that you put into the cnc-machine and which rotates and cuts through the material.
+
 ### Sacrificial layer
 Top layer of the machine which is used to screw material onto. Gets worn over time since you usually cut a tiny bit into this layer, hence the name sacrificial layer. This layer needs to be planed regularely to make sure you have a flat surface to attach the material to.
+
 
 
 # Issues & potential solutions from earlier projects
