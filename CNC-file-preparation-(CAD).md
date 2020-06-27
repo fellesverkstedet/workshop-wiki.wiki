@@ -74,6 +74,7 @@ It is however possible to skip the step of drawing things in 3D and just draw it
 
 ### Vcarve
 The next step is importing your vectors into VCarve and setting up the toolpaths that will run the cnc-machine. This step you can do at Fellesverkstedet, or try to prepare at home by downloading VCarve (PC only): **IMPORTANT**: The makerspace license that's connected to the master license at fellesverkstedet is 22965-DCBF2-A242E-5E47B-46AAF-40E3B-21D3C. You will need to enter this license into Vcarve or else you won't be able to open your vcarve file at Fellesverkstedet. This license provides all Vcarve functionality except for exporting the toolpaths to Shopbot Code (which runs the machine). This final step you'll need to do using the pc's at Fellesverkstedet which run the master license of VCarve.
+
 **Download the free trial edition of VCarve Pro and activate it with the license code above. No license code means you won't be able to use the vcarve file at Fellesverkstedet. Also license codes from other organizations will not work with Vcarve at Fellesverkstedet**
 
 # Preparing 3D-files
