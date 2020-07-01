@@ -7,7 +7,7 @@ Red Color is used to cut, black color is used for engraving. For more detailed i
 # Acrylic
 
 ### 3 mm
-Cut: Speed 1 Power 100
+Cut: Speed 1 Power 100\
 Engrave: Speed 80 Power 100
 
 ### 4 mm
@@ -18,16 +18,16 @@ Cut: Speed 0.5 Power 100
 Cut: Speed 0.3 Power 100 PPI 1400
 
 ### Mirror 3 mm
-Cut: Speed 1.1 Power 100
+Cut: Speed 1.1 Power 100\
 Engrave (from backside): Speed 80 Power 100
 
 # Book binding paper
 Cut: Speed 9 Power 100
 
 # Leather
+Cut: Speed 100 Power 7\
 Engrave: Speed 100 Power 40
 
-Cut: Speed 100 Power 7
 Or depending on expected result, see image below
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Laser/Example%20settings/IMG_20190829_102434.jpg)
 _Test showing different results with different speeds for engraving on Leather_
@@ -39,7 +39,10 @@ Engrave: Speed 15 Power 100
 # MDF
 ### 3 mm
 Cut: Speed 1.3 Power 100
-Engrave:
+
+# MDF Oak
+### 6 mm
+Cut: Speed 0.8 Power 100
 
 # Oak
 Engrave: Speed 50 Power 50\
@@ -49,18 +52,18 @@ Or depending on expected result, see image below
 _Test showing different results with different speeds for engraving on Oak_
 
 # Poplar plywood (Poppel finer)
-4 mm
-Cut: Speed 1.5 Power 100
+### 4 mm
+Cut: Speed 1.5 Power 100\
 Engrave: Speed 75 Power 100
 
 # Birch plywood *(Bjerk kryssfiner)*
-3 mm
-Cut: Speed 1.5 Power 100
+### 3 mm
+Cut: Speed 1.5 Power 100\
 Engrave: Speed 75 Power 100
 
 # Sticker foil *(rowmark lights)*
-Engrave (infill): Speed 100 Power 40\
-Cut: Speed 30 Power 100
+Cut: Speed 30 Power 100\
+Engrave (infill): Speed 100 Power 40
 
 # Veneer
 ### 1 mm 
@@ -71,8 +74,9 @@ Engrave (vector):
 Cut: Speed 6 Power 100
 
 # Cotton/Polyester hybrid felt
+Cut: Speed 11 Power 100\
 Engrave: Speed 100 Power 100
-Cut: Speed 11 Power 100
+
 
 # Rubber for stamps *(orange)*
 Engrave: Speed 30 Power 100\
