@@ -62,7 +62,7 @@ Top layer of the machine which is used to screw material onto. Gets worn over ti
 
 
 # Issues & potential solutions from earlier projects
-### OAK 30mm 8mm ømilling bit
+### OAK 30mm 8mmø milling bit upcut
 
 **Problem**: Long thin piece came loose due to vibration and damaged the corner of piece.
 
