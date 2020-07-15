@@ -1,5 +1,10 @@
 Work-In-Progress
 
+[Types of milling bits](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#types-of-milling-bits)\
+[Tolerance & tool deflection](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#tolerance--tool-deflection)\
+[Milling direction](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#milling-direction)\
+[Issues & potential solutions from earlier projects](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#issues--potential-solutions-from-earlier-projects)
+
 # Dogbones
 
 
@@ -59,9 +64,11 @@ Top layer of the machine which is used to screw material onto. Gets worn over ti
 # Issues & potential solutions from earlier projects
 ### OAK 30mm 8mm ømilling bit
 
-**Problem**: Long thin piece came loose due to vibration and damaged the corner of piece
+**Problem**: Long thin piece came loose due to vibration and damaged the corner of piece.
 
-**Solution**: Use a thin last pass (1mm + depth into sacraficial layer) to make sure there's less forces on the pieces while it's coming loose. We also increase tab size and moved the starting point to a different position, again to reduce forces on the piece while it's coming loose.
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/IMG_20200616_113333%202.jpg" width="500">
+
+**Solution**: We used a thin last pass (1mm + depth into sacraficial layer) to make sure there's less forces on the pieces while it's coming loose. We also increase tab size and moved the starting point to a different position, again to reduce forces on the piece while it's coming loose. The thin last pass might potentially be visible though, as the tool deflects less then it did on previous passes.
 
 ### PLYWOOD
 
