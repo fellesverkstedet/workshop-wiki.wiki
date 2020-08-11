@@ -7,7 +7,12 @@ Work-In-Progress
 
 # Dogbones
 
+As you use a spinning tool (milling bit) to cut out pieces you will get round off corners in inner corners which have a radius equal to the radius of your milling bit. This means there's no way to get a perfect sharp corner when cutting out shapes that will need to slot together like a puzzle. 
+![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/200811%20Dogbones3.jpg)
 
+However, there is a way to make sure you can still put your pieces together: dogbones. Dogbones are adjustments to the corners to make sure the milling bit will cut a bit into the corner such that pieces will be able to slot together. There's 2 different types: T-dogbone and a regular dogbone. 
+
+![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/200811%20Dogbones4.jpg)
 
 # Types of milling bits
 ### Flat bit
