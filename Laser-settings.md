@@ -24,6 +24,10 @@ Engrave (from backside): Speed 80 Power 100
 # Book binding paper
 Cut: Speed 9 Power 100
 
+# White cardboard
+1 mm
+Cut: Speed 9 Power 100
+
 # Leather
 Cut: Speed 100 Power 7\
 Engrave: Speed 100 Power 40
