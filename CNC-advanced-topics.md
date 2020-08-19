@@ -12,7 +12,7 @@ As you use a spinning tool (milling bit) to cut out pieces you will get round of
 
 However, there is a way to make sure you can still put your pieces together: dogbones. Dogbones are adjustments to the corners to make sure the milling bit will cuts a bit into the shape such that pieces will be able to slot together. This adjustment is an arc which gets added that has the same radius or higher as the radius of the milling bit. There are 2 different types which just depend on the location of the arc: T-dogbone and a regular dogbone. Have a look at the image below to see the difference between the two.
 
-![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/200811%20Dogbones4.jpg)
+![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/200811%20Dogbones6.jpg)
 
 # Types of milling bits
 ### Flat bit
