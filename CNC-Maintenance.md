@@ -28,16 +28,16 @@ If this value is **higher than -1.7 (eg. -1.6), you'll need to [lower the Z-zero
 When the sacrificial layer gets too thin (<20mm) it's important to glue on a new top layer. This is to prevent screws from making drilling holes into the plywood base layer when screwing down material onto the machine. We use HDF as a top layer for cutting into. Mdf would probably be cheaper but it would not last as long for screwing into. **IMPORTANT: Make sure there's enough time to go through the process** (ideally a free afternoon on the shopbot and 1-1.5 hour free in the morning the day after to plane the machine flat again.)
 
 Steps to take to glue the top layer:
-- Plane the sacrificial layer flat using the [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes)
-- Vacuum the sacrificial layer such that there's no more dust on the machine
-- Place the new layer on top of the freshly planed machine
-- Pre-drill holes into the new layer which we will use to screw down the new layer after applying glue. To do this, you put a 4 mm drill bit into the spindle and run the job "Borrjobb offerplate - 4mm drill - med autohome.sbp" from the folder Dropbox > Fellesverkstedet > Maintenance > Borrejobb offerplate.
-- Remove the new layer from the machine again, put position it not too far from the machine as we will need to be quick after glueing.
-- Use the gluing tool to apply enough glue on the planed layer of the machine. Careful, here you will need to act fast as the glue will harden quickly.
-- Position the new sacrificial layer on top and start screwing it in using the pre-drilled holes.
-- Let it dry for 12 hours
-- Move the Zero plate up using [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#moving-the-zero-plate-down-ca-10-minutes)
-- Plane the sacrificial layer one more time flat using the [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes)
+- **Plane the sacrificial layer** flat using the [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes)
+- **Vacuum the sacrificial layer** such that there's no more dust on the machine
+- **Place the new layer on top** of the freshly planed machine
+- **Pre-drill holes into the new layer** which we will use to screw down the new layer after applying glue. To do this, you put a 4 mm drill bit into the spindle and run the job "Borrjobb offerplate - 4mm drill - med autohome.sbp" from the folder Dropbox > Fellesverkstedet > Maintenance > Borrejobb offerplate.
+- **Remove the new layer from the machine** again, put position it not too far from the machine as we will need to be quick after glueing.
+- **Use the gluing tool to apply enough glue** on the planed layer of the machine. Careful, here you will need to act fast as the glue will harden quickly.
+- **Position the new sacrificial layer on top** and **screw it on the machine** using the pre-drilled holes.
+- **Let it dry** for 12 hours
+- **Move the Zero plate up** using [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#moving-the-zero-plate-down-ca-10-minutes)
+- **Plane the sacrificial layer** one more time flat using the [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes)
 - You're done. Have a coffee, you deserved it.
 
 
