@@ -7,7 +7,7 @@ Since we made an auto-homing plate there's a few steps to go over and make sure 
 Open this file and check the value of parameter "&Zplatecorrection". (Check [this image](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Planing%20height%20check.jpg) for reference.)
 
 If this value is **equal to or lower than -1.7 (eg. -1.8), you're safe to take off 1 mm**. (Remember: after taking off 1 mm you will need to change this value to -0.7, and since we usually mill down to -0.5 mm in the sacrifial layer, you'll have 0.2 clearance for the sake of being safe)
-If this value is **higher than -1.7 (eg. -1.6), you'll need to lower the zero plate** on the side. Explanations for this can be found below here, under "Moving the Zero plate down". Make sure you **do this before continuing the following steps**, otherwise users might end up unwillingly milling into the aluminium zero plate.
+If this value is **higher than -1.7 (eg. -1.6), you'll need to [lower the Z-zero plate](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance/_edit#moving-the-z-zero-plate-down-ca-5-10-minutes)** on the side (Press link to go to instructions). Make sure you **do this before continuing the following steps**, otherwise users might end up unwillingly milling into the aluminium zero plate.
 - Put the dovetail **milling bit into the spindle** (Or if this bit is not available, take a different big bit but make sure you generate a new planing toolpath that matches the specifications of the bit you chose and that it cuts down 1 mm deep)
 - Make sure the **window and door is closed**, and you pressed the reset button to turn on the machine.
 - Run the **spindle warm-up routine**
@@ -15,13 +15,30 @@ If this value is **higher than -1.7 (eg. -1.6), you'll need to lower the zero pl
 - When Shopbot asks if your material thickness is 0.00 mm, **press ok and start the job**.
 - The machine will plane the sacrificial layer 1 mm deep in 2 steps: first 0.8 mm deep and then 0.2 mm extra to compensate for thermal expansion happening during the first layer.
 - **IMPORTANT: After the machine is done planing** you go back to the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts and **add 1 to the value inside "&Zplatecorrection"**. So -1.7 would become -0.7, -3 would become -2, etc... Now save the file with the updated parameter.
+- Vacuum the sacrificial layer such that the next person can start with a freshly milled flat layer.
 - Congratulations, you're done. Now get back to milling!
 
-# Moving the Zero plate down (ca. 10 minutes)
+# Moving the Z-Zero plate down (ca. 5-10 minutes)
 - On the side of the aluminium zeroing plate you will find 2 **Torx T20 screws that will need to be loosened**. Once you loosened these the height of the aluminium plate can be re-positioned. 
 - **Lower the aluminium plate**. It's recommended to **use a flat piece of acrylic** or something with a consistent & measurable thickness to help align it parallel to the sacrificial layer. The easiest is to first screw in 1 screw, align it parallel to the sacrificial layer and then put in the second screw.
 - **IMPORTANT: After you fixed the aluminium plate to a lower height** you go to the computer and open the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts. Here, you need to **change the value of &Zplatecorrection to the new depth** according to the sacrificial layer. If you used a flat piece to help align it parallel you can measure the thickness of that piece and enter that value (Remember to use "-" if your aluminium plate is below the sacrificial layer). If you didn't use a flat piece you can measure using calipers the distance between the top of the aluminium plate and the top of the sacrificial layer.
 - Now **save the file** with the updated parameter and you are ready to run the plane the sacrificial layer, as described above here.
+
+# Placing a new sacrificial layer on top of the shopbot (ca. 2.5 hours + drying time & 1 hour for planing the day after)
+When the sacrificial layer gets too thin (<20mm) it's important to glue on a new top layer. This is to prevent screws from making drilling holes into the plywood base layer when screwing down material onto the machine. We use HDF as a top layer for cutting into. Mdf would probably be cheaper but it would not last as long for screwing into. **IMPORTANT: Make sure there's enough time to go through the process** (ideally a free afternoon on the shopbot and 1-1.5 hour free in the morning the day after to plane the machine flat again.)
+
+Steps to take to glue the top layer:
+- Plane the sacrificial layer flat using the [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes)
+- Vacuum the sacrificial layer such that there's no more dust on the machine
+- Place the new layer on top of the freshly planed machine
+- Pre-drill holes into the new layer which we will use to screw down the new layer after applying glue. To do this, you put a 4 mm drill bit into the spindle and run the job "Borrjobb offerplate - 4mm drill - med autohome.sbp" from the folder Dropbox > Fellesverkstedet > Maintenance > Borrejobb offerplate.
+- Remove the new layer from the machine again, put position it not too far from the machine as we will need to be quick after glueing.
+- Use the gluing tool to apply enough glue on the planed layer of the machine. Careful, here you will need to act fast as the glue will harden quickly.
+- Position the new sacrificial layer on top and start screwing it in using the pre-drilled holes.
+- Let it dry for 12 hours
+- Move the Zero plate up using [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#moving-the-zero-plate-down-ca-10-minutes)
+- Plane the sacrificial layer one more time flat using the [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes)
+- You're done. Have a coffee, you deserved it.
 
 
 # Smear grease on the gears of the Shopbot
@@ -35,6 +52,8 @@ With the current setup (Nov 2019), the machine turns completely off when you eit
 - Press first "C" and then "Change tool" so that the machine automatically moves into the tool change position which is in the front of the machine.
 - When the machine stopped moving, **open the window again and pull the bridge slowly** closer to the front until you cannot move it closer. When done pulling, close the window again and remember to press the reset button.
 - Now you're good to **start milling**. Remember to do this step every time you turn off the machine by opening the door or window.
+
+
 
 # Changing spindle RPM
 
