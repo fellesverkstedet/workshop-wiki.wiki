@@ -3,7 +3,7 @@ This page explains how to go over the different steps for maintaining and using 
 Jump to:\
 [- Plane sacrificial layer](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes)\
 [- Move Z-zero plate down](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#moving-the-z-zero-plate-down-ca-5-10-minutes)\
-[- Plaxing new sacrificial layer on top of the machine](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#placing-a-new-sacrificial-layer-on-top-of-the-shopbot-ca-25-hours--drying-time--1-hour-for-planing-the-day-after)\
+[- Placing new sacrificial layer on top of the machine](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#placing-a-new-sacrificial-layer-on-top-of-the-shopbot-ca-25-hours--drying-time--1-hour-for-planing-the-day-after)\
 [- Smear grease on the gears](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#smear-grease-on-the-gears-of-the-shopbot)\
 [- Changing spindle RPM](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#changing-spindle-rpm)
 
