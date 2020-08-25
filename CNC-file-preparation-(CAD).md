@@ -77,6 +77,13 @@ The next step is importing your vectors into VCarve and setting up the toolpaths
 
 **Download the free trial edition of VCarve Pro and activate it with the license code above. No license code means you won't be able to use the vcarve file at Fellesverkstedet. Also license codes from other organizations will not work with Vcarve at Fellesverkstedet**
 
+### Vcarve Tool Library
+For getting access to the same milling bits as at Fellesverkstedet you can download our tool database [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/200825%20Fellesverkstedet%20Vcarve%20tool%20Database.vtdb) and import them into vcarve (see image below on where to find the button to import the database). 
+
+![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Import%20database.png)
+
+If you cannot get it to work, no worries, just prepare your files with one of the standards bits that come with Vcarve software and remember to change the speed settings at Fellesverkstedet before exporting the toolpaths. 
+
 # Preparing 3D-files
 For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have OR bigger than the max thickness we can mill (6 cm), you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file. Make sure to not have too big files that are hard to import (>500 MB)
 
