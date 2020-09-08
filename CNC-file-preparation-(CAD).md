@@ -41,6 +41,14 @@ Dxf files can be exported from most 2D vector-based software like illustrator, i
 
 Note: importing a non-vectorised image into a vector-based software and exporting that image straight to a dxf does not result into a correct vector file. There are however ways to automatically convert images to line drawings in Inkscape or Illustrator. Search for "Image Tracing" + the software you will use to get guides on how to do this.
 
+### File-prepping
+In your drawings you will need to consider the different operations you want to execute with the machine. These oprations are called toolpath operations and the 3 most common are Drilling, Pocketing and Profiling (= Cutting). When you prepare your drawing you place curves
+- Drill (requires a closed curve) will make a hole in the center of your curve with the diameter size similar to the milling bit. You can choose if it drills all the way through the material or only to a certain depth.
+- Pocket (requires a closed curve) will clear away everything inside the curve to a specified depth.
+- Profile (can be both open or closed curve) cuts on the outside or inside of a curve and compensates for the diameter of the milling bit. This is used for cutting out pieces and is thefore most common operation.
+
+//TODO: add image here
+
 ### Precision, units & tool variables
 Prepare your drawings in mm, as this is the unit system we will use later in VCarve (CAM). The shopbot has a precision of 0.05 mm so if you have pieces that slot into each other you'll need to be precise with drawing. Joints can be drawn without tolerance as we can add that later in Vcarve.
 
