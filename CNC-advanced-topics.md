@@ -14,6 +14,11 @@ However, there is a way to make sure you can still put your pieces together: dog
 
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/200811%20Dogbones6.jpg)
 
+As you can see, the T-dogbone is more visible than the regular dogbone. So one might ask why would you use them? Well, depending on the way your pieces slot together these actually can become hidden when placed in the correct position, as shown in the image below.
+
+![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/200908%20Tdogbone.jpg)
+
+
 # Types of milling bits
 ### Flat bit
 
