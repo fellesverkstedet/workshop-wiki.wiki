@@ -40,12 +40,12 @@ Steps to take to glue the top layer:
 - **Vacuum the sacrificial layer** such that there's no more dust on the machine
 - **Place the new layer on top** of the freshly planed machine
 - **Pre-drill holes into the new layer** which we will use to screw down the new layer after applying glue. To do this, you put a 4 mm drill bit into the spindle and run the job "Borrjobb offerplate - 4mm drill - med autohome.sbp" from the folder Dropbox > Fellesverkstedet > Maintenance > Borrejobb offerplate.
-- **Remove the new layer from the machine** again, put position it not too far from the machine as we will need to be quick after glueing.
-- **Use the gluing tool to apply enough glue** on the planed layer of the machine. Careful, here you will need to act fast as the glue will harden quickly.
-- **Position the new sacrificial layer on top** and **screw it on the machine** using the pre-drilled holes.
+- **Remove the new layer from the machine** again, but position it not too far from the machine as you will need to be quick after glueing.
+- **Use the gluing tool to apply enough glue** on the planed layer of the machine. Careful, here you will need to act fast as the glue will harden quickly. Before applying the glue you might already give 2 friends heads up that you will need help putting the new layer on. Also, don't underestimate how much glue you will need. 
+- **Position the new sacrificial layer on top** together with your friends and **screw it on the machine** using the pre-drilled holes.
 - **Let it dry** for 12 hours
 - **Move the Zero plate up** using [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#moving-the-zero-plate-down-ca-10-minutes)
-- **Plane the sacrificial layer** one more time flat using the [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes)
+- **Plane the sacrificial layer** one more time flat using the [instructions written above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes). Instead of milling 1 mm off the top layer you could try doing 0.5 mm (or even 0.3 mm if that's enough to remove a tiny bit of the top layer every where on the new sheet).
 - You're done. Have a coffee, you deserved it.
 
 
