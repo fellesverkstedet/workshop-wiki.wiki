@@ -40,6 +40,9 @@ _Test showing different results with different speeds for engraving on Leather_
 # Metal laser marking (Doesn't work on aluminium)
 Engrave: Speed 15 Power 100
 
+# Anodised aluminium
+Engrave: Speed 90 Power 45
+
 # MDF
 ### 3 mm
 Cut: Speed 1.3 Power 100
