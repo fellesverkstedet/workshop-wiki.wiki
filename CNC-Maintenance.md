@@ -8,7 +8,7 @@ Jump to:\
 [- Changing spindle RPM](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#changing-spindle-rpm)
 
 
-# Planing sacrificial layer (flattening the bed) (ca. 70 minutes)
+## Planing sacrificial layer (flattening the bed) (ca. 70 minutes)
 Since we made an auto-homing plate there's a few steps to go over and make sure that we define the distance correctly between the zeroing plate and the top of the sacrificial layer. On our current setup (November 2019) the following steps will guide you through the planing process:
 
 - First step is to **check if there's enough clearance** to take away 1 mm on the top, and still have enough distance between the top of the Zeroing plate and the top of the sacrificial layer, after it's milled. To do this, go on the pc that controls the shopbot to: This PC < OS(C:) < SbParts < XYandZero_Zzero_below_material.sbp
@@ -26,13 +26,13 @@ If this value is **higher than -1.7 (eg. -1.6), you'll need to [lower the Z-zero
 - Vacuum the sacrificial layer such that the next person can start with a freshly milled flat layer.
 - Congratulations, you're done. Now get back to milling!
 
-# Moving the Z-Zero plate down (ca. 5-10 minutes)
+## Moving the Z-Zero plate down (ca. 5-10 minutes)
 - On the side of the aluminium zeroing plate you will find 2 **Torx T20 screws that will need to be loosened**. Once you loosened these the height of the aluminium plate can be re-positioned. 
 - **Lower the aluminium plate**. It's recommended to **use a flat piece of acrylic** or something with a consistent & measurable thickness to help align it parallel to the sacrificial layer. The easiest is to first screw in 1 screw, align it parallel to the sacrificial layer and then put in the second screw.
 - **IMPORTANT: After you fixed the aluminium plate to a lower height** you go to the computer and open the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts. Here, you need to **change the value of &Zplatecorrection to the new depth** according to the sacrificial layer. If you used a flat piece to help align it parallel you can measure the thickness of that piece and enter that value (Remember to use "-" if your aluminium plate is below the sacrificial layer). If you didn't use a flat piece you can measure using calipers the distance between the top of the aluminium plate and the top of the sacrificial layer.
 - Now **save the file** with the updated parameter and you are ready to run the plane the sacrificial layer, as described above here.
 
-# Placing a new sacrificial layer on top of the shopbot (ca. 2.5 hours + drying time & 1 hour for planing the day after)
+## Placing a new sacrificial layer on top of the shopbot (ca. 2.5 hours + drying time & 1 hour for planing the day after)
 When the sacrificial layer gets too thin (<20mm) it's important to glue on a new top layer. This is to prevent screws from making drilling holes into the plywood base layer when screwing down material onto the machine. We use HDF as a top layer for cutting into. Mdf would probably be cheaper but it would not last as long for screwing into. **IMPORTANT: Make sure there's enough time to go through the process** (ideally a free afternoon on the shopbot and 1-1.5 hour free in the morning the day after to plane the machine flat again.)
 
 Steps to take to glue the top layer:
@@ -49,21 +49,25 @@ Steps to take to glue the top layer:
 - You're done. Have a coffee, you deserved it.
 
 
-# Smear grease on the gears of the Shopbot
-**Take the multi-purpose lithium grease** (Laying in the lowest drawer of the red TengTools cabinet - April 2020) and a small scrap piece to spread it on the axes (X+Y). **Scoop tiny bits of grease and apply it to the axis, about 5 cm apart**. Make sure to also move the bridge so you have access to **apply the grease to all parts of the axes**. You get bonus karma points for **removing the overflow of grease** after running the machine for a while, which makes sure it's less easy to get grease on your clothes when f.e. screwing down pieces.
+## Smear grease on the gears of the Shopbot
+**Take the multi-purpose lithium grease** (Laying in the lowest drawer of the red TengTools cabinet - April 2020) and a small scrap piece (maybe time for a dedicated brush?) to spread it on the axes (X+Y). **Scoop tiny bits of grease and apply it to the axis, about 15 cm apart**. Make sure to also move the bridge so you have access to **apply the grease to all parts of the axes**. You get bonus karma points for **removing the overflow of grease** after running the machine for a while, which makes sure it's less easy to get grease on your clothes when f.e. screwing down pieces.
 
 For the z-axis, the instructions still need to be written down.
 
-# Squaring the machine before running higher precision jobs
+## Squaring the machine before running higher precision jobs
 With the current setup (Nov 2019), the machine turns completely off when you either open the window or open the door. From earlier tests and jobs we've run, we've experienced you get a difference in squareness depending on where the machines get turned on (up to a millimeter difference). This can cause issues for projects, as the different jobs being run (pockets/drills/cuts) might end up in a different position. **To make sure you repeat the best squareness of the machine it's strongly advised to pull back the machine to the physical end stops on the front of the machine, every time the machine has been turned off and on again.** Take the following steps for doing this:
 - Close the window and door to the machine room and make sure to press the reset button for starting the machine.
 - Press first "C" and then "Change tool" so that the machine automatically moves into the tool change position which is in the front of the machine.
 - When the machine stopped moving, **open the window again and pull the bridge slowly** closer to the front until you cannot move it closer. When done pulling, close the window again and remember to press the reset button.
 - Now you're good to **start milling**. Remember to do this step every time you turn off the machine by opening the door or window.
 
+## Clean the V Bearing edges of Z assembly
+On both sides of the spindle is a V-shaped track (dovetail) which makes sure the spindle slide up and down straight. These will need to be cleaned using WD-40
+- Move spindle all the way up to reach on the top of the track and all the way down to reach at the bottom
+- Spray WD-40 and use scotchbride pads to help rub of debris
+- Use paper towel to remove remaining debris
 
-
-# Changing spindle RPM
+## Changing spindle RPM
 
 The retrofitted 400V VFDs on the Fellesverkstedet shopbots currently does not have digital spindle control. Any spindle speed set in v-carve or other cam software will be ignored. The VFDs are currently manually set to 18000 RPM. To change the RPM:
 * Enter the shopbot room and get someone to press the safety reset button once you have closed the door behind you
@@ -76,3 +80,31 @@ The retrofitted 400V VFDs on the Fellesverkstedet shopbots currently does not ha
 * When the project is done, don't forget to set the RPM back to our default 18000!
 
 More info on programming the VFDs can be found in the Invertek Optidrive E3 manual at in the Fellesverkstedet machine manual library. Digital spindle speed control is planned to be introduced in connection with upgrading the machine control electronics (probably to GRBL).
+
+# Routines
+These routines have been based on Shopbot's recommendations and have been rescheduled based on estimated running time of the machine. Shopbot's recommendations (downloaded 16.09.20) can be found [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/PRSMaintenanceSchedule.pdf).
+
+## Daily maintenance Routine
+Before starting:
+* Warm up spindle using the warm up routine in the shopbot software (Shortcut C5 on keyboard)
+* Make sure there's no dust or debris in chuck or collet when inserting milling bit
+* Check if correct extraction is connected
+
+
+## Weekly maintenance Routine
+* [- Plane sacrificial layer](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes) if necessary
+
+
+## Monthly maintenance Routine
+* [Clean rack and re-grease with multi purpose lithium grease](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#smear-grease-on-the-gears-of-the-shopbot) (in the red Tengtools station).
+* [Clean the V Bearing edges of Z assembly](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#Clean-the-V-Bearing-edges-of-Z-assembly)
+* ...To be continued...
+
+
+## Semi-Yearly maintenance Routine
+
+
+## Yearly maintenance Routine
+
+## +- 3 Yearly maintenance Routine
+* Plane down to plywood layer and put new layer of Valchromat on top.
