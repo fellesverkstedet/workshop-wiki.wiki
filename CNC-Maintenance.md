@@ -92,7 +92,7 @@ Before starting:
 
 
 ## Weekly maintenance Routine
-* [- Plane sacrificial layer](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes) if necessary
+* [Plane sacrificial layer](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes) if necessary
 
 
 ## Monthly maintenance Routine
