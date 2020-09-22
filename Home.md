@@ -13,7 +13,7 @@ Please feel free to help expand and improve this wiki. All you need for editing 
 [Laser cutter](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-cutter-at-Fellesverkstedet)\
 [CNC Milling Machine](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-Machines-at-Fellesverkstedet)\
 [3D printer](https://github.com/fellesverkstedet/felles-wiki/wiki/3D-Printers-at-Fellesverkstedet)
-[Vinyl Cutter]
+Vinyl Cutter - Info needs to still be made
 
 ### Woodworking
 
