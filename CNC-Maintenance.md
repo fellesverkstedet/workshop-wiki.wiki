@@ -68,6 +68,7 @@ On both sides of the spindle is a V-shaped track (dovetail) which makes sure the
 - Use paper towel/cloth to remove remaining debris
 
 ## Clean the V rails on X and Y axis
+
 The V rails are the small triangular rails on top of the aluminium profiles where the bridge runs on in the X and Y direction. These will need to be cleaned using WD-40
 - 
 - 
