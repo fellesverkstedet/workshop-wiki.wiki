@@ -65,7 +65,13 @@ With the current setup (Nov 2019), the machine turns completely off when you eit
 On both sides of the spindle is a V-shaped track (dovetail) which makes sure the spindle slide up and down straight. These will need to be cleaned using WD-40
 - Move spindle all the way up to reach on the top of the track and all the way down to reach at the bottom
 - Spray WD-40 and use scotchbride pads to help rub of debris
-- Use paper towel to remove remaining debris
+- Use paper towel/cloth to remove remaining debris
+
+## Clean the V rails on X and Y axis
+The V rails are the small triangular rails on top of the aluminium profiles where the bridge runs on in the X and Y direction. These will need to be cleaned using WD-40
+- 
+- 
+... to be continued
 
 ## Changing spindle RPM
 
@@ -88,7 +94,7 @@ These routines have been based on Shopbot's recommendations and have been resche
 Before starting:
 * Warm up spindle using the warm up routine in the shopbot software (Shortcut C5 on keyboard)
 * Make sure there's no dust or debris in chuck or collet when inserting milling bit
-* Check if correct extraction is connected
+* Check if correct dust extraction is connected to machine
 
 
 ## Weekly maintenance Routine
@@ -98,7 +104,7 @@ Before starting:
 ## Monthly maintenance Routine
 * [Clean rack and re-grease with multi purpose lithium grease](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#smear-grease-on-the-gears-of-the-shopbot) (in the red Tengtools station).
 * [Clean the V Bearing edges of Z assembly](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#Clean-the-V-Bearing-edges-of-Z-assembly)
-* ...To be continued...
+* Clean the V rails on X and Y axis...To be continued...
 
 
 ## Semi-Yearly maintenance Routine
