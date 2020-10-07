@@ -74,6 +74,17 @@ The V rails are the small triangular rails on top of the aluminium profiles wher
 - Spray WD-40 on rail
 - Wipe with cloth until all debris is cleared from the rails
 
+## Check for slack on alignment between rack and pinion
+
+If the pinion is not properly engaged in the rack, the machine can get a slack while cutting which means you loose precision on the machine. To avoid this problem, the pinion needs to be regularly checked for engagement. To check for slack you'll need a friend that can turn on the machine while you are in the room and if necessary help with retightening the pinion onto the rack.
+
+- Go into the room and close the door and window.
+- Have your friend press the reset button to turn on the machine
+- Try moving the bridge back and forward in the X-axis. Do the same test with the spindle assembly on the Y-axis. If you can make the bridge/spindle assembly move it means that the pinion is not fully engaged in the rack so you'll need to fix this. To do that, continue with the steps below. If there's no slack on the bridge you're done
+- Loosen the machine screws (4 per pinion), located around the motor.
+- Have your friend pull the motor towards the rack while you retighten the machine screws.
+- Done!
+
 
 
 ## Changing spindle RPM
@@ -110,8 +121,6 @@ After milling:
 * [Clean rack and re-grease with multi purpose lithium grease](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#smear-grease-on-the-gears-of-the-shopbot) (in the red Tengtools station).
 * [Clean the V rails on X and Y axis](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#Clean-the-V-Bearing-edges-on-X-and-Y-axis)
 * Check if there's no slack on motors and if necessary retighten them close to the rack
-
-...To be continued...
 
 
 ## Semi-Yearly maintenance Routine
