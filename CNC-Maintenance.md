@@ -6,7 +6,7 @@ Jump to:\
 [- Placing new sacrificial layer on top of the machine](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#placing-a-new-sacrificial-layer-on-top-of-the-shopbot-ca-25-hours--drying-time--1-hour-for-planing-the-day-after)\
 [- Smear grease on the gears](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#smear-grease-on-the-gears-of-the-shopbot)\
 [- Changing spindle RPM](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#changing-spindle-rpm)
-
+[- Routines](https://github.com/fellesverkstedet/workshop-wiki/wiki/routines)
 
 ## Planing sacrificial layer (flattening the bed) (ca. 70 minutes)
 Since we made an auto-homing plate there's a few steps to go over and make sure that we define the distance correctly between the zeroing plate and the top of the sacrificial layer. On our current setup (November 2019) the following steps will guide you through the planing process:
@@ -69,10 +69,12 @@ On both sides of the spindle is a V-shaped track (dovetail) which makes sure the
 
 ## Clean the V rails on X and Y axis
 
-The V rails are the small triangular rails on top of the aluminium profiles where the bridge runs on in the X and Y direction. These will need to be cleaned using WD-40
-- 
-- 
-... to be continued
+The V rails are the small triangular rails on top of the aluminium profiles where the bridge runs on in the X and on top and bottom of the bridge in the Y direction. These will need to be cleaned using WD-40 to avoid any clogging of debris. Process is fairly straight forward:
+
+- Spray WD-40 on rail
+- Wipe with cloth until all debris is cleared from the rails
+
+
 
 ## Changing spindle RPM
 
@@ -93,9 +95,9 @@ These routines have been based on Shopbot's recommendations and have been resche
 
 ## Daily maintenance Routine
 Before starting:
-* Warm up spindle using the warm up routine in the shopbot software (Shortcut C5 on keyboard)
-* Make sure there's no dust or debris in chuck or collet when inserting milling bit
-* Check if correct dust extraction is connected to machine
+* **Warm up spindle** using the warm up routine in the shopbot software (Shortcut C5 on keyboard)
+* **Check chuck or collet** to make sure there's no dust or debris when inserting milling bit
+* Check if correct **dust extraction** is connected to machine
 
 
 ## Weekly maintenance Routine
@@ -104,14 +106,30 @@ Before starting:
 
 ## Monthly maintenance Routine
 * [Clean rack and re-grease with multi purpose lithium grease](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#smear-grease-on-the-gears-of-the-shopbot) (in the red Tengtools station).
-* [Clean the V Bearing edges of Z assembly](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#Clean-the-V-Bearing-edges-of-Z-assembly)
-* Clean the V rails on X and Y axis...To be continued...
+* [Clean the V rails on X and Y axis](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#Clean-the-V-Bearing-edges-on-X-and-Y-axis)
+* Check if there's no slack on motors and if necessary retighten them close to the rack
+
+...To be continued...
 
 
 ## Semi-Yearly maintenance Routine
 
+* [Clean the V Bearing edges of Z assembly](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#Clean-the-V-Bearing-edges-of-Z-assembly)
+* Check felt pads on V-rail and replace if necessary
 
 ## Yearly maintenance Routine
 
+* With motors removed, or at least disengaged from the racks, move each axis through the full
+extent of motion and check for looseness or binding.
+* With motors removed, spin test each of the V rollers on the X and Y cars for free movement
+* Tighten all pinion set screws. Check for signs of movement. Replace pinions and damaged key
+stock (if present) if movement was apparent.
+* Using provided flat wrench, adjust V roller bearing eccentrics on Z axis.
+* Remove lower YZ car V roller dust covers and adjust eccentrics
+* Remove, clean, inspect, reassemble, lube and adjust complete Z extrusion assembly.
+* Update software and firmware.
+
 ## +- 3 Yearly maintenance Routine
+
 * Plane down to plywood layer and put new layer of Valchromat on top.
+* Replace all pinions.
