@@ -94,11 +94,13 @@ More info on programming the VFDs can be found in the Invertek Optidrive E3 manu
 These routines have been based on Shopbot's recommendations and have been rescheduled based on estimated running time of the machine. Shopbot's recommendations (downloaded 16.09.20) can be found [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/PRSMaintenanceSchedule.pdf).
 
 ## Daily maintenance Routine
-Before starting:
+Before milling:
 * **Warm up spindle** using the warm up routine in the shopbot software (Shortcut C5 on keyboard)
 * **Check chuck and collet** to make sure there's no dust or debris when inserting milling bit
 * Check if correct **dust extraction** is connected to machine
 
+After milling:
+* **Tidy up**
 
 ## Weekly maintenance Routine
 * [Plane sacrificial layer](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#planing-sacrificial-layer-flattening-the-bed-ca-70-minutes) if necessary
