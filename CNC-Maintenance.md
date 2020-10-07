@@ -96,7 +96,7 @@ These routines have been based on Shopbot's recommendations and have been resche
 ## Daily maintenance Routine
 Before starting:
 * **Warm up spindle** using the warm up routine in the shopbot software (Shortcut C5 on keyboard)
-* **Check chuck or collet** to make sure there's no dust or debris when inserting milling bit
+* **Check chuck and collet** to make sure there's no dust or debris when inserting milling bit
 * Check if correct **dust extraction** is connected to machine
 
 
