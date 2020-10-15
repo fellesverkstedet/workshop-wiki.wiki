@@ -47,7 +47,7 @@ Milling direction is the direction the milling bit is cutting around your part. 
 <!--INSERT IMAGE EXPLAINING THIS HERE-->
 
 ### Conventional
-Usually used on wood materials. The milling bit moves counterclockwise around the piece you are cutting (while it rotates clockwise). Therefore the milling bit will get deflected a bit more towards the piece you are cutting, so less tolerance is needed to get a perfect fit in comparison to climb milling.
+Usually used on wood and foam materials. The milling bit moves counterclockwise around the piece you are cutting (while it rotates clockwise). Therefore the milling bit will get deflected a bit more towards the piece you are cutting, so less tolerance is needed to get a perfect fit in comparison to climb milling.
 
 ### Climb
 Usually used on plastics and metals. The milling bit moves clockwise around the piece you are cutting (while it rotates clockwise). Therefore the milling bit will get deflected a bit away from the piece you are cutting, so you'll need more tolerance to get a perfect fit in comparison to conventional milling.
