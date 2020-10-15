@@ -1,5 +1,7 @@
 Work-In-Progress
 
+Below we discuss different topics related to cnc-machining that help understand problems and difficulties related to the process along with potential solutions. This page will also be used as reference to explain CNC-related slang. 
+
 [Types of milling bits](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#types-of-milling-bits)\
 [Tolerance & tool deflection](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#tolerance--tool-deflection)\
 [Milling direction](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#milling-direction)\
