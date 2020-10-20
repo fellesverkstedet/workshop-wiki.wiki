@@ -7,6 +7,7 @@ Red Color is used to cut, black color is used for engraving. For more detailed i
 # Acrylic
 
 Engrave: Speed 80 Power 100
+
 Single-line engrave: Speed 50 Power 100
 
 ### 2 mm
