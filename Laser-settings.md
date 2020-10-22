@@ -4,6 +4,7 @@ To edit the settings go into the Printing Menu (Ctrl+P) and Click Setup -> Prefe
 
 Red Color is used to cut, black color is used for engraving. For more detailed information about laser cutter preparation go to [Laser file preparation (link to wiki page)](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-file-preparation).
 
+
 # Acrylic
 
 Engrave: Speed 80 Power 100
@@ -96,3 +97,7 @@ Engrave: Speed 30 Power 100\
 On the "Options" tab set to stamp mode and DPI to 1500. On the "Pen" tab enable air assist
 
 # Gray cardboard
+
+
+Speed reference
+0.5 = +- 4mm/s
