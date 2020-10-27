@@ -54,6 +54,8 @@ Usually used on plastics and metals. The milling bit moves clockwise around the 
 
 # CNC Joinery
 
+# Pockets on edges
+
 # Ramping
 
 # Machining forces on material
