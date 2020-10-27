@@ -89,3 +89,11 @@ Top layer of the machine which is used to screw material onto. Gets worn over ti
 **Problem**: Material is bent and sticks up in different places. 
 
 **Solution**: Increase the distance from the top of the material so that the bit travels higher. (in Vcarve on the top right above toolpath operations "Page Setup" and then increase the value of clearance & plunge) Do make sure your milling bit sticks out long enough or the collet will plunge into the material that's sticking up.
+
+### FOAM MILLING
+
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/IMG_0572.jpg" width="500">
+
+**Problem**: 50 mm Foam melts around the 6 mm diameter milling bit when cutting to the full depth. The dust cannot be cleared away and is trapped in the gap created by the milling bit.
+
+**Solution**:  Make more space for the dust to be cleared. Create a first pass with a 2 mm offset of the actual shape to be cut to half depth (25 mm in our case). Then we decrease the amount of steps for cutting the final shape from 2 to 3. Another solution which we didn't explore could be to use a bigger bit such that chips have more space to be cleared away.
