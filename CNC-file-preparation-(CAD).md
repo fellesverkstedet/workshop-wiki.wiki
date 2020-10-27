@@ -43,9 +43,9 @@ Note: importing a non-vectorised image into a vector-based software and exportin
 
 ### File-prepping
 In your drawings you will need to consider the different operations you want to execute with the machine. These operations are called toolpath operations and the 3 most common are Drilling, Pocketing and Profiling (= Cutting). When you prepare your drawing you place curves
-- **Drill **(requires a closed curve) will make a hole in the center of your curve with the diameter size similar to the milling bit. You can choose if it drills all the way through the material or only to a certain depth.
-- **Pocket **(requires a closed curve) will clear away everything inside the curve to a specified depth.
-- **Profile **(can be both open or closed curve) cuts on the outside or inside of a curve and compensates for the diameter of the milling bit. This is used for cutting out pieces and is therefore the most common operation.
+-  DRILL (requires a closed curve) will make a hole in the center of your curve with the diameter size similar to the milling bit. You can choose if it drills all the way through the material or only to a certain depth.
+-  POCKET (requires a closed curve) will clear away everything inside the curve to a specified depth.
+-  PROFILE (can be both open or closed curve) cuts on the outside or inside of a curve and compensates for the diameter of the milling bit. This is used for cutting out pieces and is therefore the most common operation.
 
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/201027%20Different%20toolpaths2.jpg)
 _comparison of different types toolpaths, as described above, to the same geometry. The blue line is the geometry where the toolpath is applied to, the red lines show the way the machine will run with the milling bit._
