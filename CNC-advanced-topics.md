@@ -2,6 +2,7 @@ Work-In-Progress
 
 Below we discuss different topics related to cnc-machining that help understand problems and difficulties related to the process along with potential solutions. This page will also be used as reference to explain CNC-related slang. 
 
+[Dogbones](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#dogbones)\
 [Types of milling bits](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#types-of-milling-bits)\
 [Tolerance & tool deflection](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#tolerance--tool-deflection)\
 [Milling direction](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#milling-direction)\
@@ -22,22 +23,34 @@ As you can see, the T-dogbone is more visible than the regular dogbone. So one m
 
 
 # Types of milling bits
-### Flat bit
+## Flat bits
+Flat bits mean they create a flat bottom surface when using them to cut and come in a variety of forms. The most commonly used ones at fellesverkstedet are the Upcut, Downcut and Compression bit.
+
+![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/201027%20Milling%20bits3.jpg)
+_Image showing the different flat milling bits._
+
 
 - **Upcut**: **Multi-purpose tool** which removes chips very well from the slots being milled, so higher speeds/pass depths can be used. The thread of the bit goes upward while rotating. Great for **plastics, woodwork en metals**. Does cause tear-out on the top side of plywood, as it pulls up the wood fibers up.
+
 - **Downcut**: Thread of the bit goes downward while rotating so it pushes the chips downwards. This can cause tear out on the bottom side of the plywood, if there are gaps below the material or slots in the sacrificial layer. Mainly used for **woodwork**. Advantage of this bit is that when cutting mdf (>9) or plywood (>12) it pushes the dust downward causing it to pack around the pieces. This side-effect can be used to avoid using tabs, if the pieces are not too small.
 
-- **Compressionbit**: Combination of Up-cut and down-cut, which gives a clean edge on both sides.
+- **Compressionbit**: Combination of Up-cut and down-cut, which gives a clean edge on both sides. Great for cutting of plywood. Not good for drilling though as you get burn marks and it heats the milling bit, thus making it less strong.
 
-### Ballnose
-Mostly used for 3D-milling. The tip of this milling bit is round off which makes it excellent for machining smooth surfaces as it can match the angle of the surface. Because of the geometry of the milling bit you might get a difference in finish, due to changing diameter influencing the speed at which the bit cuts in a particular spot. This is especially visible when milling Aluminium or Transparent plastics.
+## Ballnose
 
-### Vbit
+Mostly used for 3D-milling. The tip of this milling bit is round off which makes it excellent for machining smooth surfaces as it can match the angle of the surface. Because of the geometry of the milling bit you might get a difference in finish, due to changing diameter influencing the speed at which the bit cuts in a particular spot. This is especially visible when milling Aluminium or (Transparent) plastics.
+
+## Vbit
 Great for engraving or putting a chamfer on edges. Since it's conical shaped 
-### Other
+
+
+## Other
+
+Shape tools
+
 
 # Tolerance & Tool deflection
-When you are cutting through the material at higher rotational speeds there's abviously forces in place on the milling bit. These forces makes the milling bit slightly deflect (= bend). How much deflection you get depends on quite a few factors: How long the milling bit sticks out, which material you are cutting, which diameter milling bit you are using and which material it is made out of, How sharp the bit is, how fast you are cutting, how deep you are cutting, which direction you are cutting and finally the stiffness of the machine. It's good practice to minimize tool deflection as much as possible as this will influence how precise you are milling and how long your milling bit will last.
+When you are cutting through the material at high rotational speeds there's obviously forces in place on the milling bit. These forces makes the milling bit slightly deflect (= bend). How much deflection you get depends on quite a few factors: How long the milling bit sticks out, which material you are cutting, which diameter milling bit you are using and which material it is made out of, How sharp the bit is, how fast you are cutting, how deep you are cutting, which direction you are cutting and finally the stiffness of the machine. It's good practice to minimize tool deflection as much as possible as this will influence how precise you are milling and how long your milling bit will last.
 
 <!--INSERT IMAGE EXPLAINING THIS HERE-->
 
@@ -64,7 +77,7 @@ Usually used on plastics and metals. The milling bit moves clockwise around the 
 
 # Tabs
 
-Tabs are bridges between ...
+Tabs are bridges between the pieces you want to cut and the rest of the material. The reason for needing these is to make sure that your part doesn't come loose before it's finished cutting the shape.
 
 # Cutting order
 
