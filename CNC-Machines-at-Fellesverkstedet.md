@@ -11,10 +11,11 @@ Get in touch with us if you'd like us to order materials for you.
 For machining prices check our website for the latest prices: [Fellesverkstedet pricing](https://www.fellesverkstedet.no/pricing)
 
 # Costs to consider at Fellesverkstedet:
-- Milling bit(s)
-- Material(s)
-- Machine time
-- Assembly / finishing time (assembly hall space?)
+- Startup cost (check [Fellesverkstedet prices](https://www.fellesverkstedet.no/pricing))
+- Milling bit(s) (Fellesverkstedet usually have the most common in stock but always good to double check)
+- Material(s) (Can be ordered through Fellesverkstedet, we try to combine orders for different users to keep transport price low)
+- Machine time (check [Fellesverkstedet prices](https://www.fellesverkstedet.no/pricing) for price per hour)
+- Assembly / finishing time (Do you need assembly hall space?)
 - Extra sacrificial layer? (Some 3D-milling cases)
 - Other workshops/machines to use?
 
