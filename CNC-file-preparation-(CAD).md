@@ -81,13 +81,15 @@ In a lot of cases when trying to make cabinets & furniture you'll want to create
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%203D%20to%202D.jpg)
 It is however possible to skip the step of drawing things in 3D and just draw it straight in 2D, but by seeing how things are in 3D there's less room for errors. In either technique it's important to be very precise in you drawing: If you have joints that need to fit perfectly together, drawing 0.1 mm wrong can cause things to not fit together afterwards in some cases.
 
-### Vcarve
-The next step is importing your vectors into VCarve and setting up the toolpaths that will run the cnc-machine. This step you can do at Fellesverkstedet, or try to prepare at home by downloading VCarve (PC only): **IMPORTANT**: The makerspace license that's connected to the master license at fellesverkstedet is 22965-DCBF2-A242E-5E47B-46AAF-40E3B-21D3C. You will need to enter this license into Vcarve or else you won't be able to open your vcarve file at Fellesverkstedet. This license provides all Vcarve functionality except for exporting the toolpaths to Shopbot Code (which runs the machine). This final step you'll need to do using the pc's at Fellesverkstedet which run the master license of VCarve.
+# Vcarve
+The next step is importing your vectors into VCarve and setting up the toolpaths that will run the cnc-machine. This step you can do at Fellesverkstedet, or try to prepare at home by downloading VCarve (PC only): 
 
-**Download the free trial edition of VCarve Pro and activate it with the license code above. No license code means you won't be able to use the vcarve file at Fellesverkstedet. Also license codes from other organizations will not work with Vcarve at Fellesverkstedet**
+**IMPORTANT**: The makerspace license that's connected to the master license at fellesverkstedet is **22965-DCBF2-A242E-5E47B-46AAF-40E3B-21D3C**. You will need to enter this license into Vcarve or else you won't be able to open your vcarve file at Fellesverkstedet. This license provides all Vcarve functionality except for exporting the toolpaths to Shopbot Code (which runs the machine). This final step you'll need to do using the pc's at Fellesverkstedet which run the master license of VCarve.
+
+**Download the free trial edition of VCarve Pro [on this link](https://www.vectric.com/free-trial/vcarve-pro) and activate it with the license code above. No license code means you won't be able to use the vcarve file at Fellesverkstedet. Also license codes from other organizations will not work with Vcarve at Fellesverkstedet**
 
 ### Vcarve Tool Library
-For getting access to the same milling bits as at Fellesverkstedet you can download our tool database [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/200825%20Fellesverkstedet%20Vcarve%20tool%20Database.vtdb) and import them into vcarve (see image below on where to find the button to import the database). 
+For getting access to the same milling bits as at Fellesverkstedet you can download our tool database [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/201027%20Fellesverkstedet%20Vcarve%20tool%20Database.vtdb) and import them into vcarve (see image below on where to find the button to import the database). 
 
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Import%20database.png)
 
