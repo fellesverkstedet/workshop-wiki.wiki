@@ -98,6 +98,8 @@ On the "Options" tab set to stamp mode and DPI to 1500. On the "Pen" tab enable 
 
 # Gray cardboard
 
+# Clay/Stone
+Engrave: Speed 6 Power 100
 
 # Speed reference
 0.5 = +- 4mm/s
