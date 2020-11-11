@@ -11,7 +11,7 @@ Engrave: Speed 80 Power 100
 
 Single-line engrave: Speed 50 Power 100
 
-### 2 mm
+### 0.7 mm
 Cut: Speed 4 Power 100
 
 ### 2 mm
