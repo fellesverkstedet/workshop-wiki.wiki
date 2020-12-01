@@ -38,6 +38,11 @@ Cut: Speed 9 Power 100
 1 mm
 Cut: Speed 9 Power 100
 
+
+
+# Leather 2 mm
+Cut: Speed 1.5 Power 100\
+
 # Leather
 Cut: Speed 7 Power 100\
 Engrave: Speed 100 Power 40
@@ -102,7 +107,9 @@ Engrave: Speed 100 Power 100
 Engrave: Speed 30 Power 100\
 On the "Options" tab set to stamp mode and DPI to 1500. On the "Pen" tab enable air assist
 
-# Gray cardboard
+# 2mm Gray cardboard
+Cut: Speed 1.6 Power 100\
+Engrave: Speed 9 Power 100
 
 # Clay/Stone
 Engrave: Speed 6 Power 100
