@@ -39,7 +39,7 @@ Cut: Speed 9 Power 100
 Cut: Speed 9 Power 100
 
 # Leather
-Cut: Speed 100 Power 7\
+Cut: Speed 7 Power 100\
 Engrave: Speed 100 Power 40
 
 Or depending on expected result, see image below
