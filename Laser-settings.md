@@ -40,6 +40,7 @@ Cut: Speed 9 Power 100
 
 
 
+
 # Leather 2 mm
 Cut: Speed 1.5 Power 100\
 
