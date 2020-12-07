@@ -35,8 +35,18 @@ Engrave (from backside): Speed 80 Power 100
 Cut: Speed 9 Power 100
 
 # White cardboard
-1 mm
+### 1 mm
 Cut: Speed 9 Power 100
+
+### 2 mm
+Cut: Speed 1.6 Power 100
+Engrave: Speed 9 Power 100
+
+# Gray cardboard
+
+### 2 mm
+Cut: Speed 2.5 Power 100
+Engrave: Speed 15-30 Power 100
 
 
 
