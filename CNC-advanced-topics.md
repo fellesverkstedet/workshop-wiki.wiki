@@ -36,6 +36,8 @@ _Image showing the different flat milling bits._
 
 - **Compressionbit**: Combination of Up-cut and down-cut, which gives a clean edge on both sides. Great for cutting of plywood. Not good for drilling though as you get burn marks and it heats the milling bit, thus making it less strong.
 
+Check out [this video](https://www.youtube.com/watch?v=seAmL6mtqgM&ab_channel=JonathanKatz-Moses) for comparing these different types of bits (including a straight edge cutter) cutting wood in slow-motion.
+
 ## Ballnose
 
 Mostly used for 3D-milling. The tip of this milling bit is round off which makes it excellent for machining smooth surfaces as it can match the angle of the surface. Because of the geometry of the milling bit you might get a difference in finish, due to changing diameter influencing the speed at which the bit cuts in a particular spot. This is especially visible when milling Aluminium or (Transparent) plastics.
