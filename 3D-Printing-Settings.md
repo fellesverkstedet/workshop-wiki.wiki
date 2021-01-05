@@ -1,6 +1,9 @@
 UNDER CONSTRUCTION: Add perfect settings for different filaments on this page.
 
 ## PLA
+### Clas Ohlson PLA white
+Has been working very good with standard settings from PrusaSlicer "Generic PLA". Other colours should work similarily well but haven't tried that yet.
+
 ### 3DNet PLA
 Use "Generic PLA". If you get too much oozing, try a lower temperature.
 
