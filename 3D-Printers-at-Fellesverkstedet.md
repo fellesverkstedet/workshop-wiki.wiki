@@ -13,13 +13,13 @@ The following picture names some of the basic elements of the 3D printer. Make y
 
 To get started with 3D printing is quite easy:
 
-1. Download and install the latest version of [Prusa Slicer](https://www.prusa3d.com/prusaslicer/) on your computer. It's the software required to prepare 3D geometry files for 3D printing.
+<!---OPTIONAL: Download and install the latest version of [Prusa Slicer](https://www.prusa3d.com/prusaslicer/) on your computer. It's the software required to prepare 3D geometry files for 3D printing. We have it on a computer at Fellesverkstedet, but if you prefer you can also have it on your own computer (Just make sure it's possible )--->
 
-2. Open the Software and Import a 3D Geometry File (preferably a STL or STEP file). You can find many interesting example files on [Thingiverse](https://www.thingiverse.com/) or simply by googling. Or just take a file that you created yourself.
+1. Open the PrusaSlicer and Import a 3D Geometry File (preferably a STL or STEP file). You can find many interesting example files on [Thingiverse](https://www.thingiverse.com/) or simply by googling. Or just take a file that you created yourself.
 
-3. Prepare the File for 3D printing. This is done by converting the geometry into Paths for the 3D Printer. Slicer software makes this procedure quite easy, give it a try or [read more here.](https://blog.prusaprinters.org/slic3r-prusa-edition-beginners-guide/).
+2. Prepare the File for 3D printing by selecting correct filament settings and pressing calulcate. This will convert the geometry into Paths for the 3D Printer. [read more here.](https://blog.prusaprinters.org/slic3r-prusa-edition-beginners-guide/).
 
-4. Save the generated G-Code File to a SD card (Each 3D printer is already equipped with an own card) and [prepare the printer for operation.](https://github.com/fellesverkstedet/felles-wiki/wiki/3D-Printer-Preparation-and-Maintenance). Then select "print from SD" in the printer menu and choose the file you want to print.
+3. Save the generated G-Code File to a SD card (Each 3D printer is already equipped with its own card) and [prepare the printer for operation.](https://github.com/fellesverkstedet/felles-wiki/wiki/3D-Printer-Preparation-and-Maintenance). Then select "print from SD" in the printer menu and choose the file you want to print.
 
 # Hurray!
 
