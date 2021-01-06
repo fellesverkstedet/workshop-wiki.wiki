@@ -1,4 +1,4 @@
-This page is still a work-In-Progress. If you have any feedback or suggestions on things that need more or better explanations, please let us know by filing an issue here on Github or send us an e-mail! Your input makes this wiki better! :-)
+This page is still a work-In-Progress. If you have any feedback or suggestions on things that need more or better explanations, please let us know by filing an issue here on Github or send an e-mail to cnc@fellesverkstedet.no! Your input makes this wiki better! :-)
 
 -------------------------------
 On this page we explain how to prepare your digital files for cutting by using the Shopbot at Fellesverkstedet. A large part of preparing your files will depend on your specific project but below are a few general guidelines. Preparing files for CNC-milling has 2 steps: First you design your file in CAD-software and then you use CAM-software to generate the files that will run the machine (CAD stands for **C**omputer **A**ided **D**esign and CAM stands for **C**omputer **A**ided **M**anufacturing). Below we'll talk about the CAD part of preparation. 
@@ -118,3 +118,20 @@ Depending on the shape or model you are trying to create, this can get quite com
 
 **Exporting:** After you prepared the sheets which you will be cutting with the pieces positioned inside, create a new sketch in top view and project the faces that you will be cutting (so both pockets and cutouts) into this sketch. Now you can finish sketch and export the dxf by right-clicking on the sketch and pressing "Save as Dxf".
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Screenshot%202020-06-17%2010.42.00.png)
+
+## Turning a hand drawn image into a vector file
+If you have a hand draw sketch  which you would like to digitize and turn into a vector drawing for cnc-milling or laser-cutting you'll first need to make a picture of it. You can either do this with a camera but the best it to use a scanner as this will give better results when converting it to a vector drawing in a later stage. What you want to end up with is either a .jpeg, png, bitmap, etc. When you have this continue to the next step below:
+
+## Turning a digital image (with pixels) into a vector file
+There's a bunch of software that can convert images containing pixels (jpeg, png, bitmap, etc) into a vector which can be used for cnc-milling or laser-cutting. Most commonly used software doing this are graphic design softwares like Illustrator or Inkscape(free) but there are also some online converters that do it in the browser (although we've never tested these). The process is called image tracing in case you'd like to google if you can do it with the software you work with. Below are a few links explaining the process in different software but there's probably a lot more video explanation on youtube. 
+
+---------------
+### Inkscape
+[http://write.flossmanuals.net/start-with-inkscape/tracing-an-image/](http://write.flossmanuals.net/start-with-inkscape/tracing-an-image/)
+
+### Illustrator
+[https://helpx.adobe.com/illustrator/using/image-trace.html#:~:text=using%20different%20presets-,Trace%20an%20image,white%20tracing%20result%20by%20default.](https://helpx.adobe.com/illustrator/using/image-trace.html#:~:text=using%20different%20presets-,Trace%20an%20image,white%20tracing%20result%20by%20default.)
+
+--------------
+
+After you converted your image to a vector drawing you can export your file to dxf for using at the cnc.
