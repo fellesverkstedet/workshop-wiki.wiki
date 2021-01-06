@@ -22,6 +22,9 @@ Go to:
 
 [Fusion 360 to Vcarve](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#fusion-360-to-vcarve)
 
+[Turning a hand drawn image into a vector file](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#turning-a-hand-drawn-image-into-a-vector-file)
+
+[Turning a digital image (with pixels) into a vector file](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#turning-a-digital-image-(with-pixels)-into-a-vector-file)
 
 # 2D vs 3D
 
