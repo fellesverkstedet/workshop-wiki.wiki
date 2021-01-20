@@ -123,3 +123,16 @@ Engrave: Speed 6 Power 100
 
 # Speed reference
 0.5 = +- 4mm/s
+
+# Materials which can NOT be cut on our lasercutter
+
+Some of these materials can cause a chemical reaction and destroy our machine. Other materials will destroy your health. And other materials are just physically not possible with the power of laser we have.
+
+- PVC/Vinyl
+- PC = PolyCarbonate
+- ABS
+- Epoxy
+- Fiberglass
+- Metal (Some can be engraved)
+- Glass (Can be engraved)
+[More info ](http://wiki.atxhs.org/wiki/Laser_Cutter_Materials)
