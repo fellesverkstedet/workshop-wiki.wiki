@@ -7,7 +7,7 @@ Jump to:\
 [- Smear grease on the gears](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#smear-grease-on-the-gears-of-the-shopbot)\
 [- Changing spindle RPM](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#changing-spindle-rpm)\
 [- Routines](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#routines)\
-[- Software Issues - Troubleshooting](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#software-issues---troubleshooting)
+[- Troubleshooting software issues](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#software-issues---troubleshooting)
 
 ## Planing sacrificial layer (flattening the bed) (ca. 70 minutes)
 Since we made an auto-homing plate there's a few steps to go over and make sure that we define the distance correctly between the zeroing plate and the top of the sacrificial layer. On our current setup (November 2019) the following steps will guide you through the planing process:
@@ -146,7 +146,7 @@ stock (if present) if movement was apparent.
 * Plane down to plywood layer and put new layer of Valchromat on top.
 * Replace all pinions.
 
-## Software Issues - Troubleshooting
+## Troubleshooting software issues
 
 Sometimes the shopbot software has issues. Here is a list of troubleshooting options to follow.
 
