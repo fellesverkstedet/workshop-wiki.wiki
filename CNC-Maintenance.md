@@ -144,3 +144,16 @@ stock (if present) if movement was apparent.
 
 * Plane down to plywood layer and put new layer of Valchromat on top.
 * Replace all pinions.
+
+## Software Issues - Troubleshooting
+
+Sometimes the shopbot software has issues. Here is a list of troubleshooting options to follow.
+
+* Reset Computer
+* Run software as Administrator.
+* Check Region setting on windows, this needs be set as region USA and region format as English (United States), this can accidentally be reset by a system update.
+* Check if the USB is connected or has an issue. Disconnect the USB then run software in preview mode to see if any issues remain. This will show if the issue is to do with the USB connection.
+* Reinstall latest ShopBot Software, https://www.shopbottools.com/support/control-software. Make a copy of current settings(OS(C:)/SbParts/Custom), (set_Z_zero_to_top_of_material.Sbp) and (XYandZzero_Zzero_bellow_material.sbp) onto the desktop. These are the main settings for the shopbot.
+Run the installer. When finished, copy original settings into SbParts folder. 
+* If issues persist, open Shopbot3 and go to [U]tilities - [R]eset default settings.
+* Finally, copy settings from the other shopbot. Remember not to replace (set_Z_zero_to_top_of_material.Sbp) and (XYandZzero_Zzero_bellow_material.sbp).
