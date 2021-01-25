@@ -157,4 +157,4 @@ Sometimes the shopbot software has issues. Here is a list of troubleshooting opt
 * Reinstall latest ShopBot Software, https://www.shopbottools.com/support/control-software. Make a copy of current settings(OS(C:)/SbParts/Custom), (set_Z_zero_to_top_of_material.Sbp) and (XYandZzero_Zzero_bellow_material.sbp) onto the desktop. These are the main settings for the shopbot.
 Run the installer. When finished, copy original settings into SbParts folder. 
 * If issues persist, open Shopbot3 and go to [U]tilities - [R]eset default settings.
-* Finally, copy settings from the other shopbot. Remember not to replace (set_Z_zero_to_top_of_material.Sbp) and (XYandZzero_Zzero_bellow_material.sbp).
+* Finally, copy settings from the other shopbot. Remember to keep the original (set_Z_zero_to_top_of_material.Sbp) and (XYandZzero_Zzero_bellow_material.sbp) this is sepcific to each BOT and can cause issues for Z axis zeroing.
