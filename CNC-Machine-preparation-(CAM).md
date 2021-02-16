@@ -5,12 +5,46 @@ On this page we explain how to prepare your machining files for cutting by using
 
 
 # V-Carve
-At Fellesverkstedet we've mainly been using V-carve because it's easy to set up and get familiar with, which works well for most projects coming in. However the software also has a few limits depending on what you'd like to do (mostly with 3D-milling). If you'd like to install V-carve and prepare your files at home you can follow along the steps written down when you [click here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
+At Fellesverkstedet we've mainly been using V-carve because it's easy to set up and get familiar with, which works well for most projects coming in. However the software also has a few limits depending on what you'd like to do (mostly with 3D-milling). If you'd like to install V-carve and prepare your files at home you can follow the steps written [on this link](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
 
 ## General overview
 
+V-carve's interface and workflow is split up into different parts. The usual workflow goes something like this:
+- Create new Vcarve file with correct job dimensions and thickness
+- Import file to be cut (drawn in CAD [as written down here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)) )
+- Adjust/edit/transform drawings
+- Create toolpaths
+- Export toolpaths
 
-## 2D
+The image below shows an overview of a prepared Vcarve file showcasing the different functionalities of the interface.
+
+![https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Vcarve%20divisions2.jpg](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Vcarve%20divisions2.jpg)
+_Overview of different functions in Vcarve. Fun-fact: this image show the Vcarve setup for [HOK-Systems](https://github.com/fellesverkstedet/HOK-Systems)_
+
+## 2D Step-by-step
+### - Open V-carve and create a new file
+### - Job setup: Define size and thickness of material
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/JobSetup-02-01.jpg" width="450">
+
+### - Import drawing: File < Import... < Import vectors...
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Import-02-02.jpg" width="450">
+
+### - Make sure everything looks fine with correct dimensions
+Things to check:
+- Are the drawings in the **correct scale**?
+- Are the drawings in the **correct position** according to the origin=
+- Do you have a way to attach the material to the machine? **Hold down circles**?
+- Do you have **Dogbones** (if necessary)?
+
+### - Setup toolpaths
+- Define cutting depth
+- Choose correct tools for correct material
+- Correct side to cut
+- Cutting direction
+- Tolerance?
+- Tabs?
+
+### - Export toolpaths
 
 
-## 3D
+## 3D Step-by-step
