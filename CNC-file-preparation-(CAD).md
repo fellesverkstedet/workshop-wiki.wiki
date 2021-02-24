@@ -76,6 +76,8 @@ Note: both these distances can be pushed to a certain extent but require more at
 ### Hold down circles
 Before milling into the material you'll need to make sure that the material is fixed to the machine. We do this by screwing down the sheet onto the [sacrifial layer](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#sacrificial-layer). It's important to not hit those screws when milling and the solution for that is to use the machine to mark where to put the screws by drilling into the material. If you draw circles with a diameter of 25 mm around your parts, you can use these to drill in the center of that circle and mark the position of the screw (this also explains why we have 25 mm as a suggestion of space to keep between the pieces as written above here). More explanatory images on this topic will follow.
 
+![HOLDDOWN](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210224%20HOLDDOWN.PNG)
+
 ### Bonus: Layers
 This step is not necessary but will make things easier when setting up the job later in Vcarve. Put the curves that have different operations onto different layers with their own colors.
 
