@@ -10,6 +10,23 @@ Jump to:\
 [- Troubleshooting software issues](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#troubleshooting-software-issues)
 
 ## Planing sacrificial layer (flattening the bed) (ca. 70 minutes)
+
+### New routine (Planing 1 mm using 38 mm planing bit - triple blade) 
+- First step is to move the Z-zero plate down 2 mm, using the white thickness plate that is found in the red Tengtools cabinet (second last drawer). Use the instructions [here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#moving-the-z-zero-plate-down-ca-5-10-minutes) if you don't know how to do this.
+
+-  Then change the value which controls the distance between the top of the zero plate to "-1". To do this, go on the pc that controls the shopbot to: This PC < OS(C:) < SbParts < XYandZero_Zzero_below_material.sbp
+Open this file and change the value of parameter "&Zplatecorrection" to -1. (Check [this image](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Planing%20height%20check.jpg) for reference.)
+
+- Put the **Planing bit into the spindle**
+- Make sure the **window and door is closed**, and you pressed the reset button to turn on the machine.
+- Run the **spindle warm-up routine**, in case you haven't yet.
+- **Run the planing file**, which will first automatically calibrate the X, Y and Z axis. You can find this in: Dropbox < Fellesverkstedet < Maintenance < Surfacing sacrificial layer < 38 mm planing bit < Surfacing pocket 1mm depth - 38mm Dovetail Bit.sbp
+- When Shopbot asks if your material thickness is 1.00 mm, **press ok and start the job**.
+- The machine will plane the sacrificial layer 1 mm deep so there's no need to change the value again like we had in the old routine.
+- Vacuum the sacrificial layer such that the next person can start with a freshly milled flat layer.
+- Congratulations, you're done. Now get back to milling!
+
+### Old routine
 Since we made an auto-homing plate there's a few steps to go over and make sure that we define the distance correctly between the zeroing plate and the top of the sacrificial layer. On our current setup (November 2019) the following steps will guide you through the planing process:
 
 - First step is to **check if there's enough clearance** to take away 1 mm on the top, and still have enough distance between the top of the Zeroing plate and the top of the sacrificial layer, after it's milled. To do this, go on the pc that controls the shopbot to: This PC < OS(C:) < SbParts < XYandZero_Zzero_below_material.sbp
