@@ -68,6 +68,13 @@ Usually used on wood and foam materials. The milling bit moves counterclockwise 
 Usually used on plastics and metals. The milling bit moves clockwise around the piece you are cutting (while it rotates clockwise). Therefore the milling bit will get deflected a bit away from the piece you are cutting, so you'll need more tolerance to get a perfect fit in comparison to conventional milling.
 
 # CNC Joinery
+For assembling pieces you can include joinery in your drawings to be cut on the cnc. This joinery requires different problems and challenges than traditional manual woodworking joinery, while at the same time solving others. More info on this coming.
+
+## Hidden joinery
+
+[Jens Dyvik](https://github.com/JensDyvik) was kind enough to share his Rhino 3D example drawings showcasing different ways to solve hidden joinery using the cnc.
+His example file can be downloaded [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/F%C3%B8yningseksempel.3dm)
+![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Hidden%20joinery.PNG)
 
 # Pockets on edges
 
