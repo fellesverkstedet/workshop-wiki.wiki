@@ -131,9 +131,8 @@ Depending on the shape or model you are trying to create, this can get quite com
 If you have a hand draw sketch  which you would like to digitize and turn into a vector drawing for cnc-milling or laser-cutting you'll first need to make a picture of it. You can either do this with a camera but the best it to use a scanner as this will give better results when converting it to a vector drawing in a later stage. What you want to end up with is either a .jpeg, png, bitmap, etc (pdf might work as well). When you have this continue to the next step below:
 
 ## Turning a digital image (with pixels) into a vector file
-There's a bunch of software that can convert images containing pixels (jpeg, png, bitmap, etc) into a vector which can be used for cnc-milling or laser-cutting. Most commonly used software doing this are graphic design softwares like Illustrator or Inkscape(free) but there are also some online converters that do it in the browser (although we've never tested these). The process is called image tracing in case you'd like to google if you can do it with the software you work with. Below are a few links explaining the process in different software but there's probably a lot more video explanation on youtube. 
+There's a bunch of software that can convert images containing pixels (jpeg, png, bitmap, etc) into a vector which can be used for cnc-milling or laser-cutting. Most commonly used software doing this are graphic design softwares like Illustrator or Inkscape(free) but there are also some online converters that do it in the browser (although we've never tested these). The process is called image tracing in case you'd like to google if you can do it with the software you work with. Below are a few links explaining the process in different software but there's probably a lot more video explanations on youtube. 
 
----------------
 ### Inkscape
 [http://write.flossmanuals.net/start-with-inkscape/tracing-an-image/](http://write.flossmanuals.net/start-with-inkscape/tracing-an-image/)
 
