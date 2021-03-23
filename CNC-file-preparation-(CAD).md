@@ -95,6 +95,9 @@ The next step is importing your vectors into VCarve and setting up the toolpaths
 
 **Download the free trial edition of VCarve Pro [on this link](https://www.vectric.com/free-trial/vcarve-pro) and activate it with the license code above. No license code means you won't be able to use the vcarve file at Fellesverkstedet. Also license codes from other organizations will not work with Vcarve at Fellesverkstedet**
 
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210323%20EnterLicenseCode.jpg" width="500">
+
+
 ### Vcarve Tool Library
 For getting access to the same milling bits as at Fellesverkstedet you can download our tool database [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/201027%20Fellesverkstedet%20Vcarve%20tool%20Database.vtdb) and import them into vcarve (see image below on where to find the button to import the database). 
 
