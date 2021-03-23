@@ -93,10 +93,9 @@ The next step is importing your vectors into VCarve and setting up the toolpaths
 
 **IMPORTANT**: The makerspace license that's connected to the master license at fellesverkstedet is **22965-DCBF2-A242E-5E47B-46AAF-40E3B-21D3C**. You will need to enter this license into Vcarve or else you won't be able to open your vcarve file at Fellesverkstedet. This license provides all Vcarve functionality except for exporting the toolpaths to Shopbot Code (which runs the machine). This final step you'll need to do using the pc's at Fellesverkstedet which run the master license of VCarve.
 
-**Download the free trial edition of VCarve Pro [on this link](https://www.vectric.com/free-trial/vcarve-pro) and activate it with the license code above. No license code means you won't be able to use the vcarve file at Fellesverkstedet. Also license codes from other organizations will not work with Vcarve at Fellesverkstedet**
+**Download the free trial edition of VCarve Pro [on this link](https://www.vectric.com/free-trial/vcarve-pro) and activate it with the license code above. No license code means you won't be able to use the vcarve file at Fellesverkstedet. Also license codes from other organizations will not work with Vcarve at Fellesverkstedet. See image below to find out where to enter the license code**
 
 <img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210323%20EnterLicenseCode.jpg" width="500">
-
 
 ### Vcarve Tool Library
 For getting access to the same milling bits as at Fellesverkstedet you can download our tool database [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/201027%20Fellesverkstedet%20Vcarve%20tool%20Database.vtdb) and import them into vcarve (see image below on where to find the button to import the database). 
