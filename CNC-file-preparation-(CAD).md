@@ -11,31 +11,27 @@ Go to:
    * [**2D vs 3D**](#2d-vs-3d)
 
    * [**Prepare 2D-files**](#preparing-2d-files)
-       * [Filetypes & software](#filetypes--software)
+       * Filetypes & software
+       * File-prepping
+       * Precision, units & tool variables
+       * Lay out pieces to be cut
+       * Hold down circles
+       * Bonus: layers
+       * Going from 3D to 2D
+
+   * [**Prepare 3D-files**](#preparing-3d-files)
+
+   * [**VCarve**](#vcarve)
+
+   * [**Workflows for different CAD software**](#Workflows-for-different-CAD-Software)
+
+       * [Fusion 360 to DXF](#Fusion-360-to-dxf)
+
+       * [Turning a hand drawn image into a digital image](#turning-a-hand-drawn-image-into-a-digital-image)
+
+       * [Turning a digital image into a vector file](#turning-a-digital-image-into-a-vector-file)
 
 <!--te-->
-
-[**2D vs 3D**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#2d-vs-3d) 
- 
-[**Prepare 2D-files**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-2d-files) 
--   [Filetypes & software](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#filetypes--software) 
-- [Precision, units & tool variables](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#precision-units--tool-variables)
-- [Lay out pieces to be cut](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#lay-out-pieces-to-be-cut)
-- [Hold down circles](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#hold-down-circles)
-- [Bonus: Layers](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#bonus-layers)
-- [Going from 3D to 2D](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#going-from-3d-to-2d)
-
-[**Prepare 3D-files**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-3d-files)  
-
-[**Vcarve**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
-
-[Fusion 360 to Vcarve](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#fusion-360-to-vcarve)
-
-[Turning a hand drawn image into a vector file](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#turning-a-hand-drawn-image-into-a-vector-file)
-
-[Turning a digital image (with pixels) into a vector file](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#turning-a-digital-image-(with-pixels)-into-a-vector-file)
-
-
 
 # 2D vs 3D
 
@@ -108,6 +104,26 @@ It is however possible to skip the step of drawing things in 3D and just draw it
 
 </details>
 
+
+
+# Preparing 3D-files
+
+<details>
+
+<summary>Click to expand!</summary>
+
+For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have OR bigger than the max thickness we can mill (6 cm), you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file. Make sure to not have too big files that are hard to import (>500 MB)
+
+Since we only have 3-axis machines at Fellesverkstedet, you'll want to avoid undercuts. Undercuts are cavities that the milling bit cannot reach because of the limit of the axes, as shown in the image below.
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190829%20Undercuts.jpg)
+
+However, there are ways to split up your 3D model into separate parts which can then be milled and afterwards glued together as shown in the image below.
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%20Split%20up%203D%20model.jpg)
+Depending on the shape or model you are trying to create, this can get quite complex, so if there's the opportunity, try to simplify what you are tying to do as much as possible.
+![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190911%203D%20split%20up%20complex.jpg)
+
+</details>
+
 # Vcarve
 
 <details>
@@ -130,26 +146,6 @@ For getting access to the same milling bits as at Fellesverkstedet you can downl
 If you cannot get it to work, no worries, just prepare your files with one of the standards bits that come with Vcarve software and remember to change the speed settings at Fellesverkstedet before exporting the toolpaths. 
 
 </details>
-
-# Preparing 3D-files
-
-<details>
-
-<summary>Click to expand!</summary>
-
-For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have OR bigger than the max thickness we can mill (6 cm), you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file. Make sure to not have too big files that are hard to import (>500 MB)
-
-Since we only have 3-axis machines at Fellesverkstedet, you'll want to avoid undercuts. Undercuts are cavities that the milling bit cannot reach because of the limit of the axes, as shown in the image below.
-![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190829%20Undercuts.jpg)
-
-However, there are ways to split up your 3D model into separate parts which can then be milled and afterwards glued together as shown in the image below.
-![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%20Split%20up%203D%20model.jpg)
-Depending on the shape or model you are trying to create, this can get quite complex, so if there's the opportunity, try to simplify what you are tying to do as much as possible.
-![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190911%203D%20split%20up%20complex.jpg)
-
-</details>
-
-
 
 
 &nbsp;
