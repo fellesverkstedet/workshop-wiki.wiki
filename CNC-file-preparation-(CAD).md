@@ -6,6 +6,15 @@ On this page we explain how to prepare your digital files for cutting by using t
 _(Note: The software Fusion 360 is both CAD and CAM-software in 1 package but currently you're more on your own in terms of preparing the CAM-file, since we don't have much experience at Fellesverkstedet in using Fusion 360)_
 
 Go to:  
+
+<!--ts-->
+   * [**2D vs 3D**](#2d-vs-3d)
+
+   * [**Prepare 2D-files**](#preparing-2d-files)
+       * [Filetypes & software](#filetypes--software)
+
+<!--te-->
+
 [**2D vs 3D**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#2d-vs-3d) 
  
 [**Prepare 2D-files**](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#preparing-2d-files) 
@@ -26,6 +35,8 @@ Go to:
 
 [Turning a digital image (with pixels) into a vector file](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#turning-a-digital-image-(with-pixels)-into-a-vector-file)
 
+
+
 # 2D vs 3D
 
 The first thing to consider is whether you will be cutting a 2D file or a 3D file. In general 2D files have quicker production and preparation time in CAD in comparison to 3D files (although there are exceptions). 2D files are often used for cutting out pieces out of flat plates that can be assembled afterwards or for engraving text or a logo, or both. 3D files are mostly used for making 3D shapes like sculptures, molds or landscapes for architecture models.
@@ -36,6 +47,11 @@ _comparison of 3D vs 2D cutting. The red lines show the way the machine will run
 
 
 # Preparing 2D files
+
+<details>
+
+<summary>Click to expand!</summary>
+
 The important part about 2D cutting is that you need to have a **vector file** as a **.dxf** (.svg works as well) that we can import into v-carve. You **DON'T need a 3D file**, but in certain cases it is possible to retrieve 2D vector file information out of 3D models. Also make sure your file doesn't get crazy large (>50MB) or the CAM-software might have issues dealing with them.
 
 ### Filetypes & software
@@ -83,12 +99,21 @@ This step is not necessary but will make things easier when setting up the job l
 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190904%20file%20prep%20no%20expanation%20colours.jpg)
 
+
+
 ### Going from 3D to 2D
 In a lot of cases when trying to make cabinets & furniture you'll want to create 3D objects out of flat sheets of material which you can assemble after cutting out. Often, but not always, the easiest way to do this is to actually draw the objects in 3D so you can double check if sizes and location of possible joinery is correct. Then you lay these pieces flat and convert them to 2D lines which can then be exported as .dxf. 
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190916%203D%20to%202D.jpg)
 It is however possible to skip the step of drawing things in 3D and just draw it straight in 2D, but by seeing how things are in 3D there's less room for errors. In either technique it's important to be very precise in you drawing: If you have joints that need to fit perfectly together, drawing 0.1 mm wrong can cause things to not fit together afterwards in some cases.
 
+</details>
+
 # Vcarve
+
+<details>
+
+<summary>Click to expand!</summary>
+
 The next step is importing your vectors into VCarve and setting up the toolpaths that will run the cnc-machine. This step you can do at Fellesverkstedet, or try to prepare at home by downloading VCarve (PC only): 
 
 **IMPORTANT**: The makerspace license that's connected to the master license at fellesverkstedet is **22965-DCBF2-A242E-5E47B-46AAF-40E3B-21D3C**. You will need to enter this license into Vcarve or else you won't be able to open your vcarve file at Fellesverkstedet. This license provides all Vcarve functionality except for exporting the toolpaths to Shopbot Code (which runs the machine). This final step you'll need to do using the pc's at Fellesverkstedet which run the master license of VCarve.
@@ -104,7 +129,14 @@ For getting access to the same milling bits as at Fellesverkstedet you can downl
 
 If you cannot get it to work, no worries, just prepare your files with one of the standards bits that come with Vcarve software and remember to change the speed settings at Fellesverkstedet before exporting the toolpaths. 
 
+</details>
+
 # Preparing 3D-files
+
+<details>
+
+<summary>Click to expand!</summary>
+
 For 3D milling you will need an .stl file of the object you want to mill. In case your object is bigger than the material you have OR bigger than the max thickness we can mill (6 cm), you will need to split up the model into separate pieces. Each piece then becomes a separate .stl file. Make sure to not have too big files that are hard to import (>500 MB)
 
 Since we only have 3-axis machines at Fellesverkstedet, you'll want to avoid undercuts. Undercuts are cavities that the milling bit cannot reach because of the limit of the axes, as shown in the image below.
@@ -115,10 +147,22 @@ However, there are ways to split up your 3D model into separate parts which can 
 Depending on the shape or model you are trying to create, this can get quite complex, so if there's the opportunity, try to simplify what you are tying to do as much as possible.
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190911%203D%20split%20up%20complex.jpg)
 
+</details>
 
+
+
+
+&nbsp;
+
+&nbsp;
 
 # Workflows for different CAD Software
 ## Fusion 360 to Vcarve
+
+<details>
+
+<summary>Click to expand!</summary>
+
 ### 2D cutting
 **Nesting:** In the Top plane, draw a sheet in the size of your material and position your separate pieces to be cut into this sheet, using [the guide lines described above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-%28CAD%29/_edit#lay-out-pieces-to-be-cut) If you don't know how to lay pieces flat, check out [this video](https://www.youtube.com/watch?v=ZYj37I88-4g) which explains the process.
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Screenshot%202020-06-17%2010.39.05.png)
@@ -126,11 +170,28 @@ Depending on the shape or model you are trying to create, this can get quite com
 **Exporting:** After you prepared the sheets which you will be cutting with the pieces positioned inside, create a new sketch in top view and project the faces that you will be cutting (so both pockets and cutouts) into this sketch. Now you can finish sketch and export the dxf by right-clicking on the sketch and pressing "Save as Dxf".
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Screenshot%202020-06-17%2010.42.00.png)
 
-## Turning a hand drawn image into a vector file
+</details>
+
+
+## Turning a hand drawn image into a digital image
+
+<details>
+
+<summary>Click to expand!</summary>
+
 If you have a hand draw sketch  which you would like to digitize and turn into a vector drawing for cnc-milling or laser-cutting you'll first need to make a picture of it. You can either do this with a camera but the best it to use a scanner as this will give better results when converting it to a vector drawing in a later stage. What you want to end up with is either a .jpeg, png, bitmap, etc (pdf might work as well). When you have this continue to the next step below:
 
+</details>
+
 ## Turning a digital image (with pixels) into a vector file
+
+<details>
+
+<summary>Click to expand!</summary>
+
 There's a bunch of software that can convert images containing pixels (jpeg, png, bitmap, etc) into a vector which can be used for cnc-milling or laser-cutting. Most commonly used software doing this are graphic design softwares like Illustrator or Inkscape(free) but there are also some online converters that do it in the browser (although we've never tested these). The process is called image tracing in case you'd like to google if you can do it with the software you work with. Below are a few links explaining the process in different software but there's probably a lot more video explanations on youtube. 
+
+
 
 ### Inkscape
 [http://write.flossmanuals.net/start-with-inkscape/tracing-an-image/](http://write.flossmanuals.net/start-with-inkscape/tracing-an-image/)
@@ -141,3 +202,5 @@ There's a bunch of software that can convert images containing pixels (jpeg, png
 --------------
 
 After you converted your image to a vector drawing you can export your file to dxf for using at the cnc.
+
+</details>
