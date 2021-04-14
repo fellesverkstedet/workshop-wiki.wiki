@@ -122,6 +122,18 @@ However, there are ways to split up your 3D model into separate parts which can 
 Depending on the shape or model you are trying to create, this can get quite complex, so if there's the opportunity, try to simplify what you are tying to do as much as possible.
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190911%203D%20split%20up%20complex.jpg)
 
+## Round of corners
+With 3D-milling, things can sometimes get a bit complicated as there's more factors to consider then with 2D/2.5D-milling. If you're using a ballnose milling bit there's no way to create perfect sharp corners, as shown in the image below. Note: this is only the case for inner corners. Outer corners shouldn't provide an issue.
+
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210414%203DRoundOffCorners.jpg" width="800">
+
+The diameter of you milling bit will also decide the detailing that you're capable of milling. At the same time, the diameter decides how much time it takes to mill so you need to find a balance between how much detailing you would like and how much time you would like to spend milling. In some cases it is possible to use a smaller diameter milling bit in the areas where the bigger big cannot reach, but this is often hard to get perfect due to a different tool deflection of a different bit. 
+
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210414%203DDetailsLost.jpg" width="800">
+
+
+
+
 </details>
 
 # Vcarve
