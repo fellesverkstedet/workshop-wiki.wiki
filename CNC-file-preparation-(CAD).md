@@ -25,11 +25,11 @@ Go to:
 
    * [**Workflows for different CAD software**](#Workflows-for-different-CAD-Software)
 
-       * [Fusion 360 to DXF](#Fusion-360-to-dxf)
+       * [Fusion 360 to DXF](#fusion-360-to-vcarve)
 
        * [Turning a hand drawn image into a digital image](#turning-a-hand-drawn-image-into-a-digital-image)
 
-       * [Turning a digital image into a vector file](#turning-a-digital-image-into-a-vector-file)
+       * [Turning a digital image into a vector file](#turning-a-digital-image-with-pixels-into-a-vector-file)
 
 <!--te-->
 
@@ -163,7 +163,7 @@ If you cannot get it to work, no worries, just prepare your files with one of th
 **Nesting:** In the Top plane, draw a sheet in the size of your material and position your separate pieces to be cut into this sheet, using [the guide lines described above.](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-%28CAD%29/_edit#lay-out-pieces-to-be-cut) If you don't know how to lay pieces flat, check out [this video](https://www.youtube.com/watch?v=ZYj37I88-4g) which explains the process.
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Screenshot%202020-06-17%2010.39.05.png)
 
-**Exporting:** After you prepared the sheets which you will be cutting with the pieces positioned inside, create a new sketch in top view and project the faces that you will be cutting (so both pockets and cutouts) into this sketch. Now you can finish sketch and export the dxf by right-clicking on the sketch and pressing "Save as Dxf".
+**Exporting:** After you prepared the sheets which you will be cutting with the pieces positioned inside, create a new sketch in top view and project the faces that you will be cutting (so both pockets and cutouts) into this sketch. Now you can finish sketch and export the dxf by right-clicking on the sketch and pressing "Save as Dxf". You will then be able to import this dxf ino Vcarve where you will define what needs to happen to the different lines.
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Screenshot%202020-06-17%2010.42.00.png)
 
 </details>
