@@ -123,7 +123,7 @@ Depending on the shape or model you are trying to create, this can get quite com
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/190911%203D%20split%20up%20complex.jpg)
 
 ## Round of corners
-With 3D-milling, things can sometimes get a bit complicated as there's more factors to consider then with 2D/2.5D-milling. If you're using a ballnose milling bit there's no way to create perfect sharp corners, as shown in the image below. Note: this is only the case for inner corners. Outer corners shouldn't provide an issue.
+With 3D-milling, things can sometimes get a bit complicated as there's more factors to consider then with 2D/2.5D-milling (though not always). If you're using a ballnose milling bit there's no way to create perfect sharp corners, as shown in the image below. Note: this is only the case for inner corners. Outer corners shouldn't provide an issue.
 
 <img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210414%203DRoundOffCorners.jpg" width="800">
 
