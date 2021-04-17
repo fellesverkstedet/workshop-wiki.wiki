@@ -22,6 +22,10 @@ The image below shows an overview of a prepared Vcarve file showcasing the diffe
 _Overview of different functions in Vcarve. Fun-fact: this image show the Vcarve setup for [HOK-Systems](https://github.com/fellesverkstedet/HOK-Systems)_
 
 ## 2D Step-by-step
+
+<details>
+<summary>Click to expand!</summary>
+
 ### - Open V-carve and create a new file
 ### - Job setup: Define size and thickness of material
 <img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/JobSetup-02-01.jpg" width="450">
@@ -46,5 +50,6 @@ Things to check:
 
 ### - Export toolpaths
 
+</details>
 
 ## 3D Step-by-step
