@@ -53,3 +53,15 @@ Things to check:
 </details>
 
 ## 3D Step-by-step
+
+
+## Vcarve tools/functions/commands
+
+### Dogbones
+There's a relatively easy way to add dogbones to your drawings in V-carve. If you don't know what dogbones are or what they do [read this](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#dogbones).
+
+To add dogbones in Vcarve you'll need to go to the fillet tool on the left under "edit objects", as shown in the image below.
+
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210416%20Dogbone1%20med%20pil.jpg" width="800">
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210416%20Dogbone2%20med%20pil.jpg" width="800">
+
