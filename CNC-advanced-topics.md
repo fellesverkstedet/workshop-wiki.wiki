@@ -76,7 +76,15 @@ For assembling pieces you can include joinery in your drawings to be cut on the 
 His example file can be downloaded [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/F%C3%B8yningseksempel.3dm)
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Hidden%20joinery.PNG)
 
-# Pockets on edges
+
+
+# Pockets overlapping edges
+
+# Material thickness
+Knowing and measuring the thickness of your material plays an important factor in most milling projects, so use the correct tools ([calipers](https://www.google.com/search?q=calipers&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiugOalnaHwAhUux4sKHauTBYgQ_AUoAXoECAEQAw&biw=1920&bih=1000)) and try to be as precise as possible, as this will avoid a few potential problems during machining or assembling. 
+
+Don't ever trust the thickness which the supplier of the material tells you it is. They might sell their material as 18 mm f.e. but from experience we've seen that this thickness can be somewhere between 17.5 and 18.5. (In some cases even more than a milimeter different!). If you have pieces that need to slot together or you're trying to engrave something relative to the top of the material, these differences can and will screw up your project and assembly process.
+Even if you're ordering 10 sheets of the same material you might end up with different thicknesses for different sheets, and in some cases this thickness even differs a lot from 1 side of the sheet to the other or to the center.
 
 # Ramping
 
