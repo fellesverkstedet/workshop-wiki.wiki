@@ -14,7 +14,7 @@ V-carve's interface and workflow is split up into different parts. The usual wor
 - Import file to be cut (drawn in CAD [as written down here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)) )
 - Adjust/edit/transform drawings
 - Create toolpaths
-- Export toolpaths
+- Save/Export toolpaths
 
 The image below shows an overview of a prepared Vcarve file showcasing the different functionalities of the interface.
 
@@ -63,5 +63,7 @@ There's a relatively easy way to add dogbones to your drawings in V-carve. If yo
 To add dogbones in Vcarve you'll need to go to the fillet tool on the left under "edit objects", as shown in the image below.
 
 <img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210416%20Dogbone1%20med%20pil.jpg" width="800">
+
+Then make sure you take a radius for the dogbones which matches the radius of your milling bit (Be carefull not too mix radius & diameter) and add a tiny bit more (0.25 mm for example) to allow for changing tolerance afterwards in your toolpaths. More explanations on why you would need this will follow.
 <img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/210416%20Dogbone2%20med%20pil.jpg" width="800">
 
