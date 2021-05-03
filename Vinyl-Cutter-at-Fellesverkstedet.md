@@ -10,7 +10,7 @@ Here is a run down of the work flow for such a job.
 
 1. Design your graphic as a vector using a program such as illustrator or inkscape. Make sure your artboard or canvas size is **585mm wide x whatever height you require**. 
 File extensions for vector files can be: .ai .svg .eps .dxf
-2. Choose your vinyl colour roll from our selection and load it into the machine.[Loading guide.](https://files.rolanddga.com/Files/GX-24_Guides/reference_Guide.htm)
-3. Test the "force" of the cutter.[Force test guide.](https://files.rolanddga.com/Files/GX-24_Guides/reference_Guide.htm)
+2. Choose your vinyl colour roll from our selection and load it into the machine.[Loading guide.](https://files.rolanddga.com/Files/GX-24_Guides/Reference_Guide/referenceguide_002.htm)
+3. Test the "force" of the cutter.[Force test guide.](https://files.rolanddga.com/Files/GX-24_Guides/Reference_Guide/referenceguide_006.htm)
 4. Open the print dialogue in illustrator (Ctrl + P)
 5. to be continued...
