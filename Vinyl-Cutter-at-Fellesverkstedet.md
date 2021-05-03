@@ -13,4 +13,4 @@ File extensions for vector files can be: .ai .svg .eps .dxf
 2. Choose your vinyl colour roll from our selection and load it into the machine.[Loading guide.](https://files.rolanddga.com/Files/GX-24_Guides/reference_Guide.htm)
 3. Test the "force" of the cutter.[Force test guide.](https://files.rolanddga.com/Files/GX-24_Guides/reference_Guide.htm)
 4. Open the print dialogue in illustrator (Ctrl + P)
-5. Follow 
+5. 
