@@ -34,7 +34,7 @@ _Overview of different functions in Vcarve. Fun-fact: this image show the Vcarve
 <img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Import-02-02.jpg" width="450">
 
 ### - Make sure everything looks fine with correct dimensions
-Things to check:
+Things to check before creating toolpaths:
 - Are the drawings in the **correct scale**?
 - Are the drawings in the **correct position** according to the origin=
 - Do you have a way to attach the material to the machine? **Hold down circles**?
@@ -48,12 +48,23 @@ Things to check:
 - Tolerance?
 - Tabs?
 
+Things to check before saving toolpaths:
+- Is material thickness set to correct dimension? (Measure thickness of actual material -> Read more on why this is important [here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#material-thickness))
+- Are the cutting depths correct?`
+- Did you set the correct tool for each toolpath? (Wrong diameter is a classic way to screw up your project)
+- Did you consider the way your piece will be kept in place when it's being cut out (Tabs? Compression bit or Downcut bit to pack dust around? Screws? Wedges?)
+- Did you name your toolpaths in a structured way? (So it's easier afterwards to remember in which order you need to run the toolpaths, which toolpath does what and when to change milling bit)
+
+
 ### - Export toolpaths
 
 </details>
 
 ## 3D Step-by-step
 
+### 1 Sided 3D milling
+
+### 2-sided 3D milling
 
 ## Vcarve tools/functions/commands
 
