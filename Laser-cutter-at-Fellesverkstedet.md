@@ -4,7 +4,7 @@ The laser cutter (GCC Spirit LS) is part of the machinery available at Fellesver
 
 ![](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/machineimages/eb1703_5db926564c254f54ba285db2569bc2ef_mv2.webp)
 
-The cutting area of the machine is 640 mm by 460 mm. How thick it can cut greatly depends on the material you are trying to cut. For instance, it's possible to cut through 8 mm acrylic but it won't easily cut through 2 mm solid oak. The laser can**not** cut through metal, ceramics, glass or stone, but it is possible to engrave (most of) them.
+The cutting area of the machine is 640 mm by 450 mm. How thick it can cut greatly depends on the material you are trying to cut. For instance, it's possible to cut through 8 mm acrylic but it won't easily cut through 2 mm solid oak. The laser can**not** cut through metal, ceramics, glass or stone, but it is possible to engrave (most of) them.
 
 For machining prices check our website for the latest prices: [Fellesverkstedet pricing](https://www.fellesverkstedet.no/pricing)
 
