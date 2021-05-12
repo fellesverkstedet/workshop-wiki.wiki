@@ -1,4 +1,4 @@
-The laser at Fellesverkstedet has a cutting area of 640 mm by 460 mm so make sure you stay within those boundaries with your material & drawing. Preferably also leave some space between the edges of your material and your drawing. This way you have a bit of slack with positioning your drawing and material. 2 mm is usually safe.
+The laser at Fellesverkstedet has a cutting area of 640 mm by 450 mm so make sure you stay within those boundaries with your material & drawing. Preferably also leave some space between the edges of your material and your drawing. This way you have a bit of slack with positioning your drawing and material. 2 mm is usually safe.
 
 ## Types of cutting
 There are 2 ways to use the laser: 1 is to have the laser follow our vector lines and thus cutting into or though the material. The other is to have the laser engrave the drawing.
