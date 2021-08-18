@@ -10,19 +10,20 @@ Please feel free to help expand and improve this wiki. All you need for editing 
 ##  Info about different machines at Fellesverkstedet
 
 ### Digital
-[Laser cutter](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-cutter-at-Fellesverkstedet)
-
-[CNC Milling Machine](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-Machines-at-Fellesverkstedet)
-
-[3D printer](https://github.com/fellesverkstedet/felles-wiki/wiki/3D-Printers-at-Fellesverkstedet)
-
-[Vinyl Cutter](https://github.com/fellesverkstedet/workshop-wiki/wiki/Vinyl-Cutter-at-Fellesverkstedet)
+ - [Laser cutter](https://github.com/fellesverkstedet/felles-wiki/wiki/Laser-cutter-at-Fellesverkstedet)
+ - [Large CNC Milling Machines](https://github.com/fellesverkstedet/felles-wiki/wiki/CNC-Machines-at-Fellesverkstedet)
+ - [Small CNC Milling Machines](https://github.com/fellesverkstedet/1810-CNC-Addons#readme)
+ - [3D printers](https://github.com/fellesverkstedet/felles-wiki/wiki/3D-Printers-at-Fellesverkstedet)
+ - [Vinyl Cutter](https://github.com/fellesverkstedet/workshop-wiki/wiki/Vinyl-Cutter-at-Fellesverkstedet)
 
 ### Woodworking
 
+ - See https://www.fellesverkstedet.no/facilities
+
 ### Printing
-[Silketrykk](https://github.com/fellesverkstedet/workshop-wiki/wiki/Silketrykk)
+ 
+- [Silketrykk](https://github.com/fellesverkstedet/workshop-wiki/wiki/Silketrykk)
 
 ### Misc
 
-[Vacuum former](https://github.com/fellesverkstedet/workshop-wiki/wiki/Vacuum-Former)
+ - [Vacuum former](https://github.com/fellesverkstedet/workshop-wiki/wiki/Vacuum-Former)
