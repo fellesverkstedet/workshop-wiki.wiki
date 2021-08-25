@@ -9,7 +9,7 @@ Jump to:\
 [- Routines](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#routines)\
 [- Troubleshooting software issues](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#troubleshooting-software-issues)
 
-## Planing sacrificial layer (flattening the bed) (ca. 70 minutes)
+## Planing sacrificial layer (flattening the bed) (ca. 70 minutes - 15 minutes with new routine)
 
 ### New routine (Planing 1 mm using 38 mm planing bit - triple blade) 
 - First step is to move the Z-zero plate down 2 mm, using the white thickness plate that is found in the red Tengtools cabinet (second last drawer). Use the instructions [here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#moving-the-z-zero-plate-down-ca-5-10-minutes) if you don't know how to do this.
