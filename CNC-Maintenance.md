@@ -171,7 +171,27 @@ Sometimes the shopbot software has issues. Here is a list of troubleshooting opt
 * Run software as Administrator.
 * Check Region setting on windows, this needs be set as region USA and region format as English (United States), this can accidentally be reset by a system update.
 * Check if the USB is connected or has an issue. Disconnect the USB then run software in preview mode to see if any issues remain. This will show if the issue is to do with the USB connection.
+* If issues persist, open Shopbot3 and go to [U]tilities - [R]eset default settings.
 * Reinstall latest ShopBot Software, https://www.shopbottools.com/support/control-software. Make a copy of current settings(OS(C:)/SbParts/Custom), (set_Z_zero_to_top_of_material.Sbp) and (XYandZzero_Zzero_bellow_material.sbp) onto the desktop. These are the main settings for the shopbot.
 Run the installer. When finished, copy original settings into SbParts folder. 
-* If issues persist, open Shopbot3 and go to [U]tilities - [R]eset default settings.
 * Finally, copy settings from the other shopbot. Remember to keep the original (set_Z_zero_to_top_of_material.Sbp) and (XYandZzero_Zzero_bellow_material.sbp) this is sepcific to each BOT and can cause issues for Z axis zeroing.
+
+## Replacing original Spindle (230V) with new Spindle (380 V)
+
+As a result of moving to our new facitilies at Seilduksgata we've had to change the vfd to be able to run on 380V instead of 230V. The new VFD was not supporting the specs to run the old spindle optimal (the spindle would stop quickly when it would get too much torque) so we got a new spindle that supports 380V. Below is documentation on the steps taken to replace the spindle.
+
+**Remove Old spindle**
+- Move bridge with spindle all the way to the back, so we get access to the bolts for removing the spindle later
+- Unplug machine for safety
+- Remove cables connected to spindle (orange for the spindle and the gray for the spindle fan)
+- Remove dustskirt to get access to the back of the slide where the spindle sits on
+- Remove the 6 bolts that connect the bridge to the aluminium adapter plate (it's the aluminium plate between the z-axis and the spindle). Best is to start with the top 2, because you'll need to push the spindle lower than the sacrificial layer. Then you can put the spindle again above the sacrificial layer when your remove the other 4. Make sure there's somebody to help hold the Axis down and prevent the spindle from falling when the last bolts are loosened.
+- The spindle with the aluminium adapter plate is now loose. Now you can take out the 4 bolts connecting the adapter plate to the spindle.
+- Now the spindle is loose and ready to throw/sell/repurpose
+
+**Install new spindle**
+- Clean up the bolts
+To be continued...
+
+**Program VFD**
+To be continued...
