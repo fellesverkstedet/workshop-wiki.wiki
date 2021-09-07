@@ -117,7 +117,7 @@ The retrofitted 400V VFDs on the Fellesverkstedet shopbots currently does not ha
 * Press and hold the "Navigate key" for 2 seconds to leave the menu
 * When the project is done, don't forget to set the RPM back to our default 18000!
 
-More info on programming the VFDs can be found in the Invertek Optidrive E3 manual at in the Fellesverkstedet machine manual library. Digital spindle speed control is planned to be introduced in connection with upgrading the machine control electronics (probably to GRBL).
+More info on programming the VFDs can be found in the Invertek Optidrive E3 manual in the Fellesverkstedet machine manual library. Digital spindle speed control is planned to be introduced in connection with upgrading the machine control electronics (probably to GRBL).
 
 # Routines
 These routines have been based on Shopbot's recommendations and have been rescheduled based on estimated running time of the machine. Shopbot's recommendations (downloaded 16.09.20) can be found [here](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/PRSMaintenanceSchedule.pdf).
@@ -180,6 +180,13 @@ Run the installer. When finished, copy original settings into SbParts folder.
 
 As a result of moving to our new facitilies at Seilduksgata we've had to change the vfd to be able to run on 380V instead of 230V. The new VFD was not supporting the specs to run the old spindle optimal (the spindle would stop quickly when it would get too much torque) so we got a new spindle that supports 380V. Below is documentation on the steps taken to replace the spindle.
 
+Tools needed:
+- Umbraco
+- Tools for removing the dust extraction
+- Loctite glue for screws (normal, not strong)
+- Thin flathead scewdriver for unplugging cable to fan
+- 90 degree angle square
+
 **Remove Old spindle**
 - Move bridge with spindle all the way to the back, so we get access to the bolts for removing the spindle later
 - Unplug machine for safety
@@ -190,8 +197,24 @@ As a result of moving to our new facitilies at Seilduksgata we've had to change 
 - Now the spindle is loose and ready to throw/sell/repurpose
 
 **Install new spindle**
-- Clean up the bolts
-To be continued...
+- Clean up the bolts using a messing brush
+- Attach the adapter plate in he right direction to the new spindle: Use loctite glue for machine screws (not the one that's hard to remove) and apply a drop on each bolt before screwing.
+- Place the spindle with adapter plate straight on the sacrificial layer in front of the z-axus and have somebody help you push the Z-slide down such that you can **loosely ** attach the spindle with adapter plate to the Z-axis using the bolts. Then use the angle square against the sides of the spindle before tightening the bolts, to make sure the spindle is 90 degrees to the sacrifical layer.
+- Connect the spindle to electricity again (orange for the spindle and the gray for the spindle fan)
+- Attach dust extraction to machine again
+- Now the electricity to the shopbot can be connected again but the VFD will need to be reprogrammed for the settings of the new spindle:
 
 **Program VFD**
-To be continued...
+By programming the vfd we need to enter the settings so that they match the specifications on the spindle (specs are on the gray sticker on the front). The vfd has a lot of parameters that can be changed but the important once for replacing the spindle are **P-07** - Parameter 7 (Motor rated voltage), **P-08** 
+ - Parameter 8 (Motor Rated Current), **P-09** - Parameter 9 (Motor Rated Frequency), **P-10** - Parameter 10 (Motor Rated Speed).
+To change these settings, follow these steps:
+
+- The machine will need to be turned on while you are next to the vfd (so at Fellesverkstedet you'll need somebody to press the reset button while you are in the room)
+- Press and hold the "Navigate key" on the VFD controll panel for 2 seconds (the top middle button)
+- Browse to parameter you want to change with arrow up/down.
+- Press the "Navigate key" key to select the parameter
+- Use the arrow keys to change the value to the correct value read from the spindle.
+- Press the "Navigate key" to confirm new settings
+- Press and hold the "Navigate key" for 2 seconds to leave the menu
+
+More info on programming the different parameters of the VFD can be found in the Invertek Optidrive E3 manual in the Fellesverkstedet machine manual library.
