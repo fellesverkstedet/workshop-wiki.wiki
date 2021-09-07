@@ -7,7 +7,7 @@ Jump to:\
 [- Smear grease on the gears](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#smear-grease-on-the-gears-of-the-shopbot)\
 [- Changing spindle RPM](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#changing-spindle-rpm)\
 [- Routines](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#routines)\
-[- Troubleshooting software issues](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#troubleshooting-software-issues)
+[- Troubleshooting software issues](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#troubleshooting-software-issues)\
 [- Replace 230V spindle with 380V spindle](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#replacing-original-Spindle-230V-with-new-Spindle-380-V))
 
 
