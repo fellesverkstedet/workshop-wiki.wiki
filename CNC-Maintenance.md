@@ -8,6 +8,8 @@ Jump to:\
 [- Changing spindle RPM](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#changing-spindle-rpm)\
 [- Routines](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#routines)\
 [- Troubleshooting software issues](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#troubleshooting-software-issues)
+[- Replace 230V spindle with 380V spindle](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#replacing-original-Spindle-230V-with-new-Spindle-380-V))
+
 
 ## Planing sacrificial layer (flattening the bed) (ca. 70 minutes - 15 minutes with new routine)
 
@@ -176,7 +178,7 @@ Sometimes the shopbot software has issues. Here is a list of troubleshooting opt
 Run the installer. When finished, copy original settings into SbParts folder. 
 * Finally, copy settings from the other shopbot. Remember to keep the original (set_Z_zero_to_top_of_material.Sbp) and (XYandZzero_Zzero_bellow_material.sbp) this is sepcific to each BOT and can cause issues for Z axis zeroing.
 
-## Replacing original Spindle (230V) with new Spindle (380 V)
+# Replacing original Spindle (230V) with new Spindle (380 V)
 
 As a result of moving to our new facitilies at Seilduksgata we've had to change the vfd to be able to run on 380V instead of 230V. The new VFD was not supporting the specs to run the old spindle optimal (the spindle would stop quickly when it would get too much torque) so we got a new spindle that supports 380V. Below is documentation on the steps taken to replace the spindle.
 
