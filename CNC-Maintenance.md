@@ -22,7 +22,7 @@ Open this file and change the value of parameter "&Zplatecorrection" to -1. (Che
 - Put the **Planing bit into the spindle**
 - Make sure the **window and door is closed**, and you pressed the reset button to turn on the machine.
 - Run the **spindle warm-up routine**, in case you haven't yet.
-- **Run the planing file**, which will first automatically calibrate the X, Y and Z axis. You can find this in: Dropbox < Fellesverkstedet < Maintenance < Surfacing sacrificial layer < 38 mm planing bit < Surfacing pocket 1mm depth - 38mm Dovetail Bit.sbp
+- **Run the planing file**, which will first automatically calibrate the X, Y and Z axis. You can find this in: Dropbox < Fellesverkstedet < Maintenance < Surfacing sacrificial layer < 38 mm planing bit < Surfacing pocket 1mm depth - 38mm Planing Bit.sbp
 - When Shopbot asks if your material thickness is 1.00 mm, **press ok and start the job**.
 - The machine will plane the sacrificial layer 1 mm deep so there's no need to change the value again like we had in the old routine.
 - Vacuum the sacrificial layer such that the next person can start with a freshly milled flat layer.
@@ -39,7 +39,7 @@ If this value is **higher than -1.7 (eg. -1.6), you'll need to [lower the Z-zero
 - Put the dovetail **milling bit into the spindle** (Or if this bit is not available, take a different big bit but make sure you generate a new planing toolpath that matches the specifications of the bit you chose and that it cuts down 1 mm deep)
 - Make sure the **window and door is closed**, and you pressed the reset button to turn on the machine.
 - Run the **spindle warm-up routine**
-- **Run the planing file**, which will first automatically calibrate the X, Y and Z axis. You can find this in: Dropbox < Fellesverkstedet < Maintenance < Surfacing sacrificial layer < Surfacing - 19mm dovetail bit - 1mm deep - autohome.sbp
+- **Run the planing file**, which will first automatically calibrate the X, Y and Z axis. You can find this in: Dropbox < Fellesverkstedet < Maintenance < Surfacing sacrificial layer < 19mm Dovetail bit < Surfacing - 19mm dovetail bit - 1mm deep - autohome.sbp
 - When Shopbot asks if your material thickness is 0.00 mm, **press ok and start the job**.
 - The machine will plane the sacrificial layer 1 mm deep in 2 steps: first 0.8 mm deep and then 0.2 mm extra to compensate for thermal expansion happening during the first layer.
 - **IMPORTANT: After the machine is done planing** you go back to the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts and **add 1 to the value inside "&Zplatecorrection"**. So -1.7 would become -0.7, -3 would become -2, etc... Now save the file with the updated parameter.
@@ -48,7 +48,7 @@ If this value is **higher than -1.7 (eg. -1.6), you'll need to [lower the Z-zero
 
 ## Moving the Z-Zero plate down (ca. 5-10 minutes)
 - On the side of the aluminium zeroing plate you will find 2 **Torx T20 screws that will need to be loosened**. Once you loosened these the height of the aluminium plate can be re-positioned. 
-- **Lower the aluminium plate**. It's recommended to **use a flat piece of acrylic** or something with a consistent & measurable thickness to help align it parallel to the sacrificial layer. The easiest is to first screw in 1 screw, align it parallel to the sacrificial layer and then put in the second screw.
+- **Lower the aluminium plate**. It's recommended to **use a flat piece of acrylic** (there's a white piece in the 2nd drawer from the bottom of the tengtools cabinet) or something with a consistent & measurable thickness to help align it parallel to the sacrificial layer. The easiest is to first screw in 1 screw, then use the digital angle finder (can be found in the 3rd bottom drawer from the bottom of the red tengtools cabinet) to level it parallel to the sacrificial layer and then put in the second screw.
 - **IMPORTANT: After you fixed the aluminium plate to a lower height** you go to the computer and open the file XYandZero_Zzero_below_material.sbp in the folder: This PC < OS(C:) < SbParts. Here, you need to **change the value of &Zplatecorrection to the new depth** according to the sacrificial layer. If you used a flat piece to help align it parallel you can measure the thickness of that piece and enter that value (Remember to use "-" if your aluminium plate is below the sacrificial layer). If you didn't use a flat piece you can measure using calipers the distance between the top of the aluminium plate and the top of the sacrificial layer.
 - Now **save the file** with the updated parameter and you are ready to run the plane the sacrificial layer, as described above here.
 
