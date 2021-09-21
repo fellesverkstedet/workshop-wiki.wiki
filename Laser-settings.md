@@ -76,6 +76,9 @@ Cut: Speed 5 Power 100
 ### 3 mm
 Cut: Speed 1.3 Power 100
 
+### 6 mm
+Cut: Speed 0.4 Power 80
+
 # MDF Oak
 ### 6 mm
 Cut: Speed 0.8 Power 100
