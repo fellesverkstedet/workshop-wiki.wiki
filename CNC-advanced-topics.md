@@ -21,6 +21,13 @@ As you can see, the T-dogbone is more visible than the regular dogbone. So one m
 
 ![](https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/200908%20Tdogbone.jpg)
 
+## Why make radius of dogbone bigger than the radius of the milling bit?
+Have a look at the image below. Left is drawn with radius equal to milling bit - right is drawn with a radius bigger than the milling bit. Note the changing offset allowence in case your material is not precisely the specified thickness in the way it has been drawn.
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Dogbonetolerance1.PNG" width="750">
+
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Dogbonetolerance2.PNG" width="750">
+
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Dogbonetolerance3.PNG" width="750">
 
 # Types of milling bits
 ## Flat bits
