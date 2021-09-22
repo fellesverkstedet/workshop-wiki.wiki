@@ -5,7 +5,7 @@ On this page we explain how to prepare your machining files for cutting by using
 
 
 # V-Carve
-At Fellesverkstedet we've mainly been using V-carve because it's easy to set up and get familiar with, which works well for most projects coming in. However the software also has a few limits depending on what you'd like to do (mostly with 3D-milling). If you'd like to install V-carve and prepare your files at home you can follow the steps written [on this link](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
+At Fellesverkstedet we've mainly been using V-carve because it's easy to set up and get familiar with, which works well for most projects coming in. However the software also has a few limits depending on what you'd like to do (mostly with 3D-milling). If you'd like to **install V-carve** and prepare your files at home you can follow the steps written [on this link](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-file-preparation-(CAD)#vcarve)
 
 ## General overview
 
