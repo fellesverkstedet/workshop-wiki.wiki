@@ -27,7 +27,7 @@ _Overview of different functions in Vcarve. Fun-fact: this image show the Vcarve
 <summary>Click to expand!</summary>
 
 ### - Open V-carve and create a new file
-### - Job setup: Define size and thickness of material
+### - Job setup: Define size and thickness of material (**Measure thickness!**)
 <img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/JobSetup-02-01.jpg" width="450">
 
 ### - Import drawing: File < Import... < Import vectors...
@@ -37,26 +37,27 @@ _Overview of different functions in Vcarve. Fun-fact: this image show the Vcarve
 Things to check before creating toolpaths:
 - Are the drawings in the **correct scale**?
 - Are the drawings in the **correct position** according to the origin=
+- **Check for open curves**. (Edit<Selection<Select all open vectors) Make sure everything that needs to be closed is joined together.
 - Do you have a way to attach the material to the machine? **Hold down circles**?
 - Do you have **Dogbones** (if necessary)?
 
 ### - Setup toolpaths
-- Define cutting depth
-- Choose correct tools for correct material
-- Correct side to cut
-- Cutting direction
-- Tolerance?
-- Tabs?
+- Define **cutting depth**
+- Choose **correct tools for correct material**
+- **Correct side** to cut
+- **Cutting direction**
+- **Tolerance**?
+- **Tabs**?
 
 Things to check before saving toolpaths:
-- Is material thickness set to correct dimension? (Measure thickness of actual material -> Read more on why this is important [here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#material-thickness))
-- Are the cutting depths correct?`
+- Is material thickness set to correct dimension? (Measure thickness of actual material -> Read more on why this is so important [here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-advanced-topics#material-thickness))
+- Are the cutting depths correct?
 - Did you set the correct tool for each toolpath? (Wrong diameter is a classic way to screw up your project)
 - Did you consider the way your piece will be kept in place when it's being cut out (Tabs? Compression bit or Downcut bit to pack dust around? Screws? Wedges?)
 - Did you name your toolpaths in a structured way? (So it's easier afterwards to remember in which order you need to run the toolpaths, which toolpath does what and when to change milling bit)
 
-
-### - Export toolpaths
+### - Save toolpaths
+<img src="https://github.com/fellesverkstedet/workshop-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/SaveToolpath.jpg" width="450">
 
 </details>
 
