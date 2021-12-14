@@ -14,7 +14,7 @@ Jump to:\
 ## Planing sacrificial layer (flattening the bed) (ca. 70 minutes - 15 minutes with new routine)
 
 ### New routine (Planing 1 mm using 38 mm planing bit - triple blade) 
-- First step is to move the Z-zero plate down 2 mm, using the white thickness plate and digital angle meter that is found in the red Tengtools cabinet (second last drawer and third last drawer). Use the instructions [here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#moving-the-z-zero-plate-down-ca-5-10-minutes) if you don't know how to do this.
+- First step is to move the Z-zero plate down 2 mm, using the white thickness plate and digital angle meter which are found in the red Tengtools cabinet (second last drawer and third last drawer). Use the instructions [here](https://github.com/fellesverkstedet/workshop-wiki/wiki/CNC-Maintenance#moving-the-z-zero-plate-down-ca-5-10-minutes) if you don't know how to do this.
 
 -  Then change the value which controls the distance between the top of the zero plate to "-1". To do this, go on the pc that controls the shopbot to: This PC < OS(C:) < SbParts < XYandZero_Zzero_below_material.sbp
 Open this file and change the value of parameter "&Zplatecorrection" to -1. (Check [this image](https://github.com/fellesverkstedet/felles-wiki/blob/master/Images%20for%20wiki/Shopbot/File%20prep/Planing%20height%20check.jpg) for reference.)
